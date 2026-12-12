@@ -27,7 +27,7 @@
 | **Step 2** | **Executive Scannability, Source Footers & Speaker Notes on Track D (`01`–`05`)** — Tighten card copy to boardroom altitude, add crisp source footers, and embed 30-second CEO speaker notes on every slide. | `working_deck/natural_resources/01_capital_reality.html` .. `05_mine_to_mill_demo.html` | Done |
 | **Step 3** | **Mining Governance & Close Alignment (`12` & `16`)** — Add a Natural Resources TSF/Purdue L3.5 governance scenario to `page_04_govern.html` and verify `page_08_100_days.html` reads cleanly for mining executives. | `working_deck/build/page_04_govern.html`, `working_deck/build/page_08_100_days.html` | Done |
 | **Step 4** | **Full QA Verification, Commit & Push** — Re-run link, numbering, Aurora-token, and dossier checks across all 34 active HTML pages, commit with `.githooks/pre-commit`, and push to `origin/main`. | All active pages + `git push origin main` | Done |
-| **Step 5 (Optional Follow-On)** | **Portrait Avatars & Deep Dossier Polish (`P56`–`P73`)** — Generate 18 editorial portraits and upgrade individual action two-liners to `P53`-level bespoke depth. | `personas/avatars/`, `persona_research/persona_research_output/P56..P73.md` | Deferred until requested |
+| **Step 5** | **Flagship Portraits & Live GitHub Pages Deployment** — Added photorealistic editorial portraits for flagship Natural Resources roles (`P65`, `P71`), updated Briefing Map avatar strip (`71 roles, mapped`), and enabled HTTPS GitHub Pages on `main / (root)`. | `personas/avatars/`, `index.html`, GitHub Pages | Done |
 
 ---
 
