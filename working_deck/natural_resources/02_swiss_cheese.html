@@ -3,115 +3,206 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Operational &amp; Tailings Barriers | Natural Resources Agentic Transformation</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&family=Google+Sans+Text:wght@400;500;700&family=Roboto+Mono:wght@400;500;700&display=swap">
+  <title>Swiss Cheese Model &amp; Plugs | Natural Resources Agentic Transformation</title>
   <link rel="stylesheet" href="../../assets/styles.css">
   <link rel="stylesheet" href="../../assets/aurora.css">
-  <link rel="stylesheet" href="../../assets/build.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script>
-    (function(){
-      if ((localStorage.getItem('deck-theme') || 'light') === 'dark') document.documentElement.classList.add('theme-dark');
-      try { localStorage.setItem('deck-domain', 'natural_resources'); } catch(e) {}
+    (function() {
+      const saved = localStorage.getItem('deck-theme') || 'light';
+      if (saved === 'dark') {
+        document.documentElement.classList.add('theme-dark');
+      }
+      try { localStorage.setItem('deck-domain', 'natural_resources'); } catch (e) {}
     })();
-    function toggleTheme(){
-      const d = document.documentElement.classList.toggle('theme-dark');
-      localStorage.setItem('deck-theme', d ? 'dark' : 'light');
-      updateThemeButtons(!d);
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.toggle('theme-dark');
+      if (document.body) document.body.classList.toggle('theme-dark', isDark);
+      localStorage.setItem('deck-theme', isDark ? 'dark' : 'light');
+      updateThemeButtons(!isDark);
     }
-    function updateThemeButtons(isLight){
-      document.querySelectorAll('.theme-toggle-btn').forEach(b => {
-        b.innerHTML = isLight ? '<span style="font-size:13px;">🌙</span><span>Dark Mode</span>' : '<span style="font-size:13px;">☀️</span><span>Light Mode</span>';
+    function updateThemeButtons(isLight) {
+      document.querySelectorAll('.theme-toggle-btn').forEach(btn => {
+        btn.innerHTML = isLight
+          ? '<span style="font-size: 13px; line-height: 1;">🌙</span><span>Dark Mode</span>'
+          : '<span style="font-size: 13px; line-height: 1;">☀️</span><span>Light Mode</span>';
+        btn.setAttribute('title', isLight ? 'Switch to Dark Mode' : 'Switch to Light Mode');
       });
     }
-    document.addEventListener('DOMContentLoaded', () => updateThemeButtons(!document.documentElement.classList.contains('theme-dark')));
-    document.addEventListener('keydown', e => {
+    document.addEventListener('DOMContentLoaded', function() {
+      const isLight = !document.documentElement.classList.contains('theme-dark');
+      updateThemeButtons(isLight);
+    });
+    document.addEventListener('keydown', function(e) {
       if (e.key === 'ArrowRight' || e.key === 'PageDown') location.href = '03_great_crew_change.html';
       if (e.key === 'ArrowLeft' || e.key === 'PageUp') location.href = '01_capital_reality.html';
     });
   </script>
+
   <style>
-    .nr-wrap { max-width: 1400px; margin: 0 auto; padding: 92px max(24px, 4vw) 100px; }
-    .nr-kick { display:flex; align-items:center; gap:10px; font:600 11.5px var(--font-mono); letter-spacing:1.4px; text-transform:uppercase; color:var(--yellow-ink); margin-bottom:14px; }
-    .nr-kick i { width:26px; height:3px; border-radius:2px; background:var(--g-yellow); }
-    .nr-h1 { font:600 clamp(32px, 3.4vw, 48px)/1.12 var(--font-display); letter-spacing:-1px; color:var(--text); margin:0 0 12px; }
-    .nr-sub { font-size:17.5px; line-height:1.55; color:var(--text-muted); max-width:980px; margin:0 0 28px; }
-    .chain-bar { display:grid; grid-template-columns:repeat(5, minmax(0,1fr)); gap:12px; margin-bottom:26px; }
-    .c-node { background:var(--surface); border:1px solid var(--border-subtle); border-radius:14px; padding:16px; position:relative; }
-    .c-node b { display:block; font:700 11px var(--font-mono); letter-spacing:1px; text-transform:uppercase; color:var(--red-ink); margin-bottom:6px; }
-    .c-node strong { display:block; font:600 15.5px var(--font-display); color:var(--text); margin-bottom:4px; }
-    .c-node span { font-size:13px; line-height:1.4; color:var(--text-muted); }
-    .scenarios { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:18px; }
-    .sc { background:var(--surface); border:1px solid var(--border-subtle); border-left:4px solid var(--sc-c, var(--g-red)); border-radius:14px; padding:20px 22px; box-shadow:var(--shadow-sm); }
-    .sc-tag { font:700 11px var(--font-mono); letter-spacing:1px; text-transform:uppercase; color:var(--sc-ink, var(--red-ink)); margin-bottom:6px; }
-    .sc h3 { margin:0 0 8px; font:600 18px var(--font-display); color:var(--text); }
-    .sc p { margin:0 0 10px; font-size:14px; line-height:1.5; color:var(--text-muted); }
-    .sc .plug { font:600 13px var(--font-body); color:var(--green-ink); background:color-mix(in srgb, var(--g-green) 9%, var(--surface)); border:1px solid color-mix(in srgb, var(--g-green) 30%, transparent); border-radius:10px; padding:9px 12px; }
-    @media (max-width: 960px) { .chain-bar, .scenarios { grid-template-columns:1fr; } }
+    [class*="-img-dark"]  { display: none  !important; }
+    [class*="-img-light"] { display: block !important; }
+    html.theme-dark [class*="-img-dark"]  { display: block !important; }
+    html.theme-dark [class*="-img-light"] { display: none  !important; }
+    .rail-attention { border-left: 4px solid var(--g-yellow) !important; }
+    .rail-stop      { border-left: 4px solid var(--g-red)    !important; }
+    .rail-verified  { border-left: 4px solid var(--g-green)  !important; }
   </style>
 </head>
-<body style="background:var(--canvas); color:var(--text); margin:0;">
-  <header class="executive-top-nav" style="backdrop-filter:blur(20px); background:color-mix(in srgb, var(--surface) 88%, transparent); border-bottom:1px solid var(--border-subtle); padding:14px max(24px,4vw); position:fixed; top:0; left:0; right:0; z-index:1000; display:flex; justify-content:space-between; align-items:center;">
-    <a href="../../index.html" style="display:flex; align-items:center; gap:14px; text-decoration:none;">
-      <img src="../../assets/media/wip/image25.png" alt="Google Cloud" style="height:30px;">
-      <div style="width:1px; height:20px; background:var(--border-subtle);"></div>
-      <span style="font-family:var(--font-mono); font-size:11.5px; font-weight:700; color:var(--text); letter-spacing:1.5px; text-transform:uppercase;">STAGE 03 // OPERATIONAL &amp; TAILINGS BARRIERS</span>
+<body style="background: var(--canvas); color: var(--text-muted); font-family: var(--font-display);">
+
+  <!-- Single-Page Executive Top Navigation Bar -->
+  <header class="executive-top-nav" style="backdrop-filter: blur(20px); background: rgba(248, 249, 252, 0.85); border-bottom: 1px solid var(--border-subtle); padding: 14px max(24px, 4vw); position: fixed; top: 0; left: 0; right: 0; z-index: 1000; display: flex; justify-content: space-between; align-items: center;">
+    <a href="../../index.html" style="display: flex; align-items: center; gap: 14px; text-decoration: none;">
+      <img src="../../assets/media/wip/image25.png" alt="Google Cloud" style="height: 32px; width: auto;">
+      <div style="width: 1px; height: 20px; background: var(--surface-sunk);"></div>
+      <span style="font-family: var(--font-mono); font-size: 11.5px; font-weight: 700; color: var(--text); letter-spacing: 1.5px; text-transform: uppercase;">STAGE 03 // SWISS CHEESE MODEL &amp; PLUGS</span>
     </a>
-    <nav style="display:flex; align-items:center; gap:14px;">
-      <button class="theme-toggle-btn" onclick="toggleTheme()"></button>
-      <a href="01_capital_reality.html" style="font:700 13px var(--font-display); color:var(--text-muted); text-decoration:none; padding:5px 10px; border-radius:6px; background:var(--surface-sunk);">← Prev Page</a>
-      <span style="font:700 13px var(--font-mono); color:var(--blue-ink);">03 / 16</span>
-      <a href="03_great_crew_change.html" style="font:700 13px var(--font-display); color:var(--blue-ink); text-decoration:none; padding:5px 12px; border-radius:6px; background:rgba(49,134,255,0.12);">Next Page →</a>
-      <a href="../../index.html" style="font:700 12.5px var(--font-display); color:#000; background:#FFF; border:1px solid var(--border-subtle); padding:6px 14px; border-radius:20px; text-decoration:none;">All Slides ↗</a>
+    <nav style="display: flex; align-items: center; gap: 16px;">
+      <button class="theme-toggle-btn" onclick="toggleTheme()" title="Switch to Dark Mode">
+        <span style="font-size: 13px; line-height: 1;">🌙</span>
+        <span>Dark Mode</span>
+      </button>
+      <a href="01_capital_reality.html" style="font-family: var(--font-display); font-size: 13.5px; font-weight: 700; color: var(--text-dim); text-decoration: none; padding: 4px 10px; border-radius: 6px; background: var(--surface-sunk); transition: color 0.2s;">← Prev Page</a>
+      <span style="font-family: var(--font-mono); font-size: 13px; color: var(--g-blue); font-weight: 700;">03 / 16</span>
+      <a href="03_great_crew_change.html" style="font-family: var(--font-display); font-size: 13.5px; font-weight: 700; color: var(--blue-ink); text-decoration: none; padding: 4px 10px; border-radius: 6px; background: rgba(49, 134, 255, 0.10); transition: color 0.2s;">Next Page →</a>
+      <a href="../../index.html" style="font-family: var(--font-display); font-size: 12.5px; font-weight: 700; color: #000; background: #FFF; padding: 6px 14px; border-radius: 20px; text-decoration: none; margin-left: 8px;">
+        All Slides ↗
+      </a>
     </nav>
   </header>
 
-  <main class="nr-wrap">
-    <div class="nr-kick"><i></i>The Swiss Cheese Model in Mining &amp; Metals</div>
-    <h1 class="nr-h1">Major losses happen when quiet silo defects align</h1>
-    <p class="nr-sub">A tailings failure, a pit-wall slip, a frozen smelter potline, or a 2% metallurgical recovery drop is rarely one person's mistake. It is what happens when geological, planning, dispatch, and plant systems quietly disagree across shift handoffs.</p>
+  <!-- Main Viewport -->
+  <main id="viewport-scaler" style="padding-top: 60px;">
+    <section class="slide narrative-stage" id="stage-02" style="min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding: 100px max(24px, 4vw); position: relative; background: var(--canvas);">
+      <div class="editorial-container" style="max-width: 1440px; margin: 0 auto; width: 100%; position: relative; z-index: 2;">
 
-    <div class="chain-bar">
-      <div class="c-node"><b>1 · Latent Defect</b><strong>In one layer</strong><span>Piezometer drift, BMM shift, or lab bias sits unnoticed.</span></div>
-      <div class="c-node"><b>2 · Holes Align</b><strong>Across silos</strong><span>Radar, LIMS, Dispatch &amp; DCS never cross-check each other.</span></div>
-      <div class="c-node"><b>3 · Wrong Belief</b><strong>Critical failure</strong><span>Crews trust a stale dig-line, freeboard, or pot superheat.</span></div>
-      <div class="c-node"><b>4 · Business Risk</b><strong>Capital &amp; license</strong><span>DGMS stoppage, GISTM breach, or forced relining outage.</span></div>
-      <div class="c-node"><b>5 · Growth Lost</b><strong>Permanent loss</strong><span>Metal lost to tailings or ore abandoned behind a failed wall.</span></div>
-    </div>
+        <!-- 1. Header: Eyebrow Kicker & Interactive State Switcher -->
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 14px;">
+          <div class="title-kicker" style="display: flex; align-items: center; gap: 10px;">
+            <span class="kicker-bar" style="width: 24px; height: 3px; background: var(--gemini-spark); border-radius: 2px;"></span>
+            <span style="color: var(--text); font-family: var(--font-display); font-size: 13px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase;">JAMES REASON’S SWISS CHEESE MODEL</span>
+            <span style="color: var(--border-hairline);">//</span>
+            <span style="color: var(--text-dim); font-family: var(--font-mono); font-size: 13px; letter-spacing: 0.5px;">MINING, TAILINGS &amp; SMELTER LATENT RISK</span>
+          </div>
 
-    <div class="scenarios">
-      <div class="sc" style="--sc-c:var(--g-red); --sc-ink:var(--red-ink);">
-        <div class="sc-tag">Tailings &amp; GISTM Barrier</div>
-        <h3>Phreatic Rise + InSAR Creep + Monsoon Freeboard</h3>
-        <p>Piezometers sit in one portal, satellite InSAR in a monthly consultant PDF, and mill thickener water-return in PI. Individually they look manageable; aligned during a storm, they breach embankment stability.</p>
-        <div class="plug">Agent Plug: Continuous multi-sensor TSF fusion against OMS TARP &amp; all 77 GISTM clauses.</div>
+          <!-- Tactile Executive State Selector -->
+          <div style="display: inline-flex; background: var(--surface-sunk); padding: 4px; border-radius: 30px; border: 1px solid var(--border-subtle); box-shadow: 0 4px 20px rgba(18,19,23,.14);">
+            <button id="s2-btn-legacy" onclick="setCheeseState('legacy')" style="font-family: var(--font-display); font-size: 12.5px; font-weight: 700; padding: 6px 16px; background: var(--g-blue); border: 1px solid var(--g-blue); color: #FFF; border-radius: 20px; cursor: pointer; transition: all 0.25s;">
+              ● Baseline: 3 Aligned Vulnerabilities
+            </button>
+            <button id="s2-btn-agentic" onclick="setCheeseState('agentic')" style="font-family: var(--font-display); font-size: 12.5px; font-weight: 700; padding: 6px 16px; background: transparent; border: 1px solid transparent; color: var(--text-dim); border-radius: 20px; cursor: pointer; transition: all 0.25s;">
+              🛡 Fortified: Autonomous Agents
+            </button>
+          </div>
+        </div>
+
+        <!-- 2. Monumental Billboard Display Headline -->
+        <h2 style="font-family: var(--font-display); font-size: clamp(30px, 3.4vw, 46px); font-weight: 800; line-height: 1.15; letter-spacing: -1.2px; color: var(--text); max-width: 1400px; margin: 0 0 8px 0;">
+          <span id="s2-headline-main">A major incident is <span class="au-display-grad">never a single failure.</span></span>
+        </h2>
+
+        <!-- Subheading -->
+        <p id="s2-headline-accent" style="font-family: var(--font-display); font-size: clamp(17px, 1.3vw, 22px); font-weight: 600; line-height: 1.4; color: var(--text-dim); margin: 0 0 10px 0; max-width: 1200px; transition: color 0.3s ease, margin-bottom 0.3s ease; white-space: nowrap;">It’s the quiet alignment of invisible gaps.</p>
+
+        <!-- 3. Secondary Voice / Narrative Lead -->
+        <p id="s2-narrative-lead" style="font-size: clamp(14.5px, 1.05vw, 16.5px); line-height: 1.6; color: var(--text-dim); max-width: 1080px; margin: 0 0 22px 0; font-weight: 400; transition: color 0.3s ease;">
+          From tailings dam liquefaction (GISTM) and pit-wall collapses to underground strata falls, mine-to-mill recovery drops, and smelter potline freezes — catastrophes happen when siloed telemetry, geology, and shift handovers quietly align.
+        </p>
+
+        <!-- 4. The 3D Render Canvas -->
+        <div style="position: relative; width: 100%; margin-bottom: 22px;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; flex-wrap: wrap; gap: 10px;">
+            <div style="font-family: var(--font-mono); font-size: 11px; font-weight: 700; color: var(--text); letter-spacing: 1.5px; text-transform: uppercase; display: flex; align-items: center; gap: 8px;">
+              <span style="display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--g-blue);"></span>
+              <span>BARRIER TOPOLOGY // GEOLOGY · MINE &amp; FLEET · PLANT &amp; SMELTER · TSF &amp; STATUTORY</span>
+            </div>
+
+            <div id="s2-status-pill" style="font-family: var(--font-mono); font-size: 11.5px; font-weight: 600; color: var(--text-dim); letter-spacing: 0.8px; text-transform: uppercase; display: flex; align-items: center; gap: 8px;">
+              <span id="s2-status-dot" style="display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--g-yellow);"></span>
+              <span id="s2-status-text">Latent Hazard Path: Unmonitored Cross-Discipline Vulnerabilities</span>
+            </div>
+          </div>
+
+          <div class="cheese-canvas" style="position: relative; width: 100%; max-height: 460px; aspect-ratio: 16/9; overflow: hidden; border-radius: 12px; border: 1px solid var(--border-subtle); background: var(--surface); box-shadow: 0 16px 40px rgba(18,19,23,.14);">
+            <img id="s2-img-baseline" class="cheese-img-dark" src="../../assets/media/photos/swiss_cheese_clean_baseline.jpg" alt="Swiss Cheese Latent Failure Vector" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center; transition: opacity 0.5s ease; opacity: 1;">
+            <img id="s2-img-baseline-light" class="cheese-img-light" src="../../assets/media/photos/swiss_cheese_clean_baseline_light.jpg" alt="Swiss Cheese Latent Failure Vector" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center; transition: opacity 0.5s ease; opacity: 1;">
+            <img id="s2-img-fortified" class="cheese-img-dark" src="../../assets/media/photos/swiss_cheese_clean_fortified.jpg" alt="Fortified Autonomous Agents Sealing Gaps" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center; transition: opacity 0.5s ease; opacity: 0; pointer-events: none;">
+            <img id="s2-img-fortified-light" class="cheese-img-light" src="../../assets/media/photos/swiss_cheese_clean_fortified_light.jpg" alt="Fortified Autonomous Agents Sealing Gaps" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center; transition: opacity 0.5s ease; opacity: 0; pointer-events: none;">
+          </div>
+        </div>
+
       </div>
-      <div class="sc" style="--sc-c:var(--g-yellow); --sc-ink:var(--yellow-ink);">
-        <div class="sc-tag">Mine-to-Mill Recovery Barrier</div>
-        <h3>Blast Heave + Shovel Routing + Mill Hardness Lag</h3>
-        <p>Blast movement shifts ore boundaries, trucks mis-route high-grade ore to waste, and hard oxidised ore hits the SAG mill four hours before the next lab assay updates flotation reagents.</p>
-        <div class="plug">Agent Plug: Automated BMM polygon shift, live Dispatch mis-route watchdog &amp; 4-hr forward SAG/flotation advisory.</div>
-      </div>
-      <div class="sc" style="--sc-c:var(--g-purple); --sc-ink:var(--purple-ink);">
-        <div class="sc-tag">Geotechnical &amp; Underground Barrier</div>
-        <h3>Slope Radar Alarm Fatigue + Pore Pressure + PPV</h3>
-        <p>Hundreds of rain and dust radar alerts mask a genuine inverse-velocity acceleration on a highwall, or underground roof convergence and gas drift go uncorrelated across shifts.</p>
-        <div class="plug">Agent Plug: Inverse-velocity + piezometer + rainfall fusion that surfaces true acceleration to the Geotech Engineer.</div>
-      </div>
-      <div class="sc" style="--sc-c:var(--g-blue); --sc-ink:var(--blue-ink);">
-        <div class="sc-tag">Smelter Thermal Integrity Barrier</div>
-        <h3>Bath Ratio Drift + Voltage Noise + Grid Instability</h3>
-        <p>Cold-superheat 'sick pots' and refractory shell hot-spots creep for days inside historian tags until a power dip triggers a catastrophic potline freeze or molten run-out.</p>
-        <div class="plug">Agent Plug: Daily ranked sick-pot thermal shield &amp; shell thermography hot-spot early warning.</div>
-      </div>
-    </div>
+    </section>
   </main>
 
-  <aside class="floating-dock" style="display:flex; align-items:center; gap:12px; padding:10px 18px; background:var(--surface); border:1px solid var(--border-subtle); border-radius:30px; box-shadow:var(--shadow-md); position:fixed; bottom:20px; left:50%; transform:translateX(-50%); z-index:1000;">
-    <a href="01_capital_reality.html" style="background:var(--surface-sunk); color:var(--text-muted); width:32px; height:32px; border-radius:50%; display:flex; align-items:center; justify-content:center; text-decoration:none;">◀</a>
-    <div style="font:700 12.5px var(--font-mono); color:var(--text-muted);">STAGE 03 // OPERATIONAL &amp; TAILINGS BARRIERS</div>
-    <a href="03_great_crew_change.html" style="background:var(--g-blue); color:#FFF; padding:7px 16px; border-radius:20px; font:700 13.5px var(--font-display); text-decoration:none;">Next Page ▶</a>
+  <!-- Floating Page Dock -->
+  <aside class="floating-dock" style="display: flex; align-items: center; gap: 12px; padding: 10px 18px; background: var(--surface); border: 1px solid var(--border); border-radius: 30px; backdrop-filter: blur(12px); box-shadow: 0 10px 30px rgba(18,19,23,.14); position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); z-index: 1000;">
+    <a href="01_capital_reality.html" style="background: var(--surface-sunk); border: 1px solid var(--border); color: var(--text-muted); width: 34px; height: 34px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 14px; text-decoration: none;">
+      ◀
+    </a>
+    <div style="font-family: var(--font-mono); font-size: 13.5px; font-weight: 700; color: var(--text-muted); white-space: nowrap;">
+      STAGE 03 // SWISS CHEESE MODEL &amp; PLUGS
+    </div>
+    <a href="03_great_crew_change.html" style="background: var(--g-blue); border: none; color: #FFF; padding: 7px 16px; border-radius: 20px; font-family: var(--font-display); font-size: 14px; font-weight: 700; text-decoration: none; display: flex; align-items: center; gap: 6px;">
+      <span>Next Page</span>
+      <span>▶</span>
+    </a>
   </aside>
+
+  <script>
+    function setCheeseState(state) {
+      const btnLegacy = document.getElementById('s2-btn-legacy');
+      const btnAgentic = document.getElementById('s2-btn-agentic');
+      const imgBaseline = document.getElementById('s2-img-baseline');
+      const imgBaselineLight = document.getElementById('s2-img-baseline-light');
+      const imgFortified = document.getElementById('s2-img-fortified');
+      const imgFortifiedLight = document.getElementById('s2-img-fortified-light');
+      const headlineMain = document.getElementById('s2-headline-main');
+      const headlineAccent = document.getElementById('s2-headline-accent');
+      const narrativeLead = document.getElementById('s2-narrative-lead');
+      const statusDot = document.getElementById('s2-status-dot');
+      const statusText = document.getElementById('s2-status-text');
+
+      if (state === 'agentic') {
+        btnAgentic.style.background = 'var(--g-blue)';
+        btnAgentic.style.borderColor = 'var(--g-blue)';
+        btnAgentic.style.color = '#FFF';
+        btnLegacy.style.background = 'transparent';
+        btnLegacy.style.borderColor = 'transparent';
+        btnLegacy.style.color = 'var(--text-dim)';
+        imgFortified.style.opacity = '1';
+        imgFortifiedLight.style.opacity = '1';
+        imgBaseline.style.opacity = '0.12';
+        imgBaselineLight.style.opacity = '0.12';
+        headlineMain.innerHTML = 'Every latent vulnerability is <span class="au-display-grad">intercepted before it aligns.</span>';
+        headlineAccent.style.color = 'var(--green-ink)';
+        headlineAccent.innerHTML = 'Permanently sealed at source by deterministic physics&nbsp;Agents.';
+        statusDot.style.background = 'var(--g-green)';
+        statusDot.style.boxShadow = '0 0 10px rgba(0, 175, 87, 0.45)';
+        statusText.style.color = 'var(--green-ink)';
+        statusText.innerText = 'Active Defense: Autonomous Agents Sealing Pit, Mill, Smelter & TSF Barriers';
+      } else {
+        btnLegacy.style.background = 'var(--g-blue)';
+        btnLegacy.style.borderColor = 'var(--g-blue)';
+        btnLegacy.style.color = '#FFF';
+        btnAgentic.style.background = 'transparent';
+        btnAgentic.style.borderColor = 'transparent';
+        btnAgentic.style.color = 'var(--text-dim)';
+        imgFortified.style.opacity = '0';
+        imgFortifiedLight.style.opacity = '0';
+        imgBaseline.style.opacity = '1';
+        imgBaselineLight.style.opacity = '1';
+        headlineMain.innerHTML = 'A major incident is <span class="au-display-grad">never a single failure.</span>';
+        headlineAccent.style.color = 'var(--text-dim)';
+        headlineAccent.innerText = 'It’s the quiet alignment of invisible gaps.';
+        narrativeLead.innerHTML = 'From tailings dam liquefaction (GISTM) and pit-wall collapses to underground strata falls, mine-to-mill recovery drops, and smelter potline freezes — catastrophes happen when siloed telemetry, geology, and shift handovers quietly align.';
+        statusDot.style.background = 'var(--g-yellow)';
+        statusDot.style.boxShadow = 'none';
+        statusText.style.color = 'var(--text-dim)';
+        statusText.innerText = 'Latent Hazard Path: Unmonitored Cross-Discipline Vulnerabilities';
+      }
+    }
+  </script>
 </body>
 </html>

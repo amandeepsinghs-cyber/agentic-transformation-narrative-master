@@ -624,7 +624,7 @@
      (~18,000 staff, ~10 major open-pit/underground mines, ~50 MTPA ROM ore,
      4 concentrators, 2 smelters/refineries, 10 tailings facilities). */
   defaults("VALUE_SEATS", {
-    P56: 75, P57: 35, P58: 90, P59: 80, P60: 45, P61: 60, P62: 30, P63: 110, P64: 40, P65: 85, P66: 70, P67: 65, P68: 25, P69: 95, P70: 55
+    P56: 75, P57: 35, P58: 90, P59: 80, P60: 45, P61: 60, P62: 30, P63: 110, P64: 40, P65: 85, P66: 70, P67: 65, P68: 25, P69: 95, P70: 55, P71: 65, P72: 45, P73: 80
   });
 
   defaults("ASSET_CAPITAL", {
@@ -633,7 +633,9 @@
     P63: { form: "time", asset: "Primary shovel-truck haulage circuits", units: 40, unitLabel: "loading circuits", hoursPerYear: 7000, share: 0.003, ratePerHour: 120000, basis: "0.30% of effective haulage circuit hours recovered (~21 h/circuit/yr) by eliminating shift-changeover dead time and queue/hang bottlenecks", source: "~40 primary shovel/excavator circuits across 10 mines at ₹1.2 L/circuit-hour marginal value; recovering ~21 hrs/yr per circuit (~3.5 min/day) is conservative vs 15–30 min typical changeover drag." },
     P65: { form: "volume", asset: "Concentrator metallurgical recovery & throughput", qtyPerYear: 35000000, qtyLabel: "tonnes milled", share: 0.0025, ratePerQty: 2200, basis: "0.25% incremental metallurgical value recovered through proactive ore-hardness SAG tuning and flotation reagent stabilisation", source: "~35 MTPA milled across 4 concentrators; ₹2,200/t contained-metal netback. Capturing 0.25% (~0.25 percentage points of recovery) is a conservative fraction of typical 1–2% recovery swings during ore-domain transitions." },
     P66: { form: "time", asset: "Smelter potlines & flash furnace trains", units: 6, unitLabel: "smelter trains", hoursPerYear: 8760, share: 0.002, ratePerHour: 1200000, basis: "0.20% of smelter train calendar hours recovered (~17.5 h/train/yr) via early sick-pot intervention and thermal-balance stability", source: "6 major smelter/refinery trains at ₹12 L/train-hour contribution margin." },
-    P70: { form: "volume", asset: "Mine-to-port ore blending & demurrage shield", qtyPerYear: 30000000, qtyLabel: "tonnes railed & shipped", share: 0.0012, ratePerQty: 1400, basis: "0.12% of shipped cargo value preserved by avoiding grade penalty cliffs, rail siding detention, and vessel demurrage", source: "~30 MTPA bulk ore/concentrate shipped; ₹1,400/t blended netback & freight exposure." }
+    P70: { form: "volume", asset: "Mine-to-port ore blending & demurrage shield", qtyPerYear: 30000000, qtyLabel: "tonnes railed & shipped", share: 0.0012, ratePerQty: 1400, basis: "0.12% of shipped cargo value preserved by avoiding grade penalty cliffs, rail siding detention, and vessel demurrage", source: "~30 MTPA bulk ore/concentrate shipped; ₹1,400/t blended netback & freight exposure." },
+    P72: { form: "volume", asset: "MDO & overburden removal (OBR) BCM billing integrity", qtyPerYear: 120000000, qtyLabel: "BCM excavated", share: 0.0025, ratePerQty: 160, basis: "0.25% of annual outsourced OB excavation spend protected via drone LiDAR BCM reconciliation, lead-slab audit, and PVF verification", source: "~120M BCM/yr outsourced OB removal across ~10 mines at ~₹160/BCM blended rate; recovering 0.25% is conservative vs 1–3% typical swell-factor and lead-slab leakage." },
+    P73: { form: "time", asset: "Critical-path mill & primary shovel stockout avoidance", units: 14, unitLabel: "mills & primary shovels", hoursPerYear: 8000, share: 0.002, ratePerHour: 250000, basis: "0.20% of critical-path asset calendar hours recovered (~16 h/asset/yr) by linking VHMS/PI condition alerts to long-lead OEM spares and sister-mine pooling", source: "4 concentrator SAG/ball lines + 10 primary shovels at ₹2.5 L/hr blended critical-path downtime cost." }
   });
 
   defaults("ASSET_RISK", {

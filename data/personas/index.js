@@ -2901,5 +2901,125 @@ window.PERSONA_INDEX = [
       "Laytime, Demurrage & Despatch Audit Sieve",
       "Supply-Chain Disruption & Re-Allocation Synthesizer"
     ]
+  },
+  {
+    "id": "P71",
+    "title": "Mining Procurement & TBE Category Manager",
+    "person": "",
+    "segment": "Natural Resources — Procurement & Contracts",
+    "segmentLong": "Natural Resources — Procurement & Contracts",
+    "tier": "",
+    "core20": false,
+    "aliases": [
+      "Strategic Sourcing Manager (Mining)",
+      "Category Manager — HEMM/Explosives/Consumables",
+      "Materials Management Officer (PSU)"
+    ],
+    "avatar": "avatars/P71_persona.jpg",
+    "thumb": "avatars/thumbs/P71_thumb.jpg",
+    "initials": "MP",
+    "agentFocus": "",
+    "governingStandards": "",
+    "domains": [
+      "natural_resources"
+    ],
+    "primaryDomain": "natural_resources",
+    "crossCutting": false,
+    "groups": {
+      "natural_resources": "Procurement & Contracts"
+    },
+    "valueSplit": {
+      "natural_resources": 1.0
+    },
+    "agentCount": 6,
+    "savedHours": 8.7,
+    "agentNames": [
+      "Technical Bid Evaluation (TBE) & Deviation Matrix Sieve",
+      "Wear-Life TCO & Lifecycle Costing (LCC) Evaluator",
+      "Explosives PVF & Commodity-Index Escalation Auditor",
+      "L1 Predatory-Bid & Cross-Mine Rate-Parity Watchdog",
+      "Vendor Credentialing, MII & Statutory Approval Verifier",
+      "CVC Audit-Ready Tender Justification Compiler"
+    ]
+  },
+  {
+    "id": "P72",
+    "title": "MDO & Overburden Removal (OBR) Contracts Manager",
+    "person": "",
+    "segment": "Natural Resources — Procurement & Contracts",
+    "segmentLong": "Natural Resources — Procurement & Contracts",
+    "tier": "",
+    "core20": false,
+    "aliases": [
+      "Mining Contracts Manager",
+      "Outsourcing & MDO Billing Lead",
+      "Excavation Contract Administrator"
+    ],
+    "avatar": "avatars/P72_persona.jpg",
+    "thumb": "avatars/thumbs/P72_thumb.jpg",
+    "initials": "MO",
+    "agentFocus": "",
+    "governingStandards": "",
+    "domains": [
+      "natural_resources"
+    ],
+    "primaryDomain": "natural_resources",
+    "crossCutting": false,
+    "groups": {
+      "natural_resources": "Procurement & Contracts"
+    },
+    "valueSplit": {
+      "natural_resources": 1.0
+    },
+    "agentCount": 6,
+    "savedHours": 8.6,
+    "agentNames": [
+      "BCM Drone-Survey vs. Contractor Invoice Reconciler",
+      "Haul-Lead Distance & Lift-Slab Verification Sieve",
+      "Diesel & Labour Price-Escalation Formula Auditor",
+      "MDO Milestone, Liquidated-Damages & PBG Watchdog",
+      "Contractor Fleet & DGMS Safety-Clause Compliance Sieve",
+      "Measurement Book & Arbitration Evidence Compiler"
+    ]
+  },
+  {
+    "id": "P73",
+    "title": "MRO & Critical Spares Planner",
+    "person": "",
+    "segment": "Natural Resources — Procurement & Contracts",
+    "segmentLong": "Natural Resources — Procurement & Contracts",
+    "tier": "",
+    "core20": false,
+    "aliases": [
+      "Mining Inventory Optimization Lead",
+      "Critical Spares & Warehouse Superintendent",
+      "Reliability Materials Planner"
+    ],
+    "avatar": "avatars/P73_persona.jpg",
+    "thumb": "avatars/thumbs/P73_thumb.jpg",
+    "initials": "MC",
+    "agentFocus": "",
+    "governingStandards": "",
+    "domains": [
+      "natural_resources"
+    ],
+    "primaryDomain": "natural_resources",
+    "crossCutting": false,
+    "groups": {
+      "natural_resources": "Procurement & Contracts"
+    },
+    "valueSplit": {
+      "natural_resources": 1.0
+    },
+    "agentCount": 6,
+    "savedHours": 8.05,
+    "agentNames": [
+      "Condition-Linked Critical-Spare Stockout Shield",
+      "Cross-Mine Inventory Pooling & Transfer Optimizer",
+      "Material Master Deduplication & OEM Cross-Reference Sieve",
+      "Rotable Component Pool & Rebuild Turnaround Tracker",
+      "Shutdown & Reline Kitting Readiness Verifier",
+      "Slow/Obsolete Inventory & Working-Capital Release Sieve"
+    ]
   }
 ];

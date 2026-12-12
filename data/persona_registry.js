@@ -42,7 +42,8 @@ window.PERSONA_REGISTRY = {
       "Mine Operations & Fleet",
       "Processing & Metallurgy",
       "Tailings, HSE & ESG",
-      "Supply Chain & Commercial"
+      "Supply Chain & Commercial",
+      "Procurement & Contracts"
     ]
   },
   "personas": {
@@ -988,6 +989,45 @@ window.PERSONA_REGISTRY = {
       "crossCutting": false,
       "groups": {
         "natural_resources": "Supply Chain & Commercial"
+      },
+      "valueSplit": {
+        "natural_resources": 1.0
+      }
+    },
+    "P71": {
+      "domains": [
+        "natural_resources"
+      ],
+      "primaryDomain": "natural_resources",
+      "crossCutting": false,
+      "groups": {
+        "natural_resources": "Procurement & Contracts"
+      },
+      "valueSplit": {
+        "natural_resources": 1.0
+      }
+    },
+    "P72": {
+      "domains": [
+        "natural_resources"
+      ],
+      "primaryDomain": "natural_resources",
+      "crossCutting": false,
+      "groups": {
+        "natural_resources": "Procurement & Contracts"
+      },
+      "valueSplit": {
+        "natural_resources": 1.0
+      }
+    },
+    "P73": {
+      "domains": [
+        "natural_resources"
+      ],
+      "primaryDomain": "natural_resources",
+      "crossCutting": false,
+      "groups": {
+        "natural_resources": "Procurement & Contracts"
       },
       "valueSplit": {
         "natural_resources": 1.0
