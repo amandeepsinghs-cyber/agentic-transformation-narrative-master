@@ -78,11 +78,11 @@
 | **A07** | Compile IBM 5-year statutory Mining Plan deviation tracker and progressive reclamation progress pack | `[UNFC-2019 §F1]` | estate | B1 | Monthly | 1.75 hrs | assembly | **Agent 6: IBM Statutory Mining Plan Compliance Compiler** |
 | **A08** | Walk active benches and waste dumps to verify ground conditions, drainage, and ramp alignment | `[DGMS-MMR §106]` | task | B3 | Weekly | 2.0 hrs | physical | `❌` (Live Operations / Human) |
 | **A09** | Execute Lerchs-Grossmann pit shell optimisations inside GEOVIA Whittle | `[JORC-2012 §29]` | estate | B2 | Quarterly | 3.0 hrs | execution | `❌` (Monolith) |
-| **A10** | Chair weekly Mine-Mill-Maintenance alignment meeting to lock the 7-day rolling schedule | `[SME-MPE §10]` | estate | B3 | Weekly | 1.5 hrs | judgment | `❌` (Live Operations / Human) |
-| **A11** | Negotiate waste-dump sequencing and topsoil stockpiling with Environmental Lead | `[UNFC-2019 §E1]` | estate | B3 | Monthly | 1.0 hrs | judgment | `❌` (Live Operations / Human) |
-| **A12** | Review geotechnical slope-angle revisions with Geotechnical Engineer | `[SME-MPE §8]` | well | B3 | Monthly | 1.5 hrs | judgment | `❌` (Live Operations / Human) |
+| **A10** | Chair weekly Mine-Mill-Maintenance alignment meeting to lock the 7-day rolling schedule | `[SME-MPE §10]` | estate | B1 | Weekly | 1.5 hrs | consistency | Covered in Agent 2 |
+| **A11** | Negotiate waste-dump sequencing and topsoil stockpiling with Environmental Lead | `[UNFC-2019 §E1]` | estate | B1 | Monthly | 1.0 hrs | traceability | Covered in Agent 6 |
+| **A12** | Review geotechnical slope-angle revisions with Geotechnical Engineer | `[SME-MPE §8]` | well | B1 | Monthly | 1.5 hrs | calculation | Covered in Agent 4 |
 | **A13** | Approve emergency re-sequencing when monsoon flooding or pit-wall slip blocks a primary ramp | `[DGMS-MMR §127]` | well | B3 | Event | 2.0 hrs | judgment | `❌` (Live Operations / Human) |
-| **A14** | Present annual Life-of-Mine (LoM) capex and stripping budget to executive committee | `[JORC-2012 §29]` | estate | B3 | Quarterly | 2.0 hrs | judgment | `❌` (Live Operations / Human) |
+| **A14** | Present annual Life-of-Mine (LoM) capex and stripping budget to executive committee | `[JORC-2012 §29]` | estate | B1 | Quarterly | 2.0 hrs | assembly | Covered in Agent 5 |
 | **A15** | Coach junior planners on Deswik macros and haulage network modelling | `[SME-MPE §1]` | task | B3 | Weekly | 1.0 hrs | judgment | `❌` (Live Operations / Human) |
 
 ### Action Analysis (Two-Liners)
@@ -120,21 +120,25 @@
 * **A09 · Execute Lerchs-Grossmann pit shell optimisations inside GEOVIA Whittle (B2, `[JORC-2012 §29]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Solved by incumbent monolith system of record.
-* **A10 · Chair weekly Mine-Mill-Maintenance alignment meeting to lock the 7-day rolling schedule (B3, `[SME-MPE §10]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A11 · Negotiate waste-dump sequencing and topsoil stockpiling with Environmental Lead (B3, `[UNFC-2019 §E1]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A12 · Review geotechnical slope-angle revisions with Geotechnical Engineer (B3, `[SME-MPE §8]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
+* **A10 · Chair weekly Mine-Mill-Maintenance alignment meeting to lock the 7-day rolling schedule (B1, `[SME-MPE §10]`)**:
+  * *Today*: Mine Planner manually merges fleet PM schedules, shovel availability, and mill feed-grade targets into a weekly alignment deck.
+  * *Failure Mode*: Hidden maintenance-vs-production clashes break the 7-day rolling plan mid-week and starve the crusher.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 2: Fleet Maintenance-to-Schedule Conflict Resolver)**.
+* **A11 · Negotiate waste-dump sequencing and topsoil stockpiling with Environmental Lead (B1, `[UNFC-2019 §E1]`)**:
+  * *Today*: Planner manually reconciles waste-dump lift heights, topsoil-stockpile balances, and EC/IBM progressive-reclamation rules in spreadsheets.
+  * *Failure Mode*: Non-compliant dump sequencing breaches statutory IBM mining-plan limits and inflates re-handling haul costs.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 6: IBM Statutory Mining Plan Compliance Compiler)**.
+* **A12 · Review geotechnical slope-angle revisions with Geotechnical Engineer (B1, `[SME-MPE §8]`)**:
+  * *Today*: Planner manually recalculates stripping ratio, ramp geometry, and ore-release tonnage impact whenever geotechnical slope angles are revised.
+  * *Failure Mode*: Delayed pit-shell re-evaluation masks ore-release shortfalls until shovels hit the revised wall.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 4: Statutory Bench Geometry & Geotech Compliance Auditor)**.
 * **A13 · Approve emergency re-sequencing when monsoon flooding or pit-wall slip blocks a primary ramp (B3, `[DGMS-MMR §127]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A14 · Present annual Life-of-Mine (LoM) capex and stripping budget to executive committee (B3, `[JORC-2012 §29]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
+* **A14 · Present annual Life-of-Mine (LoM) capex and stripping budget to executive committee (B1, `[JORC-2012 §29]`)**:
+  * *Today*: Planner manually consolidates Life-of-Mine stripping volumes, fleet capex, and cut-off scenarios into executive budget packs.
+  * *Failure Mode*: Version drift across LoM spreadsheets obscures capital sensitivity to grade decline and haul-distance growth.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 5: Cut-Off Grade & Stripping-Ratio Scenario Synthesizer)**.
 * **A15 · Coach junior planners on Deswik macros and haulage network modelling (B3, `[SME-MPE §1]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.

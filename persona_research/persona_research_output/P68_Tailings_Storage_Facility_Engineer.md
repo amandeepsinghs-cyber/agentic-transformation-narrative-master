@@ -80,9 +80,9 @@
 | **A09** | Maintain piezometer data-logger telemetry gateways and solar power units | `[GISTM-2020 §7]` | estate | B2 | Weekly | 0.75 hrs | execution | `❌` (Monolith) |
 | **A10** | Approve tailings deposition plan switches and embankment stage-raise construction sign-offs | `[GISTM-2020 §6]` | estate | B3 | Weekly | 1.5 hrs | judgment | `❌` (Live Operations / Human) |
 | **A11** | Activate TSF Red TARP and downstream community evacuation alerts during dam-integrity emergencies | `[GISTM-2020 §13]` | estate | B3 | Event | 2.0 hrs | judgment | `❌` (Live Operations / Human) |
-| **A12** | Host Engineer of Record (EoR) and Independent Tailings Review Board (ITRB) site inspections | `[GISTM-2020 §10]` | estate | B3 | Quarterly | 4.0 hrs | judgment | `❌` (Live Operations / Human) |
-| **A13** | Coordinate decant return-water pumping with Concentrator Plant Manager | `[ANCOLD-2019 §4]` | estate | B3 | Daily | 0.75 hrs | judgment | `❌` (Live Operations / Human) |
-| **A14** | Sign off annual Dam Safety Review (DSR) action-closure verification | `[GISTM-2020 §10]` | estate | B3 | Event | 1.5 hrs | judgment | `❌` (Live Operations / Human) |
+| **A12** | Host Engineer of Record (EoR) and Independent Tailings Review Board (ITRB) site inspections | `[GISTM-2020 §10]` | estate | B1 | Quarterly | 4.0 hrs | assembly | Covered in Agent 5 |
+| **A13** | Coordinate decant return-water pumping with Concentrator Plant Manager | `[ANCOLD-2019 §4]` | estate | B1 | Daily | 0.75 hrs | consistency | Covered in Agent 2 |
+| **A14** | Sign off annual Dam Safety Review (DSR) action-closure verification | `[GISTM-2020 §10]` | estate | B1 | Event | 1.5 hrs | traceability | Covered in Agent 5 |
 | **A15** | Supervise piezometer installation and CPTu geotechnical drilling on embankment raises | `[ICOLD-B181 §4]` | task | B3 | Event | 3.0 hrs | physical | `❌` (Live Operations / Human) |
 
 ### Action Analysis (Two-Liners)
@@ -126,15 +126,18 @@
 * **A11 · Activate TSF Red TARP and downstream community evacuation alerts during dam-integrity emergencies (B3, `[GISTM-2020 §13]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A12 · Host Engineer of Record (EoR) and Independent Tailings Review Board (ITRB) site inspections (B3, `[GISTM-2020 §10]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A13 · Coordinate decant return-water pumping with Concentrator Plant Manager (B3, `[ANCOLD-2019 §4]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A14 · Sign off annual Dam Safety Review (DSR) action-closure verification (B3, `[GISTM-2020 §10]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
+* **A12 · Host Engineer of Record (EoR) and Independent Tailings Review Board (ITRB) site inspections (B1, `[GISTM-2020 §10]`)**:
+  * *Today*: TSF Engineer spends weeks manually assembling piezometer hydrographs, InSAR maps, and construction QC logs into EoR and ITRB inspection packs.
+  * *Failure Mode*: Delayed or fragmented evidence packs limit independent review depth and trigger GISTM conformance observations.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 5: GISTM 77-Clause Conformance & ITRB Pack Compiler)**.
+* **A13 · Coordinate decant return-water pumping with Concentrator Plant Manager (B1, `[ANCOLD-2019 §4]`)**:
+  * *Today*: Engineer manually coordinates decant pond levels and return-water reclaim targets with Concentrator Plant Management via daily calls.
+  * *Failure Mode*: Uncoordinated pumping swings either reduce storm freeboard below safe limits or starve the mill of process water.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 2: TSF Water-Balance & Storm Freeboard Guardrail)**.
+* **A14 · Sign off annual Dam Safety Review (DSR) action-closure verification (B1, `[GISTM-2020 §10]`)**:
+  * *Today*: Engineer manually tracks Dam Safety Review (DSR) recommendations, design memos, and field verification photos across folders before sign-off.
+  * *Failure Mode*: Unverified closure of critical DSR actions leaves latent dam-integrity vulnerabilities unresolved.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 5: GISTM 77-Clause Conformance & ITRB Pack Compiler)**.
 * **A15 · Supervise piezometer installation and CPTu geotechnical drilling on embankment raises (B3, `[ICOLD-B181 §4]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.

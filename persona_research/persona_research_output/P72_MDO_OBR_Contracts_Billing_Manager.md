@@ -78,12 +78,12 @@
 | **A07** | Compile audit-proof Measurement Book (MB) reconciliation packs and dispute-resolution chronologies for arbitration/CVC review | `[CVC-Works §7]` | estate | B1 | Monthly | 1.75 hrs | assembly | **Agent 6: Measurement Book & Arbitration Evidence Compiler** |
 | **A08** | Witness physical joint boundary and bench-toe survey verification with contractor and mine surveyor | `[RICS-Surv §3]` | task | B3 | Monthly | 3.0 hrs | physical | `❌` (Live Operations / Human) |
 | **A09** | Negotiate contract change-orders, geological-strata variations, and monsoon force-majeure claims | `[CIL-MDO §11]` | estate | B3 | Monthly | 2.5 hrs | judgment | `❌` (Live Operations / Human) |
-| **A10** | Approve final monthly RA bill certification and penalty deductions | `[CVC-Works §5]` | estate | B3 | Monthly | 1.5 hrs | judgment | `❌` (Live Operations / Human) |
-| **A11** | Represent the operator in commercial arbitration and conciliation proceedings | `[CIL-MDO §14]` | estate | B3 | Event | 4.0 hrs | judgment | `❌` (Live Operations / Human) |
+| **A10** | Approve final monthly RA bill certification and penalty deductions | `[CVC-Works §5]` | estate | B1 | Monthly | 1.5 hrs | calculation | Covered in Agent 1 |
+| **A11** | Represent the operator in commercial arbitration and conciliation proceedings | `[CIL-MDO §14]` | estate | B1 | Event | 4.0 hrs | traceability | Covered in Agent 6 |
 | **A12** | Maintain SAP contract master limits and bank-guarantee repository | `[CVC-Works §4]` | estate | B2 | Weekly | 0.5 hrs | execution | `❌` (Monolith) |
 | **A13** | Inspect contractor dump-yard slope discipline and haul-road maintenance compliance in the pit | `[DGMS-Contr §4]` | task | B3 | Weekly | 1.5 hrs | physical | `❌` (Live Operations / Human) |
-| **A14** | Chair monthly MDO/OBR contractor performance review meetings with Mine Manager | `[CIL-MDO §5]` | estate | B3 | Monthly | 1.5 hrs | judgment | `❌` (Live Operations / Human) |
-| **A15** | Issue formal cure notices or contract termination warnings for chronic shortfall | `[CIL-MDO §12]` | estate | B3 | Event | 1.5 hrs | judgment | `❌` (Live Operations / Human) |
+| **A14** | Chair monthly MDO/OBR contractor performance review meetings with Mine Manager | `[CIL-MDO §5]` | estate | B1 | Monthly | 1.5 hrs | assembly | Covered in Agent 4 |
+| **A15** | Issue formal cure notices or contract termination warnings for chronic shortfall | `[CIL-MDO §12]` | estate | B1 | Event | 1.5 hrs | judgment | Covered in Agent 4 |
 
 ### Action Analysis (Two-Liners)
 
@@ -120,24 +120,28 @@
 * **A09 · Negotiate contract change-orders, geological-strata variations, and monsoon force-majeure claims (B3, `[CIL-MDO §11]`)**:
   * *Today*: Executed directly in the warehouse, field, negotiation room, or ERP monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or commercial human-judgment responsibility.
-* **A10 · Approve final monthly RA bill certification and penalty deductions (B3, `[CVC-Works §5]`)**:
-  * *Today*: Executed directly in the warehouse, field, negotiation room, or ERP monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or commercial human-judgment responsibility.
-* **A11 · Represent the operator in commercial arbitration and conciliation proceedings (B3, `[CIL-MDO §14]`)**:
-  * *Today*: Executed directly in the warehouse, field, negotiation room, or ERP monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or commercial human-judgment responsibility.
+* **A10 · Approve final monthly RA bill certification and penalty deductions (B1, `[CVC-Works §5]`)**:
+  * *Today*: Contracts Manager manually cross-checks drone BCM survey sheets, haul-lead slabs, and penalty clauses before certifying monthly MDO/OBR RA bills.
+  * *Failure Mode*: Billing overclaims or unapplied shortfall penalties leak crores before monthly invoice certification.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 1: BCM Drone-Survey vs. Contractor Invoice Reconciler)**.
+* **A11 · Represent the operator in commercial arbitration and conciliation proceedings (B1, `[CIL-MDO §14]`)**:
+  * *Today*: Manager manually compiles signed Measurement Books, hindrances registers, and survey chronologies for commercial arbitration proceedings.
+  * *Failure Mode*: Fragmented historical records weaken the operator's position in high-value MDO/OBR arbitration claims.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 6: Measurement Book & Arbitration Evidence Compiler)**.
 * **A12 · Maintain SAP contract master limits and bank-guarantee repository (B2, `[CVC-Works §4]`)**:
   * *Today*: Executed directly in the warehouse, field, negotiation room, or ERP monolith.
   * *Agent Candidate*: `❌ No`. Solved by incumbent monolith system of record.
 * **A13 · Inspect contractor dump-yard slope discipline and haul-road maintenance compliance in the pit (B3, `[DGMS-Contr §4]`)**:
   * *Today*: Executed directly in the warehouse, field, negotiation room, or ERP monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or commercial human-judgment responsibility.
-* **A14 · Chair monthly MDO/OBR contractor performance review meetings with Mine Manager (B3, `[CIL-MDO §5]`)**:
-  * *Today*: Executed directly in the warehouse, field, negotiation room, or ERP monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or commercial human-judgment responsibility.
-* **A15 · Issue formal cure notices or contract termination warnings for chronic shortfall (B3, `[CIL-MDO §12]`)**:
-  * *Today*: Executed directly in the warehouse, field, negotiation room, or ERP monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or commercial human-judgment responsibility.
+* **A14 · Chair monthly MDO/OBR contractor performance review meetings with Mine Manager (B1, `[CIL-MDO §5]`)**:
+  * *Today*: Manager manually pulls monthly contractor stripping progress, fleet availability, and safety KPIs into performance review packs.
+  * *Failure Mode*: Chronic contractor underperformance compounds over quarters before structured recovery plans are enforced.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 4: MDO Milestone, Liquidated-Damages & PBG Watchdog)**.
+* **A15 · Issue formal cure notices or contract termination warnings for chronic shortfall (B1, `[CIL-MDO §12]`)**:
+  * *Today*: Manager manually verifies cumulative milestone shortfalls, contractual grace periods, and PBG terms before issuing formal cure notices.
+  * *Failure Mode*: Procedurally flawed cure notices get challenged in arbitration and delay contractor replacement.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 4: MDO Milestone, Liquidated-Damages & PBG Watchdog)**.
 
 ---
 

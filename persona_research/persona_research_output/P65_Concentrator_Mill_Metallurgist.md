@@ -81,8 +81,8 @@
 | **A10** | Perform bench-scale laboratory flotation/leach kinetics tests on new ore-zone samples | `[AusIMM-Met §2]` | task | B3 | Weekly | 2.5 hrs | physical | `❌` (Live Operations / Human) |
 | **A11** | Inspect SAG/ball mill interior liners and grates during scheduled reline shutdowns | `[AusIMM-Met §4]` | task | B3 | Monthly | 3.0 hrs | physical | `❌` (Live Operations / Human) |
 | **A12** | Maintain AVEVA PI tag historian architecture and DCS alarm shelving tables | `[AusIMM-Met §5]` | estate | B2 | Weekly | 0.5 hrs | execution | `❌` (Monolith) |
-| **A13** | Approve plant reagent-suite changes or emergency bypass of damaged flotation banks | `[AusIMM-Met §6]` | estate | B3 | Event | 1.0 hrs | judgment | `❌` (Live Operations / Human) |
-| **A14** | Sign off monthly official metal-in-concentrate production statement | `[AMIRA-P754 §4]` | estate | B3 | Monthly | 1.0 hrs | judgment | `❌` (Live Operations / Human) |
+| **A13** | Approve plant reagent-suite changes or emergency bypass of damaged flotation banks | `[AusIMM-Met §6]` | estate | B1 | Event | 1.0 hrs | judgment | Covered in Agent 2 |
+| **A14** | Sign off monthly official metal-in-concentrate production statement | `[AMIRA-P754 §4]` | estate | B1 | Monthly | 1.0 hrs | traceability | Covered in Agent 3 |
 | **A15** | Lead plant chemical-safety drills (cyanide, xanthate, acid, lime handling) | `[AusIMM-Met §1]` | task | B3 | Monthly | 1.5 hrs | physical | `❌` (Live Operations / Human) |
 
 ### Action Analysis (Two-Liners)
@@ -130,12 +130,14 @@
 * **A12 · Maintain AVEVA PI tag historian architecture and DCS alarm shelving tables (B2, `[AusIMM-Met §5]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Solved by incumbent monolith system of record.
-* **A13 · Approve plant reagent-suite changes or emergency bypass of damaged flotation banks (B3, `[AusIMM-Met §6]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A14 · Sign off monthly official metal-in-concentrate production statement (B3, `[AMIRA-P754 §4]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
+* **A13 · Approve plant reagent-suite changes or emergency bypass of damaged flotation banks (B1, `[AusIMM-Met §6]`)**:
+  * *Today*: Metallurgist manually reviews froth trends, ore mineralogy, and historical reagent trials before approving reagent-suite changes or bank bypasses.
+  * *Failure Mode*: Reactive reagent switches destabilise flotation recovery and inflate collector/frother cost per tonne.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 2: Flotation Recovery & Reagent Optimisation Sieve)**.
+* **A14 · Sign off monthly official metal-in-concentrate production statement (B1, `[AMIRA-P754 §4]`)**:
+  * *Today*: Metallurgist manually reconciles daily weightometer, LIMS assay, and stockpile inventory sheets to prepare the monthly metal-in-concentrate statement.
+  * *Failure Mode*: Unreconciled AMIRA P754 mass-balance gaps distort reported metal production and delay financial close.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 3: AMIRA P754 Metal Accounting & Mass-Balance Sieve)**.
 * **A15 · Lead plant chemical-safety drills (cyanide, xanthate, acid, lime handling) (B3, `[AusIMM-Met §1]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.

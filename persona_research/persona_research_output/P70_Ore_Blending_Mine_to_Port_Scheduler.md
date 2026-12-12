@@ -79,11 +79,11 @@
 | **A08** | Inspect rail-siding rapid loading silos, stacker-reclaimers, and stockpile segregation physically | `[IR-FOIS §4]` | task | B3 | Weekly | 2.0 hrs | physical | `❌` (Live Operations / Human) |
 | **A09** | Witness port draft surveys and independent inspection-agency sampling at berth | `[ISO-3082 §5]` | task | B3 | Event | 2.5 hrs | physical | `❌` (Live Operations / Human) |
 | **A10** | Negotiate vessel laycan shifts, cargo swaps, and penalty waivers with buyers and shipbrokers | `[BIMCO-CP §4]` | estate | B3 | Weekly | 2.0 hrs | judgment | `❌` (Live Operations / Human) |
-| **A11** | Coordinate rake priority and siding maintenance windows with Indian Railways / port authorities | `[IR-FOIS §2]` | estate | B3 | Daily | 1.5 hrs | judgment | `❌` (Live Operations / Human) |
+| **A11** | Coordinate rake priority and siding maintenance windows with Indian Railways / port authorities | `[IR-FOIS §2]` | estate | B1 | Daily | 1.5 hrs | consistency | Covered in Agent 2 |
 | **A12** | Maintain SAP master data for material grades, freight lanes, and berth tariffs | `[BIMCO-CP §2]` | estate | B2 | Weekly | 0.5 hrs | execution | `❌` (Monolith) |
-| **A13** | Approve emergency spot-rail or road-bridging logistics during critical port stockouts | `[IR-FOIS §5]` | estate | B3 | Event | 1.0 hrs | judgment | `❌` (Live Operations / Human) |
-| **A14** | Sign off final commercial shipment specification and vessel release | `[IMSBC-Code §4]` | estate | B3 | Event | 0.75 hrs | judgment | `❌` (Live Operations / Human) |
-| **A15** | Lead monthly S&OP (Sales & Operations Planning) alignment between Mines, Rail, Port, and Marketing | `[BIMCO-CP §1]` | estate | B3 | Monthly | 2.0 hrs | judgment | `❌` (Live Operations / Human) |
+| **A13** | Approve emergency spot-rail or road-bridging logistics during critical port stockouts | `[IR-FOIS §5]` | estate | B1 | Event | 1.0 hrs | judgment | Covered in Agent 6 |
+| **A14** | Sign off final commercial shipment specification and vessel release | `[IMSBC-Code §4]` | estate | B1 | Event | 0.75 hrs | traceability | Covered in Agent 4 |
+| **A15** | Lead monthly S&OP (Sales & Operations Planning) alignment between Mines, Rail, Port, and Marketing | `[BIMCO-CP §1]` | estate | B1 | Monthly | 2.0 hrs | assembly | Covered in Agent 1 |
 
 ### Action Analysis (Two-Liners)
 
@@ -123,21 +123,25 @@
 * **A10 · Negotiate vessel laycan shifts, cargo swaps, and penalty waivers with buyers and shipbrokers (B3, `[BIMCO-CP §4]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A11 · Coordinate rake priority and siding maintenance windows with Indian Railways / port authorities (B3, `[IR-FOIS §2]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
+* **A11 · Coordinate rake priority and siding maintenance windows with Indian Railways / port authorities (B1, `[IR-FOIS §2]`)**:
+  * *Today*: Scheduler manually reconciles Indian Railways FOIS rake allotments, siding maintenance blocks, and stockpile readiness across phone calls and portals.
+  * *Failure Mode*: Missed siding windows cause rake cancellation, demurrage penalties, and mine-head stockpile congestion.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 2: Rail-Rake & Vessel Laycan Demurrage Shield)**.
 * **A12 · Maintain SAP master data for material grades, freight lanes, and berth tariffs (B2, `[BIMCO-CP §2]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Solved by incumbent monolith system of record.
-* **A13 · Approve emergency spot-rail or road-bridging logistics during critical port stockouts (B3, `[IR-FOIS §5]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A14 · Sign off final commercial shipment specification and vessel release (B3, `[IMSBC-Code §4]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A15 · Lead monthly S&OP (Sales & Operations Planning) alignment between Mines, Rail, Port, and Marketing (B3, `[BIMCO-CP §1]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
+* **A13 · Approve emergency spot-rail or road-bridging logistics during critical port stockouts (B1, `[IR-FOIS §5]`)**:
+  * *Today*: During rail disruptions, scheduler manually models spot-rail vs. road-bridging costs against vessel laycan demurrage penalties in spreadsheets.
+  * *Failure Mode*: Slow disruption response locks in severe vessel demurrage or forces high-cost emergency road haulage.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 6: Supply-Chain Disruption & Re-Allocation Synthesizer)**.
+* **A14 · Sign off final commercial shipment specification and vessel release (B1, `[IMSBC-Code §4]`)**:
+  * *Today*: Scheduler manually verifies CIMFR/third-party grade certificates, IMSBC TML moisture bounds, and blend ratios before vessel release sign-off.
+  * *Failure Mode*: Incomplete shipment documentation delays vessel sailing or exposes the seller to moisture/grade rejection claims.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 4: IMSBC Moisture & TML Vessel-Safety Gatekeeper)**.
+* **A15 · Lead monthly S&OP (Sales & Operations Planning) alignment between Mines, Rail, Port, and Marketing (B1, `[BIMCO-CP §1]`)**:
+  * *Today*: Scheduler manually consolidates mine production plans, rail-port inventories, and marketing commitments into the monthly S&OP balance deck.
+  * *Failure Mode*: Siloed S&OP numbers create mismatch between mined ore grades and committed export or smelter blends.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 1: Multi-Mine Ore Blending & Penalty-Curve Optimiser)**.
 
 ---
 

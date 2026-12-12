@@ -78,12 +78,12 @@
 | **A07** | Generate end-of-shift handover brief linking tonnes moved, crusher stock, active breakdowns, and road hazards | `[Time-Usage §6]` | estate | B1 | Daily | 1.25 hrs | assembly | **Agent 6: Control-Room Shift Handover Synthesizer** |
 | **A08** | Communicate via two-way radio with operators during breakdowns, tyre blowouts, and blast clearances | `[DGMS-Haul §2]` | task | B3 | Daily | 3.0 hrs | physical | `❌` (Live Operations / Human) |
 | **A09** | Coordinate emergency response and pit-road closure during vehicle incidents or medical calls | `[DGMS-Haul §5]` | estate | B3 | Event | 1.5 hrs | judgment | `❌` (Live Operations / Human) |
-| **A10** | Direct water-carts and motor graders to dusty or slippery haul-road segments | `[DGMS-Haul §4]` | task | B3 | Daily | 1.5 hrs | judgment | `❌` (Live Operations / Human) |
+| **A10** | Direct water-carts and motor graders to dusty or slippery haul-road segments | `[DGMS-Haul §4]` | task | B1 | Daily | 1.5 hrs | consistency | Covered in Agent 5 |
 | **A11** | Monitor crusher hopper CCTV and radio-coordinate rock-breaker clearing of bridged boulders | `[SME-Fleet §5]` | task | B3 | Daily | 1.5 hrs | physical | `❌` (Live Operations / Human) |
 | **A12** | Maintain FMS GPS beacon health and pit-network beacon configurations | `[ISO-17757 §4]` | estate | B2 | Weekly | 0.5 hrs | execution | `❌` (Monolith) |
 | **A13** | Approve emergency haul-route diversions during sudden rainstorms | `[DGMS-Haul §4]` | well | B3 | Event | 1.0 hrs | judgment | `❌` (Live Operations / Human) |
-| **A14** | Escalate repeat operator fatigue events to Shift Supervisor for stand-down | `[DGMS-Haul §3]` | task | B3 | Event | 0.5 hrs | judgment | `❌` (Live Operations / Human) |
-| **A15** | Verify blast-clearance truck park-up compliance across all pit benches | `[DGMS-Haul §2]` | estate | B3 | Daily | 0.75 hrs | judgment | `❌` (Live Operations / Human) |
+| **A14** | Escalate repeat operator fatigue events to Shift Supervisor for stand-down | `[DGMS-Haul §3]` | task | B1 | Event | 0.5 hrs | judgment | Covered in Agent 5 |
+| **A15** | Verify blast-clearance truck park-up compliance across all pit benches | `[DGMS-Haul §2]` | estate | B1 | Daily | 0.75 hrs | traceability | Covered in Agent 6 |
 
 ### Action Analysis (Two-Liners)
 
@@ -120,9 +120,10 @@
 * **A09 · Coordinate emergency response and pit-road closure during vehicle incidents or medical calls (B3, `[DGMS-Haul §5]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A10 · Direct water-carts and motor graders to dusty or slippery haul-road segments (B3, `[DGMS-Haul §4]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
+* **A10 · Direct water-carts and motor graders to dusty or slippery haul-road segments (B1, `[DGMS-Haul §4]`)**:
+  * *Today*: Dispatch Controller relies on ad-hoc radio calls from haul-truck drivers to spot dusty, corrugated, or slippery haul-road segments.
+  * *Failure Mode*: Delayed grader and water-cart dispatch accelerates tyre TKPH heat damage, slows haul cycles, and raises skid risk.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 5: Haul-Road Safety, Fatigue & Intersection Hotspot Sieve)**.
 * **A11 · Monitor crusher hopper CCTV and radio-coordinate rock-breaker clearing of bridged boulders (B3, `[SME-Fleet §5]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
@@ -132,12 +133,14 @@
 * **A13 · Approve emergency haul-route diversions during sudden rainstorms (B3, `[DGMS-Haul §4]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A14 · Escalate repeat operator fatigue events to Shift Supervisor for stand-down (B3, `[DGMS-Haul §3]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A15 · Verify blast-clearance truck park-up compliance across all pit benches (B3, `[DGMS-Haul §2]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
+* **A14 · Escalate repeat operator fatigue events to Shift Supervisor for stand-down (B1, `[DGMS-Haul §3]`)**:
+  * *Today*: Controller manually reviews fragmented fatigue-camera alerts and shift-hour logs before escalating repeat operator fatigue to the Shift Supervisor.
+  * *Failure Mode*: Patterned microsleep risk goes un-escalated across consecutive night shifts, elevating collision exposure.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 5: Haul-Road Safety, Fatigue & Intersection Hotspot Sieve)**.
+* **A15 · Verify blast-clearance truck park-up compliance across all pit benches (B1, `[DGMS-Haul §2]`)**:
+  * *Today*: Controller manually verifies truck park-up and light-vehicle clearance across pit benches via radio roll-call ahead of blast firing.
+  * *Failure Mode*: Unverified equipment inside blast exclusion radii delays shot firing or creates severe flyrock exposure.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 6: Control-Room Shift Handover Synthesizer)**.
 
 ---
 

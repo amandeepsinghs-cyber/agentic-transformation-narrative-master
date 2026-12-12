@@ -81,8 +81,8 @@
 | **A10** | Inspect underground roof bolting, mesh integrity, and tell-tale indicators in active stopes | `[DGMS-Strata §3]` | task | B3 | Daily | 2.0 hrs | physical | `❌` (Live Operations / Human) |
 | **A11** | Maintain SCADA gas-sensor network hardware and underground fibre links | `[DGMS-CMR §169]` | estate | B2 | Weekly | 1.0 hrs | execution | `❌` (Monolith) |
 | **A12** | Issue immediate underground heading withdrawal when CH4/CO or strata convergence breaches statutory limits | `[DGMS-CMR §166]` | well | B3 | Event | 1.0 hrs | judgment | `❌` (Live Operations / Human) |
-| **A13** | Approve Ventilation-on-Demand fan speed overrides and emergency fire-reversal protocols | `[SME-Vent §19]` | estate | B3 | Event | 1.5 hrs | judgment | `❌` (Live Operations / Human) |
-| **A14** | Sign statutory Ventilation Plan and SCAMP quarterly updates | `[DGMS-CMR §155]` | estate | B3 | Monthly | 1.0 hrs | judgment | `❌` (Live Operations / Human) |
+| **A13** | Approve Ventilation-on-Demand fan speed overrides and emergency fire-reversal protocols | `[SME-Vent §19]` | estate | B1 | Event | 1.5 hrs | judgment | Covered in Agent 3 |
+| **A14** | Sign statutory Ventilation Plan and SCAMP quarterly updates | `[DGMS-CMR §155]` | estate | B1 | Monthly | 1.0 hrs | traceability | Covered in Agent 6 |
 | **A15** | Lead underground emergency escape-way drills and mine-rescue coordination | `[DGMS-CMR §199]` | task | B3 | Monthly | 2.0 hrs | physical | `❌` (Live Operations / Human) |
 
 ### Action Analysis (Two-Liners)
@@ -129,12 +129,14 @@
 * **A12 · Issue immediate underground heading withdrawal when CH4/CO or strata convergence breaches statutory limits (B3, `[DGMS-CMR §166]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A13 · Approve Ventilation-on-Demand fan speed overrides and emergency fire-reversal protocols (B3, `[SME-Vent §19]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A14 · Sign statutory Ventilation Plan and SCAMP quarterly updates (B3, `[DGMS-CMR §155]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
+* **A13 · Approve Ventilation-on-Demand fan speed overrides and emergency fire-reversal protocols (B1, `[SME-Vent §19]`)**:
+  * *Today*: Ventilation Engineer manually checks fan curves, heading gas trends, and diesel-fleet locations before approving VoD fan-speed overrides.
+  * *Failure Mode*: Improper fan overrides either waste megawatts of auxiliary power or starve active underground headings of fresh air.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 3: Ventilation-on-Demand (VoD) Energy Optimiser)**.
+* **A14 · Sign statutory Ventilation Plan and SCAMP quarterly updates (B1, `[DGMS-CMR §155]`)**:
+  * *Today*: Engineer manually compiles airflow surveys, heat-stress readings, and strata-monitoring logs into quarterly Ventilation Plans and SCAMP updates.
+  * *Failure Mode*: Late or incomplete statutory ventilation documentation risks DGMS non-compliance in deep underground workings.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 6: Statutory Ventilation & Heat-Stress Compliance Compiler)**.
 * **A15 · Lead underground emergency escape-way drills and mine-rescue coordination (B3, `[DGMS-CMR §199]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.

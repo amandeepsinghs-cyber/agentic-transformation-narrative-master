@@ -75,14 +75,14 @@
 | **A04** | Reconcile downhole gyro/reflex survey trajectories and collar elevation datums to catch azimuth or dip corruption | `[JORC-2012 §Table1]` | well | B1 | Weekly | 1.25 hrs | consistency | **Agent 3: Downhole Survey & Collar Integrity Sieve** |
 | **A05** | Build 3D implicit lithology and mineralisation wireframes inside Leapfrog Geo | `[AusIMM-CP §4]` | estate | B2 | Weekly | 2.0 hrs | execution | `❌` (Monolith) |
 | **A06** | Cross-correlate airborne magnetics, gravity, IP geophysics, and soil geochemistry to rank drill targets | `[UNFC-2019 §G3]` | estate | B1 | Weekly | 2.0 hrs | assembly | **Agent 4: Multi-Layer Geophysical & Geochemical Target Synthesizer** |
-| **A07** | Supervise diamond/RC drill pad siting, landowner access consent, and environmental rehabilitation | `[AusIMM-CP §5]` | task | B3 | Daily | 1.5 hrs | physical | `❌` (Live Operations / Human) |
+| **A07** | Supervise diamond/RC drill pad siting, landowner access consent, and environmental rehabilitation | `[AusIMM-CP §5]` | task | B1 | Daily | 1.5 hrs | traceability | Covered in Agent 7 |
 | **A08** | Track drilling contractor daily plod sheets, core recovery %, bit wear, and meterage invoices against contract | `[JORC-2012 §Table1]` | estate | B1 | Daily | 1.25 hrs | consistency | **Agent 5: Drill Plod, Core Recovery & Meterage Auditor** |
 | **A09** | Manage core saw sampling, sample bagging, chain-of-custody sealing, and dispatch to assay lab | `[NI-43-101 §3.2]` | task | B3 | Daily | 1.5 hrs | physical | `❌` (Live Operations / Human) |
 | **A10** | Assemble JORC Table 1 / UNFC G3-G4 statutory exploration progress reports for IBM and board reviews | `[UNFC-2019 §G4]` | estate | B1 | Monthly | 2.0 hrs | assembly | **Agent 6: JORC / UNFC Table 1 Evidence Compiler** |
 | **A11** | Monitor tenement expenditure commitments, forest/environmental clearance conditions, and lease expiry dates | `[UNFC-2019 §E2]` | estate | B1 | Weekly | 1.0 hrs | traceability | **Agent 7: Tenement & Clearance Compliance Tracker** |
 | **A12** | Maintain structured drillhole relational tables and user permissions inside acQuire GIM Suite | `[NI-43-101 §3.2]` | estate | B2 | Daily | 0.5 hrs | execution | `❌` (Monolith) |
 | **A13** | Conduct outcrop geological mapping and structural compass measurements in remote field traverses | `[AusIMM-CP §2]` | task | B3 | Weekly | 3.0 hrs | physical | `❌` (Live Operations / Human) |
-| **A14** | Sign off final drillhole termination depth and geological target abandonment decisions | `[AusIMM-CP §6]` | well | B3 | Event | 1.0 hrs | judgment | `❌` (Live Operations / Human) |
+| **A14** | Sign off final drillhole termination depth and geological target abandonment decisions | `[AusIMM-CP §6]` | well | B1 | Event | 1.0 hrs | judgment | Covered in Agent 4 |
 | **A15** | Lead field camp safety briefings, wildlife/heat-stress emergency response, and remote convoy checks | `[AusIMM-CP §1]` | task | B3 | Daily | 1.0 hrs | physical | `❌` (Live Operations / Human) |
 
 ### Action Analysis (Two-Liners)
@@ -109,9 +109,10 @@
   * *Today*: Practitioner manually assembles cross-system data and validates operational thresholds across spreadsheets, PDFs, and siloed logs.
   * *Failure Mode*: Latent variance or drift goes undetected across shift handoffs, compounding into lost recovery, unplanned downtime, or statutory non-compliance.
   * *Agent Candidate*: **→ See §4 (Agent 4: Multi-Layer Geophysical & Geochemical Target Synthesizer)**.
-* **A07 · Supervise diamond/RC drill pad siting, landowner access consent, and environmental rehabilitation (B3, `[AusIMM-CP §5]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
+* **A07 · Supervise diamond/RC drill pad siting, landowner access consent, and environmental rehabilitation (B1, `[AusIMM-CP §5]`)**:
+  * *Today*: Exploration Geologist manually cross-checks proposed drill-pad coordinates against forest, revenue-land, and environmental clearance GIS layers before field staking.
+  * *Failure Mode*: Unverified pad siting triggers statutory forest-clearance violations, landowner disputes, or costly rig standby.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 7: Tenement & Clearance Compliance Tracker)**.
 * **A08 · Track drilling contractor daily plod sheets, core recovery %, bit wear, and meterage invoices against contract (B1, `[JORC-2012 §Table1]`)**:
   * *Today*: Practitioner manually assembles cross-system data and validates operational thresholds across spreadsheets, PDFs, and siloed logs.
   * *Failure Mode*: Latent variance or drift goes undetected across shift handoffs, compounding into lost recovery, unplanned downtime, or statutory non-compliance.
@@ -133,9 +134,10 @@
 * **A13 · Conduct outcrop geological mapping and structural compass measurements in remote field traverses (B3, `[AusIMM-CP §2]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A14 · Sign off final drillhole termination depth and geological target abandonment decisions (B3, `[AusIMM-CP §6]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
+* **A14 · Sign off final drillhole termination depth and geological target abandonment decisions (B1, `[AusIMM-CP §6]`)**:
+  * *Today*: Geologist manually stitches downhole alteration logs, partial assays, and geophysical depth-to-target models before calling hole termination.
+  * *Failure Mode*: Premature termination misses deeper ore-body extensions; late calls waste diamond-drilling metres and rig days.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 4: Multi-Layer Geophysical & Geochemical Target Synthesizer)**.
 * **A15 · Lead field camp safety briefings, wildlife/heat-stress emergency response, and remote convoy checks (B3, `[AusIMM-CP §1]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.

@@ -78,11 +78,11 @@
 | **A07** | Identify slow-moving, non-moving, and obsolete (SNMO) inventory tied to retired HEMM fleets for CVC-compliant disposal or vendor buyback | `[CVC-Store §6]` | estate | B1 | Monthly | 1.75 hrs | calculation | **Agent 6: Slow/Obsolete Inventory & Working-Capital Release Sieve** |
 | **A08** | Conduct physical cycle counts, bin audits, and preservation checks (anti-corrosion, bearing rotation) in remote stores | `[CVC-Store §4]` | task | B3 | Weekly | 2.5 hrs | physical | `❌` (Live Operations / Human) |
 | **A09** | Inspect incoming high-value OEM spares and metallurgy test certificates at receiving dock | `[ISO-55000 §8]` | task | B3 | Daily | 1.5 hrs | physical | `❌` (Live Operations / Human) |
-| **A10** | Approve emergency air-freight expediting for zero-stock critical breakdown spares | `[SMRP-MRO §4]` | estate | B3 | Event | 0.75 hrs | judgment | `❌` (Live Operations / Human) |
-| **A11** | Coordinate rotable rebuild priorities with Workshop Superintendent and OEM dealer | `[OEM-RCM §5]` | estate | B3 | Weekly | 1.5 hrs | judgment | `❌` (Live Operations / Human) |
+| **A10** | Approve emergency air-freight expediting for zero-stock critical breakdown spares | `[SMRP-MRO §4]` | estate | B1 | Event | 0.75 hrs | judgment | Covered in Agent 2 |
+| **A11** | Coordinate rotable rebuild priorities with Workshop Superintendent and OEM dealer | `[OEM-RCM §5]` | estate | B1 | Weekly | 1.5 hrs | consistency | Covered in Agent 4 |
 | **A12** | Maintain SAP warehouse bin master and barcode scanner infrastructure | `[CVC-Store §2]` | estate | B2 | Weekly | 0.5 hrs | execution | `❌` (Monolith) |
-| **A13** | Chair monthly Reliability-Stores alignment meeting to revise VED criticality and safety stock | `[ISO-55000 §9]` | estate | B3 | Monthly | 1.5 hrs | judgment | `❌` (Live Operations / Human) |
-| **A14** | Sign off annual statutory physical stock verification and obsolete write-off committee notes | `[CVC-Store §6]` | estate | B3 | Quarterly | 2.0 hrs | judgment | `❌` (Live Operations / Human) |
+| **A13** | Chair monthly Reliability-Stores alignment meeting to revise VED criticality and safety stock | `[ISO-55000 §9]` | estate | B1 | Monthly | 1.5 hrs | calculation | Covered in Agent 1 |
+| **A14** | Sign off annual statutory physical stock verification and obsolete write-off committee notes | `[CVC-Store §6]` | estate | B1 | Quarterly | 2.0 hrs | assembly | Covered in Agent 6 |
 | **A15** | Enforce hazardous-material warehouse safety (reagents, oils, pressurized cylinders, lifting gear) | `[ISO-55000 §7]` | task | B3 | Weekly | 1.0 hrs | physical | `❌` (Live Operations / Human) |
 
 ### Action Analysis (Two-Liners)
@@ -120,21 +120,25 @@
 * **A09 · Inspect incoming high-value OEM spares and metallurgy test certificates at receiving dock (B3, `[ISO-55000 §8]`)**:
   * *Today*: Executed directly in the warehouse, field, negotiation room, or ERP monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or commercial human-judgment responsibility.
-* **A10 · Approve emergency air-freight expediting for zero-stock critical breakdown spares (B3, `[SMRP-MRO §4]`)**:
-  * *Today*: Executed directly in the warehouse, field, negotiation room, or ERP monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or commercial human-judgment responsibility.
-* **A11 · Coordinate rotable rebuild priorities with Workshop Superintendent and OEM dealer (B3, `[OEM-RCM §5]`)**:
-  * *Today*: Executed directly in the warehouse, field, negotiation room, or ERP monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or commercial human-judgment responsibility.
+* **A10 · Approve emergency air-freight expediting for zero-stock critical breakdown spares (B1, `[SMRP-MRO §4]`)**:
+  * *Today*: MRO Planner manually checks sister-mine stock, OEM lead times, and downtime cost before approving emergency air-freight expediting.
+  * *Failure Mode*: Unnecessary air-freight spend inflates MRO opex when identical spares sit idle at a sister mine.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 2: Cross-Mine Inventory Pooling & Transfer Optimizer)**.
+* **A11 · Coordinate rotable rebuild priorities with Workshop Superintendent and OEM dealer (B1, `[OEM-RCM §5]`)**:
+  * *Today*: Planner manually reconciles workshop rebuild queues, core-return status, and OEM dealer turnaround SLAs across spreadsheets.
+  * *Failure Mode*: Delayed rotable engine or hydraulic rebuilds force premature new-part purchases or extended HEMM downtime.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 4: Rotable Component Pool & Rebuild Turnaround Tracker)**.
 * **A12 · Maintain SAP warehouse bin master and barcode scanner infrastructure (B2, `[CVC-Store §2]`)**:
   * *Today*: Executed directly in the warehouse, field, negotiation room, or ERP monolith.
   * *Agent Candidate*: `❌ No`. Solved by incumbent monolith system of record.
-* **A13 · Chair monthly Reliability-Stores alignment meeting to revise VED criticality and safety stock (B3, `[ISO-55000 §9]`)**:
-  * *Today*: Executed directly in the warehouse, field, negotiation room, or ERP monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or commercial human-judgment responsibility.
-* **A14 · Sign off annual statutory physical stock verification and obsolete write-off committee notes (B3, `[CVC-Store §6]`)**:
-  * *Today*: Executed directly in the warehouse, field, negotiation room, or ERP monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or commercial human-judgment responsibility.
+* **A13 · Chair monthly Reliability-Stores alignment meeting to revise VED criticality and safety stock (B1, `[ISO-55000 §9]`)**:
+  * *Today*: Planner manually joins failure-rate history, lead-time drift, and asset criticality ahead of monthly Reliability-Stores VED reviews.
+  * *Failure Mode*: Outdated min/max reorder points leave vital spares under-stocked while non-critical items tie up working capital.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 1: Condition-Linked Critical-Spare Stockout Shield)**.
+* **A14 · Sign off annual statutory physical stock verification and obsolete write-off committee notes (B1, `[CVC-Store §6]`)**:
+  * *Today*: Planner manually reconciles physical stock-count variances, non-moving ageing buckets, and write-off justifications for the annual committee.
+  * *Failure Mode*: Obsolete spares accumulate silently on the balance sheet while statutory audit sign-off drags.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 6: Slow/Obsolete Inventory & Working-Capital Release Sieve)**.
 * **A15 · Enforce hazardous-material warehouse safety (reagents, oils, pressurized cylinders, lifting gear) (B3, `[ISO-55000 §7]`)**:
   * *Today*: Executed directly in the warehouse, field, negotiation room, or ERP monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or commercial human-judgment responsibility.

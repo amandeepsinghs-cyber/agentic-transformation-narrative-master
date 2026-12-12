@@ -79,11 +79,11 @@
 | **A08** | Conduct physical site visit to verify core-logging standards, lab procedures, and geological controls | `[JORC-2012 §11]` | task | B3 | Quarterly | 4.0 hrs | physical | `❌` (Live Operations / Human) |
 | **A09** | Maintain block-model version archive and access controls in Datamine/Vulcan | `[ICMM-Gov §2]` | estate | B2 | Weekly | 0.5 hrs | execution | `❌` (Monolith) |
 | **A10** | Inspect active pit faces and underground drives to validate structural domaining assumptions | `[AusIMM-Mono30 §3]` | task | B3 | Monthly | 2.5 hrs | physical | `❌` (Live Operations / Human) |
-| **A11** | Negotiate geological domain boundaries with senior exploration and grade-control geologists | `[AusIMM-Mono30 §3]` | estate | B3 | Monthly | 2.0 hrs | judgment | `❌` (Live Operations / Human) |
-| **A12** | Review RPEEE (Reasonable Prospects for Eventual Economic Extraction) pit-shell assumptions with mine planners | `[JORC-2012 §20]` | estate | B3 | Quarterly | 2.0 hrs | judgment | `❌` (Live Operations / Human) |
-| **A13** | Respond to external resource auditor and stock-exchange/IBM technical queries | `[NI-43-101 §8]` | estate | B3 | Event | 2.0 hrs | judgment | `❌` (Live Operations / Human) |
+| **A11** | Negotiate geological domain boundaries with senior exploration and grade-control geologists | `[AusIMM-Mono30 §3]` | estate | B1 | Monthly | 2.0 hrs | consistency | Covered in Agent 1 |
+| **A12** | Review RPEEE (Reasonable Prospects for Eventual Economic Extraction) pit-shell assumptions with mine planners | `[JORC-2012 §20]` | estate | B1 | Quarterly | 2.0 hrs | judgment | Covered in Agent 5 |
+| **A13** | Respond to external resource auditor and stock-exchange/IBM technical queries | `[NI-43-101 §8]` | estate | B1 | Event | 2.0 hrs | traceability | Covered in Agent 6 |
 | **A14** | Sign formal Competent Person Consent Form for public resource statements | `[JORC-2012 §9]` | estate | B3 | Event | 1.0 hrs | judgment | `❌` (Live Operations / Human) |
-| **A15** | Mentor junior resource geologists on geostatistical theory and domain interpretation | `[AusIMM-Mono30 §1]` | task | B3 | Weekly | 1.5 hrs | judgment | `❌` (Live Operations / Human) |
+| **A15** | Mentor junior resource geologists on geostatistical theory and domain interpretation | `[AusIMM-Mono30 §1]` | task | B1 | Weekly | 1.5 hrs | assembly | Covered in Agent 3 |
 
 ### Action Analysis (Two-Liners)
 
@@ -123,21 +123,25 @@
 * **A10 · Inspect active pit faces and underground drives to validate structural domaining assumptions (B3, `[AusIMM-Mono30 §3]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A11 · Negotiate geological domain boundaries with senior exploration and grade-control geologists (B3, `[AusIMM-Mono30 §3]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A12 · Review RPEEE (Reasonable Prospects for Eventual Economic Extraction) pit-shell assumptions with mine planners (B3, `[JORC-2012 §20]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A13 · Respond to external resource auditor and stock-exchange/IBM technical queries (B3, `[NI-43-101 §8]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
+* **A11 · Negotiate geological domain boundaries with senior exploration and grade-control geologists (B1, `[AusIMM-Mono30 §3]`)**:
+  * *Today*: Resource Geologist manually compares wireframes, lithology codes, and statistical histograms across exploration and grade-control datasets before domain sign-off.
+  * *Failure Mode*: Inconsistent geological domaining introduces conditional bias and grade smearing into the resource block model.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 1: Compositing & Top-Cut Sensitivity Auditor)**.
+* **A12 · Review RPEEE (Reasonable Prospects for Eventual Economic Extraction) pit-shell assumptions with mine planners (B1, `[JORC-2012 §20]`)**:
+  * *Today*: Competent Person manually tests pit-shell metal-price, recovery, and cut-off assumptions across spreadsheets with mine planners to defend RPEEE.
+  * *Failure Mode*: Unvalidated economic assumptions overstate reportable JORC/UNFC resources and fail external audit scrutiny.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 5: Resource Classification & RPEEE Boundary Auditor)**.
+* **A13 · Respond to external resource auditor and stock-exchange/IBM technical queries (B1, `[NI-43-101 §8]`)**:
+  * *Today*: Competent Person manually hunts through prior-year block models, QA/QC memos, and Table 1 appendices to answer exchange or IBM technical queries.
+  * *Failure Mode*: Slow or incomplete audit responses delay public resource disclosures and statutory mining-plan approvals.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 6: Resource Waterfall & Statutory Disclosure Compiler)**.
 * **A14 · Sign formal Competent Person Consent Form for public resource statements (B3, `[JORC-2012 §9]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A15 · Mentor junior resource geologists on geostatistical theory and domain interpretation (B3, `[AusIMM-Mono30 §1]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
+* **A15 · Mentor junior resource geologists on geostatistical theory and domain interpretation (B1, `[AusIMM-Mono30 §1]`)**:
+  * *Today*: Senior Resource Geologist manually pulls swath plots, kriging-efficiency diagnostics, and benchmark case files to review junior estimations.
+  * *Failure Mode*: Estimation errors in variography or search neighbourhoods go undetected until late-stage peer review.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 3: Block Model Validation & Swath-Plot Sieve)**.
 
 ---
 

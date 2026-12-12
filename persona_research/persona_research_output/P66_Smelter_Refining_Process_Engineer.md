@@ -80,10 +80,10 @@
 | **A09** | Verify moisture-free charging protocols on scrap/concentrate before molten-bath addition | `[NFPA-484 §5]` | task | B3 | Daily | 1.0 hrs | physical | `❌` (Live Operations / Human) |
 | **A10** | Maintain DCS interlock logic and CEMS analyser calibration schedules | `[ISO-14001 §4]` | estate | B2 | Weekly | 0.75 hrs | execution | `❌` (Monolith) |
 | **A11** | Authorise emergency pot cut-out, furnace feed hold, or controlled power-modulation during grid outages | `[TMS-Light §6]` | estate | B3 | Event | 1.5 hrs | judgment | `❌` (Live Operations / Human) |
-| **A12** | Sign off final LME-grade metal purity certificates and batch cast releases | `[TMS-Light §7]` | estate | B3 | Daily | 0.75 hrs | judgment | `❌` (Live Operations / Human) |
+| **A12** | Sign off final LME-grade metal purity certificates and batch cast releases | `[TMS-Light §7]` | estate | B1 | Daily | 0.75 hrs | traceability | Covered in Agent 5 |
 | **A13** | Lead molten-metal spill or SO2 leak emergency containment drills | `[NFPA-484 §8]` | task | B3 | Monthly | 1.5 hrs | physical | `❌` (Live Operations / Human) |
-| **A14** | Coordinate planned furnace cold-repairs and pot-reline schedules with Maintenance | `[TMS-Light §5]` | estate | B3 | Weekly | 1.5 hrs | judgment | `❌` (Live Operations / Human) |
-| **A15** | Mentor shift engineers on bath chemistry diagnostics and anode-effect quenching | `[TMS-Light §3]` | task | B3 | Weekly | 1.0 hrs | judgment | `❌` (Live Operations / Human) |
+| **A14** | Coordinate planned furnace cold-repairs and pot-reline schedules with Maintenance | `[TMS-Light §5]` | estate | B1 | Weekly | 1.5 hrs | consistency | Covered in Agent 6 |
+| **A15** | Mentor shift engineers on bath chemistry diagnostics and anode-effect quenching | `[TMS-Light §3]` | task | B1 | Weekly | 1.0 hrs | assembly | Covered in Agent 1 |
 
 ### Action Analysis (Two-Liners)
 
@@ -126,18 +126,21 @@
 * **A11 · Authorise emergency pot cut-out, furnace feed hold, or controlled power-modulation during grid outages (B3, `[TMS-Light §6]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A12 · Sign off final LME-grade metal purity certificates and batch cast releases (B3, `[TMS-Light §7]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
+* **A12 · Sign off final LME-grade metal purity certificates and batch cast releases (B1, `[TMS-Light §7]`)**:
+  * *Today*: Smelter Engineer manually cross-checks spectrometer bath assays, cast-lot logs, and customer impurity limits before signing LME purity certificates.
+  * *Failure Mode*: Out-of-spec trace impurities slip into cast lots, causing costly remelting or commercial quality claims.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 5: Concentrate Blend & Slag-Chemistry Balance Sieve)**.
 * **A13 · Lead molten-metal spill or SO2 leak emergency containment drills (B3, `[NFPA-484 §8]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A14 · Coordinate planned furnace cold-repairs and pot-reline schedules with Maintenance (B3, `[TMS-Light §5]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A15 · Mentor shift engineers on bath chemistry diagnostics and anode-effect quenching (B3, `[TMS-Light §3]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
+* **A14 · Coordinate planned furnace cold-repairs and pot-reline schedules with Maintenance (B1, `[TMS-Light §5]`)**:
+  * *Today*: Engineer manually aligns refractory thermography trends, pot-age curves, and maintenance windows to schedule planned cold-repairs and pot relines.
+  * *Failure Mode*: Misaligned reline timing forces emergency pot cut-outs or extends furnace campaign downtime.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 6: Campaign Life, Carbon Quality & Relining Planner)**.
+* **A15 · Mentor shift engineers on bath chemistry diagnostics and anode-effect quenching (B1, `[TMS-Light §3]`)**:
+  * *Today*: Senior engineer manually pulls historical sick-pot voltage signatures and anode-effect logs to brief shift engineers.
+  * *Failure Mode*: Hard-won bath-chemistry troubleshooting knowledge stays trapped with veteran engineers during crew turnover.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 1: Potline Thermal-Balance & Sick-Pot Early-Warning Sieve)**.
 
 ---
 

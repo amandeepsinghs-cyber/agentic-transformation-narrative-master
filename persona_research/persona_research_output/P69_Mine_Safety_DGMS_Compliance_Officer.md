@@ -79,9 +79,9 @@
 | **A08** | Conduct physical field critical-control verifications (LOTO, working at height, confined space, HEMM interaction) | `[ICMM-CCM §5]` | task | B3 | Daily | 3.0 hrs | physical | `❌` (Live Operations / Human) |
 | **A09** | Lead ICAM incident investigation interviews and physical scene preservation | `[ICAM-Inv §2]` | well | B3 | Event | 3.0 hrs | judgment | `❌` (Live Operations / Human) |
 | **A10** | Perform physical breath-analyser, PPE, and firefighting equipment spot audits across shifts | `[DGMS-Act §121]` | task | B3 | Daily | 1.5 hrs | physical | `❌` (Live Operations / Human) |
-| **A11** | Facilitate monthly tripartite Pit Safety Committee meetings with union and management | `[DGMS-Act §29]` | estate | B3 | Monthly | 2.0 hrs | judgment | `❌` (Live Operations / Human) |
+| **A11** | Facilitate monthly tripartite Pit Safety Committee meetings with union and management | `[DGMS-Act §29]` | estate | B1 | Monthly | 2.0 hrs | assembly | Covered in Agent 6 |
 | **A12** | Issue immediate stop-work intervention when observing an unmitigated life-threatening act | `[ICMM-CCM §5]` | task | B3 | Event | 0.5 hrs | judgment | `❌` (Live Operations / Human) |
-| **A13** | Verify contractor safety pre-qualification and mobilisation readiness | `[ISO-45001 §8.1]` | estate | B3 | Weekly | 1.5 hrs | judgment | `❌` (Live Operations / Human) |
+| **A13** | Verify contractor safety pre-qualification and mobilisation readiness | `[ISO-45001 §8.1]` | estate | B1 | Weekly | 1.5 hrs | traceability | Covered in Agent 3 |
 | **A14** | Coordinate mock emergency evacuation and mine-rescue station drills | `[DGMS-Act §199]` | estate | B3 | Monthly | 2.0 hrs | physical | `❌` (Live Operations / Human) |
 | **A15** | Maintain statutory accident and dangerous-occurrence registers | `[DGMS-Act §23]` | estate | B2 | Weekly | 0.5 hrs | execution | `❌` (Monolith) |
 
@@ -123,15 +123,17 @@
 * **A10 · Perform physical breath-analyser, PPE, and firefighting equipment spot audits across shifts (B3, `[DGMS-Act §121]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A11 · Facilitate monthly tripartite Pit Safety Committee meetings with union and management (B3, `[DGMS-Act §29]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
+* **A11 · Facilitate monthly tripartite Pit Safety Committee meetings with union and management (B1, `[DGMS-Act §29]`)**:
+  * *Today*: Safety Officer manually compiles near-miss trends, LTIFR metrics, and overdue CAPA actions for monthly tripartite Pit Safety Committee meetings.
+  * *Failure Mode*: Committee discussions focus on lagging incident counts instead of closing high-potential fatal-risk precursors.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 6: Statutory Safety Return & Committee Pack Compiler)**.
 * **A12 · Issue immediate stop-work intervention when observing an unmitigated life-threatening act (B3, `[ICMM-CCM §5]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A13 · Verify contractor safety pre-qualification and mobilisation readiness (B3, `[ISO-45001 §8.1]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
+* **A13 · Verify contractor safety pre-qualification and mobilisation readiness (B1, `[ISO-45001 §8.1]`)**:
+  * *Today*: Officer manually checks contractor statutory safety policies, DGMS medicals, and equipment fitness certificates before mobilisation.
+  * *Failure Mode*: Unverified contractor crews or non-compliant HEMM enter active mining zones, elevating fatal-risk exposure.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 3: DGMS Circular & Statutory Obligation Mapper)**.
 * **A14 · Coordinate mock emergency evacuation and mine-rescue station drills (B3, `[DGMS-Act §199]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.

@@ -79,11 +79,11 @@
 | **A08** | Conduct physical pre-bid meetings and vendor plant/foundry quality audits | `[CIPS-Cat §5]` | task | B3 | Monthly | 3.0 hrs | physical | `❌` (Live Operations / Human) |
 | **A09** | Negotiate strategic OEM fleet rebuild agreements and consignment-stock terms with Cat/Komatsu/BEML/Metso | `[CIPS-Cat §4]` | estate | B3 | Monthly | 3.0 hrs | judgment | `❌` (Live Operations / Human) |
 | **A10** | Approve final Tender Committee award recommendations and contract execution | `[CVC-Proc §6]` | estate | B3 | Weekly | 1.5 hrs | judgment | `❌` (Live Operations / Human) |
-| **A11** | Host CVC/CAG statutory procurement audits and respond to vigilance queries | `[CVC-Proc §7]` | estate | B3 | Event | 3.0 hrs | judgment | `❌` (Live Operations / Human) |
+| **A11** | Host CVC/CAG statutory procurement audits and respond to vigilance queries | `[CVC-Proc §7]` | estate | B1 | Event | 3.0 hrs | traceability | Covered in Agent 6 |
 | **A12** | Maintain GeM / e-Procurement portal digital signatures and tender publication schedules | `[CVC-Proc §3]` | estate | B2 | Daily | 0.5 hrs | execution | `❌` (Monolith) |
-| **A13** | Resolve commercial force-majeure and liquidated-damages disputes with suppliers | `[CIPS-Cat §6]` | estate | B3 | Event | 2.0 hrs | judgment | `❌` (Live Operations / Human) |
-| **A14** | Coordinate domestic vendor development trials with Plant Maintenance & Metallurgy | `[PPP-MII §5]` | estate | B3 | Monthly | 1.5 hrs | judgment | `❌` (Live Operations / Human) |
-| **A15** | Present annual category spend, savings, and OEM dependency roadmap to CFO/Board | `[CIPS-Cat §1]` | estate | B3 | Quarterly | 2.0 hrs | judgment | `❌` (Live Operations / Human) |
+| **A13** | Resolve commercial force-majeure and liquidated-damages disputes with suppliers | `[CIPS-Cat §6]` | estate | B1 | Event | 2.0 hrs | judgment | Covered in Agent 3 |
+| **A14** | Coordinate domestic vendor development trials with Plant Maintenance & Metallurgy | `[PPP-MII §5]` | estate | B1 | Monthly | 1.5 hrs | consistency | Covered in Agent 2 |
+| **A15** | Present annual category spend, savings, and OEM dependency roadmap to CFO/Board | `[CIPS-Cat §1]` | estate | B1 | Quarterly | 2.0 hrs | assembly | Covered in Agent 4 |
 
 ### Action Analysis (Two-Liners)
 
@@ -123,21 +123,25 @@
 * **A10 · Approve final Tender Committee award recommendations and contract execution (B3, `[CVC-Proc §6]`)**:
   * *Today*: Executed directly in the warehouse, field, negotiation room, or ERP monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or commercial human-judgment responsibility.
-* **A11 · Host CVC/CAG statutory procurement audits and respond to vigilance queries (B3, `[CVC-Proc §7]`)**:
-  * *Today*: Executed directly in the warehouse, field, negotiation room, or ERP monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or commercial human-judgment responsibility.
+* **A11 · Host CVC/CAG statutory procurement audits and respond to vigilance queries (B1, `[CVC-Proc §7]`)**:
+  * *Today*: Procurement Manager manually searches archived tender files, comparative statements, and GeM logs to answer CVC/CAG vigilance queries.
+  * *Failure Mode*: Slow or incomplete audit responses stall active tenders and create avoidable vigilance observations.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 6: CVC Audit-Ready Tender Justification Compiler)**.
 * **A12 · Maintain GeM / e-Procurement portal digital signatures and tender publication schedules (B2, `[CVC-Proc §3]`)**:
   * *Today*: Executed directly in the warehouse, field, negotiation room, or ERP monolith.
   * *Agent Candidate*: `❌ No`. Solved by incumbent monolith system of record.
-* **A13 · Resolve commercial force-majeure and liquidated-damages disputes with suppliers (B3, `[CIPS-Cat §6]`)**:
-  * *Today*: Executed directly in the warehouse, field, negotiation room, or ERP monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or commercial human-judgment responsibility.
-* **A14 · Coordinate domestic vendor development trials with Plant Maintenance & Metallurgy (B3, `[PPP-MII §5]`)**:
-  * *Today*: Executed directly in the warehouse, field, negotiation room, or ERP monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or commercial human-judgment responsibility.
-* **A15 · Present annual category spend, savings, and OEM dependency roadmap to CFO/Board (B3, `[CIPS-Cat §1]`)**:
-  * *Today*: Executed directly in the warehouse, field, negotiation room, or ERP monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or commercial human-judgment responsibility.
+* **A13 · Resolve commercial force-majeure and liquidated-damages disputes with suppliers (B1, `[CIPS-Cat §6]`)**:
+  * *Today*: Manager manually reconstructs delivery-delay timelines, force-majeure notices, and contract LD clauses across emails and SAP GRNs.
+  * *Failure Mode*: Weak contractual evidence leads to waived liquidated damages or protracted supplier commercial disputes.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 3: Explosives PVF & Commodity-Index Escalation Auditor)**.
+* **A14 · Coordinate domestic vendor development trials with Plant Maintenance & Metallurgy (B1, `[PPP-MII §5]`)**:
+  * *Today*: Manager manually collects wear-life hours and failure logs from Plant Maintenance to evaluate domestic vendor development trials.
+  * *Failure Mode*: Promising lower-cost domestic spares stall in evaluation while OEM monopoly pricing persists.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 2: Wear-Life TCO & Lifecycle Costing (LCC) Evaluator)**.
+* **A15 · Present annual category spend, savings, and OEM dependency roadmap to CFO/Board (B1, `[CIPS-Cat §1]`)**:
+  * *Today*: Manager manually aggregates ERP spend cubes, PVF index savings, and single-source OEM exposure into annual CFO/Board category reviews.
+  * *Failure Mode*: Strategic sourcing opportunities and cross-mine rate disparities remain invisible at executive budget cycles.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 4: L1 Predatory-Bid & Cross-Mine Rate-Parity Watchdog)**.
 
 ---
 

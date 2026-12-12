@@ -78,12 +78,12 @@
 | **A07** | Compile ISO 17025 / NABL internal audit packs, uncertainty budgets, and round-robin proficiency dossiers | `[NABL-India §4]` | estate | B1 | Monthly | 1.75 hrs | assembly | **Agent 6: ISO 17025 / NABL Accreditation Evidence Compiler** |
 | **A08** | Physically supervise fire-assay cupellation, HF/perchloric acid digestions, and fume-hood safety | `[ISO-17025 §6.3]` | task | B3 | Daily | 2.0 hrs | physical | `❌` (Live Operations / Human) |
 | **A09** | Perform hands-on ICP torch maintenance, XRF tube checks, and balance calibrations | `[ISO-17025 §6.4]` | task | B3 | Weekly | 2.0 hrs | physical | `❌` (Live Operations / Human) |
-| **A10** | Approve final Certificate of Analysis (CoA) release for commercial shipments | `[ISO-17025 §7.8]` | estate | B3 | Daily | 0.75 hrs | judgment | `❌` (Live Operations / Human) |
+| **A10** | Approve final Certificate of Analysis (CoA) release for commercial shipments | `[ISO-17025 §7.8]` | estate | B1 | Daily | 0.75 hrs | traceability | Covered in Agent 1 |
 | **A11** | Maintain LIMS user roles, method templates, and database backups | `[ISO-17025 §7.11]` | estate | B2 | Weekly | 0.5 hrs | execution | `❌` (Monolith) |
-| **A12** | Investigate failed proficiency-test Z-scores and approve root-cause corrective actions | `[NABL-India §6]` | estate | B3 | Event | 2.0 hrs | judgment | `❌` (Live Operations / Human) |
-| **A13** | Host NABL / ISO 17025 external assessors and client technical auditors | `[NABL-India §3]` | estate | B3 | Event | 3.0 hrs | judgment | `❌` (Live Operations / Human) |
+| **A12** | Investigate failed proficiency-test Z-scores and approve root-cause corrective actions | `[NABL-India §6]` | estate | B1 | Event | 2.0 hrs | judgment | Covered in Agent 1 |
+| **A13** | Host NABL / ISO 17025 external assessors and client technical auditors | `[NABL-India §3]` | estate | B1 | Event | 3.0 hrs | assembly | Covered in Agent 6 |
 | **A14** | Lead chemical-spill and lead-exposure hygiene checks in fire-assay and wet-lab rooms | `[ISO-17025 §6.3]` | task | B3 | Weekly | 1.0 hrs | physical | `❌` (Live Operations / Human) |
-| **A15** | Train and certify lab chemists on new analytical methods and SOPs | `[ISO-17025 §6.2]` | task | B3 | Monthly | 1.5 hrs | judgment | `❌` (Live Operations / Human) |
+| **A15** | Train and certify lab chemists on new analytical methods and SOPs | `[ISO-17025 §6.2]` | task | B1 | Monthly | 1.5 hrs | consistency | Covered in Agent 6 |
 
 ### Action Analysis (Two-Liners)
 
@@ -120,24 +120,28 @@
 * **A09 · Perform hands-on ICP torch maintenance, XRF tube checks, and balance calibrations (B3, `[ISO-17025 §6.4]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A10 · Approve final Certificate of Analysis (CoA) release for commercial shipments (B3, `[ISO-17025 §7.8]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
+* **A10 · Approve final Certificate of Analysis (CoA) release for commercial shipments (B1, `[ISO-17025 §7.8]`)**:
+  * *Today*: Lab Quality Manager manually audits CRM control charts, duplicate RSDs, and blank runs across ICP/XRF batches before releasing commercial CoAs.
+  * *Failure Mode*: Undetected analytical drift reaches commercial shipment certificates, triggering costly umpire-lab disputes.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 1: Real-Time Instrument Drift & CRM Control Sieve)**.
 * **A11 · Maintain LIMS user roles, method templates, and database backups (B2, `[ISO-17025 §7.11]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Solved by incumbent monolith system of record.
-* **A12 · Investigate failed proficiency-test Z-scores and approve root-cause corrective actions (B3, `[NABL-India §6]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A13 · Host NABL / ISO 17025 external assessors and client technical auditors (B3, `[NABL-India §3]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
+* **A12 · Investigate failed proficiency-test Z-scores and approve root-cause corrective actions (B1, `[NABL-India §6]`)**:
+  * *Today*: Manager manually traces instrument calibration logs, reagent lot numbers, and analyst runs to investigate failed proficiency-test Z-scores.
+  * *Failure Mode*: Slow root-cause isolation threatens NABL/ISO 17025 accreditation and undermines confidence in plant assays.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 1: Real-Time Instrument Drift & CRM Control Sieve)**.
+* **A13 · Host NABL / ISO 17025 external assessors and client technical auditors (B1, `[NABL-India §3]`)**:
+  * *Today*: Manager manually compiles method-validation files, calibration certificates, and CAPA logs ahead of NABL/ISO 17025 external assessments.
+  * *Failure Mode*: Audit preparation pulls senior chemists off production assays for weeks and risks avoidable non-conformances.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 6: ISO 17025 / NABL Accreditation Evidence Compiler)**.
 * **A14 · Lead chemical-spill and lead-exposure hygiene checks in fire-assay and wet-lab rooms (B3, `[ISO-17025 §6.3]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A15 · Train and certify lab chemists on new analytical methods and SOPs (B3, `[ISO-17025 §6.2]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
+* **A15 · Train and certify lab chemists on new analytical methods and SOPs (B1, `[ISO-17025 §6.2]`)**:
+  * *Today*: Manager manually tracks analyst SOP certifications, blind-sample pass rates, and method-training renewals in spreadsheets.
+  * *Failure Mode*: Uncertified analysts running complex digestions introduce systematic bias into grade-control and smelter assays.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 6: ISO 17025 / NABL Accreditation Evidence Compiler)**.
 
 ---
 

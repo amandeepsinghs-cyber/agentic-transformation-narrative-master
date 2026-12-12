@@ -2,13 +2,13 @@
    matrix.js — GENERATED. Do not hand-edit.
      source:    data/personas/*.js  +  data/value_model.js
      generator: scripts/build_matrix.js
-     built:     2026-12-12T05:28:34.503Z
+     built:     2026-12-12T08:04:52.706Z
 
    71 personas, 1068 operational actions in total.
    Rows are ragged by design: each persona carries at least 15 actions, and
    some carry more. Column N is not comparable across rows -- every row is
    sorted by priority independently.
-   status: critical 293 · friction 300 · baseline 475
+   status: critical 266 · friction 315 · baseline 487
    estate: Rs 4785 Cr/yr across the three savings
 
    Consumed by working_deck/persona_map.html (and legacy page_07 copies) via the
@@ -19526,25 +19526,25 @@ window.ENTERPRISE_MATRIX_DATA = [
    "reduction": 84
   },
   "mix": {
-   "critical": 2,
+   "critical": 3,
    "friction": 3,
-   "baseline": 10
+   "baseline": 9
   },
   "cmix": {
-   "agent": 7,
-   "human": 8,
+   "agent": 9,
+   "human": 6,
    "open": 0
   },
   "pmix": {
-   "first": 1,
+   "first": 3,
    "next": 3,
    "routine": 3,
-   "": 8
+   "": 6
   },
   "omix": {
-   "agentic": 7,
+   "agentic": 9,
    "system": 2,
-   "human": 6
+   "human": 4
   },
   "actions": [
    {
@@ -19628,6 +19628,26 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[UNFC-2019 §G3]"
    },
    {
+    "code": "A07",
+    "name": "Supervise diamond/RC drill pad siting, landowner access consent, and environmental rehabilitation",
+    "status": "critical",
+    "prio": "first",
+    "friction": "traceability",
+    "scope": "task",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Daily",
+    "time": "1.5 hrs",
+    "today": "Exploration Geologist manually cross-checks proposed drill-pad coordinates against forest, revenue-land, and environmental clearance GIS layers before field staking.",
+    "vuln": "Unverified pad siting triggers statutory forest-clearance violations, landowner disputes, or costly rig standby.",
+    "plug": "Tracks mining lease expenditure commitments, forest/environmental clearance milestones, and statutory filing deadlines.",
+    "agent": "Tenement & Clearance Compliance Tracker",
+    "agentN": 7,
+    "because": "",
+    "source": "[AusIMM-CP §5]"
+   },
+   {
     "code": "A08",
     "name": "Track drilling contractor daily plod sheets, core recovery %, bit wear, and meterage invoices against contract",
     "status": "friction",
@@ -19686,6 +19706,26 @@ window.ENTERPRISE_MATRIX_DATA = [
     "agentN": 7,
     "because": "",
     "source": "[UNFC-2019 §E2]"
+   },
+   {
+    "code": "A14",
+    "name": "Sign off final drillhole termination depth and geological target abandonment decisions",
+    "status": "critical",
+    "prio": "first",
+    "friction": "judgment",
+    "scope": "well",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Event",
+    "time": "1.0 hrs",
+    "today": "Geologist manually stitches downhole alteration logs, partial assays, and geophysical depth-to-target models before calling hole termination.",
+    "vuln": "Premature termination misses deeper ore-body extensions; late calls waste diamond-drilling metres and rig days.",
+    "plug": "Co-registers airborne magnetics/gravity, IP chargeability, soil geochemistry, and structural maps into ranked target briefs.",
+    "agent": "Multi-Layer Geophysical & Geochemical Target Synthesizer",
+    "agentN": 4,
+    "because": "",
+    "source": "[AusIMM-CP §6]"
    },
    {
     "code": "A05",
@@ -19748,26 +19788,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[AusIMM-CP §3]"
    },
    {
-    "code": "A07",
-    "name": "Supervise diamond/RC drill pad siting, landowner access consent, and environmental rehabilitation",
-    "status": "baseline",
-    "prio": "",
-    "friction": "physical",
-    "scope": "task",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Daily",
-    "time": "1.5 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[AusIMM-CP §5]"
-   },
-   {
     "code": "A09",
     "name": "Manage core saw sampling, sample bagging, chain-of-custody sealing, and dispatch to assay lab",
     "status": "baseline",
@@ -19806,26 +19826,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "agentN": null,
     "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
     "source": "[AusIMM-CP §2]"
-   },
-   {
-    "code": "A14",
-    "name": "Sign off final drillhole termination depth and geological target abandonment decisions",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "well",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Event",
-    "time": "1.0 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[AusIMM-CP §6]"
    },
    {
     "code": "A15",
@@ -19891,25 +19891,25 @@ window.ENTERPRISE_MATRIX_DATA = [
    "reduction": 80
   },
   "mix": {
-   "critical": 5,
-   "friction": 5,
-   "baseline": 5
+   "critical": 3,
+   "friction": 6,
+   "baseline": 6
   },
   "cmix": {
-   "agent": 6,
-   "human": 9,
+   "agent": 10,
+   "human": 5,
    "open": 0
   },
   "pmix": {
-   "first": 0,
-   "next": 5,
-   "routine": 1,
-   "": 9
+   "first": 2,
+   "next": 6,
+   "routine": 2,
+   "": 5
   },
   "omix": {
-   "agentic": 6,
+   "agentic": 10,
    "system": 2,
-   "human": 7
+   "human": 3
   },
   "actions": [
    {
@@ -20033,6 +20033,86 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[UNFC-2019 §G1]"
    },
    {
+    "code": "A11",
+    "name": "Negotiate geological domain boundaries with senior exploration and grade-control geologists",
+    "status": "friction",
+    "prio": "next",
+    "friction": "consistency",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Monthly",
+    "time": "2.0 hrs",
+    "today": "Resource Geologist manually compares wireframes, lithology codes, and statistical histograms across exploration and grade-control datasets before domain sign-off.",
+    "vuln": "Inconsistent geological domaining introduces conditional bias and grade smearing into the resource block model.",
+    "plug": "Tests composite length uniformity and evaluates metal-at-risk across percentile/log-probability top-cut thresholds.",
+    "agent": "Compositing & Top-Cut Sensitivity Auditor",
+    "agentN": 1,
+    "because": "",
+    "source": "[AusIMM-Mono30 §3]"
+   },
+   {
+    "code": "A12",
+    "name": "Review RPEEE (Reasonable Prospects for Eventual Economic Extraction) pit-shell assumptions with mine planners",
+    "status": "critical",
+    "prio": "first",
+    "friction": "judgment",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Quarterly",
+    "time": "2.0 hrs",
+    "today": "Competent Person manually tests pit-shell metal-price, recovery, and cut-off assumptions across spreadsheets with mine planners to defend RPEEE.",
+    "vuln": "Unvalidated economic assumptions overstate reportable JORC/UNFC resources and fail external audit scrutiny.",
+    "plug": "Verifies Measured/Indicated/Inferred polygons against drill spacing, kriging metrics, and RPEEE pit/stope shells.",
+    "agent": "Resource Classification & RPEEE Boundary Auditor",
+    "agentN": 5,
+    "because": "",
+    "source": "[JORC-2012 §20]"
+   },
+   {
+    "code": "A13",
+    "name": "Respond to external resource auditor and stock-exchange/IBM technical queries",
+    "status": "critical",
+    "prio": "first",
+    "friction": "traceability",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Event",
+    "time": "2.0 hrs",
+    "today": "Competent Person manually hunts through prior-year block models, QA/QC memos, and Table 1 appendices to answer exchange or IBM technical queries.",
+    "vuln": "Slow or incomplete audit responses delay public resource disclosures and statutory mining-plan approvals.",
+    "plug": "Builds the year-on-year resource reconciliation waterfall (mining depletion, drilling, model update, cut-off) and JORC/UNFC tables.",
+    "agent": "Resource Waterfall & Statutory Disclosure Compiler",
+    "agentN": 6,
+    "because": "",
+    "source": "[NI-43-101 §8]"
+   },
+   {
+    "code": "A15",
+    "name": "Mentor junior resource geologists on geostatistical theory and domain interpretation",
+    "status": "baseline",
+    "prio": "routine",
+    "friction": "assembly",
+    "scope": "task",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Weekly",
+    "time": "1.5 hrs",
+    "today": "Senior Resource Geologist manually pulls swath plots, kriging-efficiency diagnostics, and benchmark case files to review junior estimations.",
+    "vuln": "Estimation errors in variography or search neighbourhoods go undetected until late-stage peer review.",
+    "plug": "Automates X/Y/Z swath plots, global declustered mean checks, and conditional-bias diagnostics across all estimated domains.",
+    "agent": "Block Model Validation & Swath-Plot Sieve",
+    "agentN": 3,
+    "because": "",
+    "source": "[AusIMM-Mono30 §1]"
+   },
+   {
     "code": "A03",
     "name": "Execute variography and Ordinary Kriging / MIK estimation inside Datamine Studio RM or Vulcan",
     "status": "baseline",
@@ -20113,66 +20193,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[AusIMM-Mono30 §3]"
    },
    {
-    "code": "A11",
-    "name": "Negotiate geological domain boundaries with senior exploration and grade-control geologists",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Monthly",
-    "time": "2.0 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[AusIMM-Mono30 §3]"
-   },
-   {
-    "code": "A12",
-    "name": "Review RPEEE (Reasonable Prospects for Eventual Economic Extraction) pit-shell assumptions with mine planners",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Quarterly",
-    "time": "2.0 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[JORC-2012 §20]"
-   },
-   {
-    "code": "A13",
-    "name": "Respond to external resource auditor and stock-exchange/IBM technical queries",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Event",
-    "time": "2.0 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[NI-43-101 §8]"
-   },
-   {
     "code": "A14",
     "name": "Sign formal Competent Person Consent Form for public resource statements",
     "status": "critical",
@@ -20191,26 +20211,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "agentN": null,
     "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
     "source": "[JORC-2012 §9]"
-   },
-   {
-    "code": "A15",
-    "name": "Mentor junior resource geologists on geostatistical theory and domain interpretation",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "task",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Weekly",
-    "time": "1.5 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[AusIMM-Mono30 §1]"
    }
   ]
  },
@@ -20256,25 +20256,25 @@ window.ENTERPRISE_MATRIX_DATA = [
    "reduction": 83
   },
   "mix": {
-   "critical": 3,
-   "friction": 4,
+   "critical": 2,
+   "friction": 5,
    "baseline": 8
   },
   "cmix": {
-   "agent": 6,
-   "human": 9,
+   "agent": 9,
+   "human": 6,
    "open": 0
   },
   "pmix": {
-   "first": 1,
-   "next": 4,
-   "routine": 1,
-   "": 9
+   "first": 2,
+   "next": 5,
+   "routine": 2,
+   "": 6
   },
   "omix": {
-   "agentic": 6,
+   "agentic": 9,
    "system": 2,
-   "human": 7
+   "human": 4
   },
   "actions": [
    {
@@ -20398,6 +20398,66 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[AusIMM-GC §3]"
    },
    {
+    "code": "A11",
+    "name": "Coordinate bench access and clearance with pit supervisors and blasting crews",
+    "status": "friction",
+    "prio": "next",
+    "friction": "consistency",
+    "scope": "task",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Daily",
+    "time": "1.0 hrs",
+    "today": "Grade Control Geologist manually reconciles bench drill-completion, assay readiness, and blast schedules with pit supervisors by radio and spreadsheet.",
+    "vuln": "Shovels advance into un-cleared benches without released dig polygons, causing ore dilution or idle loading equipment.",
+    "plug": "Cross-checks live Dispatch shovel dig-coordinates against truck dump destinations to catch ore-to-waste mis-routing within minutes.",
+    "agent": "Live Shovel-to-Crusher Mis-Routing & Dilution Watchdog",
+    "agentN": 3,
+    "because": "",
+    "source": "[DGMS-MMR §164]"
+   },
+   {
+    "code": "A13",
+    "name": "Approve emergency dig-block release when lab delays threaten crusher starvation",
+    "status": "critical",
+    "prio": "first",
+    "friction": "judgment",
+    "scope": "well",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Event",
+    "time": "0.75 hrs",
+    "today": "When lab assays lag, geologist manually compiles provisional kriging estimates, pXRF readings, and historical bench variance to decide emergency dig-block release.",
+    "vuln": "Releasing unverified blocks risks feeding waste to the crusher or starving the concentrator during assay backlogs.",
+    "plug": "Tracks blast-hole sample SLA from pit to LIMS and flags missing assays or QA/QC bias before shovel arrival.",
+    "agent": "Grade-Control Assay Turnaround & QA/QC Sieve",
+    "agentN": 2,
+    "because": "",
+    "source": "[AusIMM-GC §4]"
+   },
+   {
+    "code": "A14",
+    "name": "Present weekly grade-reconciliation variance to Mine Manager and Mill Superintendent",
+    "status": "baseline",
+    "prio": "routine",
+    "friction": "assembly",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Weekly",
+    "time": "1.0 hrs",
+    "today": "Geologist manually builds weekly F1/F2/F3 grade-reconciliation waterfall charts from Dispatch, weightometer, and mill-feed spreadsheets.",
+    "vuln": "Recurring dilution or ore-loss drivers stay hidden in manual roll-ups instead of triggering immediate pit corrective action.",
+    "plug": "Reconciles Dispatch claimed tonnes/grade against primary crusher weightometer and belt-cut assays every shift.",
+    "agent": "Daily Mine-to-Crusher Grade Reconciliation Sieve",
+    "agentN": 4,
+    "because": "",
+    "source": "[AusIMM-GC §7]"
+   },
+   {
     "code": "A04",
     "name": "Design final dig polygons and export GPS shapefiles inside Datamine Ore Controller / Surpac",
     "status": "baseline",
@@ -20478,26 +20538,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[Gy-TOS §3]"
    },
    {
-    "code": "A11",
-    "name": "Coordinate bench access and clearance with pit supervisors and blasting crews",
-    "status": "baseline",
-    "prio": "",
-    "friction": "physical",
-    "scope": "task",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Daily",
-    "time": "1.0 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[DGMS-MMR §164]"
-   },
-   {
     "code": "A12",
     "name": "Walk ROM pad with loader operators to verify physical stockpile signage and segregation",
     "status": "baseline",
@@ -20516,46 +20556,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "agentN": null,
     "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
     "source": "[AusIMM-GC §6]"
-   },
-   {
-    "code": "A13",
-    "name": "Approve emergency dig-block release when lab delays threaten crusher starvation",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "well",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Event",
-    "time": "0.75 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[AusIMM-GC §4]"
-   },
-   {
-    "code": "A14",
-    "name": "Present weekly grade-reconciliation variance to Mine Manager and Mill Superintendent",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Weekly",
-    "time": "1.0 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[AusIMM-GC §7]"
    },
    {
     "code": "A15",
@@ -20621,25 +20621,25 @@ window.ENTERPRISE_MATRIX_DATA = [
    "reduction": 86
   },
   "mix": {
-   "critical": 6,
-   "friction": 4,
-   "baseline": 5
+   "critical": 3,
+   "friction": 6,
+   "baseline": 6
   },
   "cmix": {
-   "agent": 6,
-   "human": 9,
+   "agent": 10,
+   "human": 5,
    "open": 0
   },
   "pmix": {
-   "first": 0,
-   "next": 4,
-   "routine": 2,
-   "": 9
+   "first": 1,
+   "next": 6,
+   "routine": 3,
+   "": 5
   },
   "omix": {
-   "agentic": 6,
+   "agentic": 10,
    "system": 2,
-   "human": 7
+   "human": 3
   },
   "actions": [
    {
@@ -20763,6 +20763,86 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[UNFC-2019 §F1]"
    },
    {
+    "code": "A10",
+    "name": "Chair weekly Mine-Mill-Maintenance alignment meeting to lock the 7-day rolling schedule",
+    "status": "friction",
+    "prio": "next",
+    "friction": "consistency",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Weekly",
+    "time": "1.5 hrs",
+    "today": "Mine Planner manually merges fleet PM schedules, shovel availability, and mill feed-grade targets into a weekly alignment deck.",
+    "vuln": "Hidden maintenance-vs-production clashes break the 7-day rolling plan mid-week and starve the crusher.",
+    "plug": "Cross-checks SAP PM preventive maintenance and tyre/component changeout schedules against Deswik equipment hours.",
+    "agent": "Fleet Maintenance-to-Schedule Conflict Resolver",
+    "agentN": 2,
+    "because": "",
+    "source": "[SME-MPE §10]"
+   },
+   {
+    "code": "A11",
+    "name": "Negotiate waste-dump sequencing and topsoil stockpiling with Environmental Lead",
+    "status": "critical",
+    "prio": "first",
+    "friction": "traceability",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Monthly",
+    "time": "1.0 hrs",
+    "today": "Planner manually reconciles waste-dump lift heights, topsoil-stockpile balances, and EC/IBM progressive-reclamation rules in spreadsheets.",
+    "vuln": "Non-compliant dump sequencing breaches statutory IBM mining-plan limits and inflates re-handling haul costs.",
+    "plug": "Tracks actual excavation, waste dump footprint, and reclamation against approved 5-year IBM Mining Plan limits.",
+    "agent": "IBM Statutory Mining Plan Compliance Compiler",
+    "agentN": 6,
+    "because": "",
+    "source": "[UNFC-2019 §E1]"
+   },
+   {
+    "code": "A12",
+    "name": "Review geotechnical slope-angle revisions with Geotechnical Engineer",
+    "status": "friction",
+    "prio": "next",
+    "friction": "calculation",
+    "scope": "well",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Monthly",
+    "time": "1.5 hrs",
+    "today": "Planner manually recalculates stripping ratio, ramp geometry, and ore-release tonnage impact whenever geotechnical slope angles are revised.",
+    "vuln": "Delayed pit-shell re-evaluation masks ore-release shortfalls until shovels hit the revised wall.",
+    "plug": "Verifies designed and as-built bench height, berm width, and inter-ramp angle against DGMS and geotechnical design envelopes.",
+    "agent": "Statutory Bench Geometry & Geotech Compliance Auditor",
+    "agentN": 4,
+    "because": "",
+    "source": "[SME-MPE §8]"
+   },
+   {
+    "code": "A14",
+    "name": "Present annual Life-of-Mine (LoM) capex and stripping budget to executive committee",
+    "status": "baseline",
+    "prio": "routine",
+    "friction": "assembly",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Quarterly",
+    "time": "2.0 hrs",
+    "today": "Planner manually consolidates Life-of-Mine stripping volumes, fleet capex, and cut-off scenarios into executive budget packs.",
+    "vuln": "Version drift across LoM spreadsheets obscures capital sensitivity to grade decline and haul-distance growth.",
+    "plug": "Runs rapid margin and cut-off grade sensitivity sweeps when metal prices, power tariffs, or diesel prices move.",
+    "agent": "Cut-Off Grade & Stripping-Ratio Scenario Synthesizer",
+    "agentN": 5,
+    "because": "",
+    "source": "[JORC-2012 §29]"
+   },
+   {
     "code": "A03",
     "name": "Build 3D pit phases, haul ramps, and Gantt production schedules inside Deswik.CAD / Deswik.Sched",
     "status": "baseline",
@@ -20823,66 +20903,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[DGMS-MMR §106]"
    },
    {
-    "code": "A10",
-    "name": "Chair weekly Mine-Mill-Maintenance alignment meeting to lock the 7-day rolling schedule",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Weekly",
-    "time": "1.5 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[SME-MPE §10]"
-   },
-   {
-    "code": "A11",
-    "name": "Negotiate waste-dump sequencing and topsoil stockpiling with Environmental Lead",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Monthly",
-    "time": "1.0 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[UNFC-2019 §E1]"
-   },
-   {
-    "code": "A12",
-    "name": "Review geotechnical slope-angle revisions with Geotechnical Engineer",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "well",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Monthly",
-    "time": "1.5 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[SME-MPE §8]"
-   },
-   {
     "code": "A13",
     "name": "Approve emergency re-sequencing when monsoon flooding or pit-wall slip blocks a primary ramp",
     "status": "critical",
@@ -20901,26 +20921,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "agentN": null,
     "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
     "source": "[DGMS-MMR §127]"
-   },
-   {
-    "code": "A14",
-    "name": "Present annual Life-of-Mine (LoM) capex and stripping budget to executive committee",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Quarterly",
-    "time": "2.0 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[JORC-2012 §29]"
    },
    {
     "code": "A15",
@@ -20986,25 +20986,25 @@ window.ENTERPRISE_MATRIX_DATA = [
    "reduction": 86
   },
   "mix": {
-   "critical": 6,
-   "friction": 3,
-   "baseline": 6
+   "critical": 4,
+   "friction": 4,
+   "baseline": 7
   },
   "cmix": {
-   "agent": 6,
-   "human": 9,
+   "agent": 9,
+   "human": 6,
    "open": 0
   },
   "pmix": {
-   "first": 1,
-   "next": 3,
-   "routine": 2,
-   "": 9
+   "first": 2,
+   "next": 4,
+   "routine": 3,
+   "": 6
   },
   "omix": {
-   "agentic": 6,
+   "agentic": 9,
    "system": 2,
-   "human": 7
+   "human": 4
   },
   "actions": [
    {
@@ -21128,6 +21128,66 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[DGMS-Tech §1]"
    },
    {
+    "code": "A13",
+    "name": "Coordinate horizontal drain-hole and dewatering bore programmes with Hydrogeologist",
+    "status": "friction",
+    "prio": "next",
+    "friction": "calculation",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Weekly",
+    "time": "1.0 hrs",
+    "today": "Geotechnical Engineer manually correlates piezometer head-drop trends against horizontal drain-hole and dewatering bore logs.",
+    "vuln": "Unnoticed pore-pressure buildup behind highwalls elevates slope-instability risk during monsoon onset.",
+    "plug": "Correlates inverse-velocity radar trends with piezometer pore-pressure spikes and rainfall to separate atmospheric noise from progressive slope acceleration.",
+    "agent": "Multi-Sensor Slope Deformation & Pore-Pressure Fusion Sieve",
+    "agentN": 1,
+    "because": "",
+    "source": "[LOP-2009 §6]"
+   },
+   {
+    "code": "A14",
+    "name": "Investigate rockfall or bench-slump incidents and define remedial buttressing",
+    "status": "critical",
+    "prio": "first",
+    "friction": "judgment",
+    "scope": "well",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Event",
+    "time": "3.0 hrs",
+    "today": "Following a bench slump or rockfall, engineer manually reconstructs radar deformation, blast PPV, and rainfall timelines across siloed files.",
+    "vuln": "Incomplete back-analysis delays safe remedial buttressing and repeats failure mechanisms on adjacent benches.",
+    "plug": "Compares weekly LiDAR scans against designed bench faces, catch-berm widths, and waste-dump lift angles.",
+    "agent": "As-Built Highwall & Dump Geometry Deviation Sieve",
+    "agentN": 5,
+    "because": "",
+    "source": "[ICMM-CCM §6]"
+   },
+   {
+    "code": "A15",
+    "name": "Deliver geotechnical hazard briefings to shift bosses and shovel operators",
+    "status": "baseline",
+    "prio": "routine",
+    "friction": "assembly",
+    "scope": "task",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Weekly",
+    "time": "1.0 hrs",
+    "today": "Engineer manually compiles daily radar hotspot maps, exclusion zones, and TARP status summaries for shift-boss hazard briefings.",
+    "vuln": "Frontline shovel operators miss subtle wall-movement alerts when briefings rely on stale static printouts.",
+    "plug": "Tracks active Yellow/Orange/Red TARP zones, verifies shift acknowledgments, and audits exclusion-zone GPS geofences.",
+    "agent": "TARP Escalation & Critical-Control Verifier",
+    "agentN": 2,
+    "because": "",
+    "source": "[DGMS-Tech §1]"
+   },
+   {
     "code": "A03",
     "name": "Run 3D limit-equilibrium and finite-element slope stability simulations in Slide3 / FLAC3D",
     "status": "baseline",
@@ -21246,66 +21306,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "agentN": null,
     "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
     "source": "[DGMS-Tech §4]"
-   },
-   {
-    "code": "A13",
-    "name": "Coordinate horizontal drain-hole and dewatering bore programmes with Hydrogeologist",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Weekly",
-    "time": "1.0 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[LOP-2009 §6]"
-   },
-   {
-    "code": "A14",
-    "name": "Investigate rockfall or bench-slump incidents and define remedial buttressing",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "well",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Event",
-    "time": "3.0 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[ICMM-CCM §6]"
-   },
-   {
-    "code": "A15",
-    "name": "Deliver geotechnical hazard briefings to shift bosses and shovel operators",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "task",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Weekly",
-    "time": "1.0 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[DGMS-Tech §1]"
    }
   ]
  },
@@ -21351,25 +21351,25 @@ window.ENTERPRISE_MATRIX_DATA = [
    "reduction": 84
   },
   "mix": {
-   "critical": 5,
-   "friction": 5,
-   "baseline": 5
+   "critical": 3,
+   "friction": 6,
+   "baseline": 6
   },
   "cmix": {
-   "agent": 6,
-   "human": 9,
+   "agent": 9,
+   "human": 6,
    "open": 0
   },
   "pmix": {
-   "first": 1,
-   "next": 5,
-   "routine": 0,
-   "": 9
+   "first": 2,
+   "next": 6,
+   "routine": 1,
+   "": 6
   },
   "omix": {
-   "agentic": 6,
+   "agentic": 9,
    "system": 2,
-   "human": 7
+   "human": 4
   },
   "actions": [
    {
@@ -21493,6 +21493,66 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[ISEE-2011 §12]"
    },
    {
+    "code": "A12",
+    "name": "Investigate misfires, flyrock, or NOx fume events and file statutory DGMS reports",
+    "status": "critical",
+    "prio": "first",
+    "friction": "traceability",
+    "scope": "well",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Event",
+    "time": "2.5 hrs",
+    "today": "Drill & Blast Engineer manually assembles shot timing logs, explosive-batch records, and weather/wind data to investigate misfires or NOx fume events for DGMS.",
+    "vuln": "Fragmented post-blast records delay statutory DGMS reporting and leave root causes of flyrock or misfires unresolved.",
+    "plug": "Verifies exclusion-zone perimeter checks, wind-vector NOx fume dispersion, and stemming-height flyrock envelopes.",
+    "agent": "Pre-Blast Clearance, Flyrock & Fume Safety Sieve",
+    "agentN": 4,
+    "because": "",
+    "source": "[DGMS-Expl §167]"
+   },
+   {
+    "code": "A13",
+    "name": "Coordinate blast schedules with Pit Dispatch, Grade Control, and Community Relations",
+    "status": "friction",
+    "prio": "next",
+    "friction": "consistency",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Daily",
+    "time": "1.0 hrs",
+    "today": "Engineer manually coordinates blast-window timing across Pit Dispatch, Grade Control, and Community Relations via calls and emails.",
+    "vuln": "Unaligned blast windows cause unnecessary equipment park-up delays or community vibration complaints.",
+    "plug": "Audits blast seismograph PPV and dB(L) airblast readings against DGMS/community thresholds and updates site attenuation law.",
+    "agent": "Community PPV & Airblast Compliance Sieve",
+    "agentN": 5,
+    "because": "",
+    "source": "[DGMS-Expl §164]"
+   },
+   {
+    "code": "A15",
+    "name": "Train shotfirers and bench crews on misfire protocols and stemming discipline",
+    "status": "baseline",
+    "prio": "routine",
+    "friction": "assembly",
+    "scope": "task",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Monthly",
+    "time": "1.5 hrs",
+    "today": "Engineer manually extracts stemming-length audit exceptions and misfire lessons from past blast logs for shotfirer toolbox talks.",
+    "vuln": "Repeat bench-charging deviations persist across shifts without structured feedback to drilling and charging crews.",
+    "plug": "Compares drilled MWD logs and manual dip checks against design depths to catch under-drilled, redrilled, or waterlogged holes before charging.",
+    "agent": "Pre-Charge Hole Depth & MWD Hardness Auditor",
+    "agentN": 1,
+    "because": "",
+    "source": "[DGMS-Expl §160]"
+   },
+   {
     "code": "A03",
     "name": "Design blast initiation timing and tie-in sequences inside SHOTPlus / JKSimBlast",
     "status": "baseline",
@@ -21593,46 +21653,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[DGMS-Expl §167]"
    },
    {
-    "code": "A12",
-    "name": "Investigate misfires, flyrock, or NOx fume events and file statutory DGMS reports",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "well",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Event",
-    "time": "2.5 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[DGMS-Expl §167]"
-   },
-   {
-    "code": "A13",
-    "name": "Coordinate blast schedules with Pit Dispatch, Grade Control, and Community Relations",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Daily",
-    "time": "1.0 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[DGMS-Expl §164]"
-   },
-   {
     "code": "A14",
     "name": "Sign statutory Blast Design and Firing Permit",
     "status": "critical",
@@ -21644,26 +21664,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "bucket": "B3",
     "freq": "Daily",
     "time": "0.5 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[DGMS-Expl §160]"
-   },
-   {
-    "code": "A15",
-    "name": "Train shotfirers and bench crews on misfire protocols and stemming discipline",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "task",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Monthly",
-    "time": "1.5 hrs",
     "today": "Performed directly in the field, control room, or incumbent monolith.",
     "vuln": "",
     "plug": "",
@@ -21716,25 +21716,25 @@ window.ENTERPRISE_MATRIX_DATA = [
    "reduction": 87
   },
   "mix": {
-   "critical": 7,
+   "critical": 6,
    "friction": 3,
-   "baseline": 5
+   "baseline": 6
   },
   "cmix": {
-   "agent": 6,
-   "human": 9,
+   "agent": 9,
+   "human": 6,
    "open": 0
   },
   "pmix": {
-   "first": 1,
+   "first": 3,
    "next": 3,
-   "routine": 2,
-   "": 9
+   "routine": 3,
+   "": 6
   },
   "omix": {
-   "agentic": 6,
+   "agentic": 9,
    "system": 1,
-   "human": 8
+   "human": 5
   },
   "actions": [
    {
@@ -21858,6 +21858,66 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[IBM-Star §1]"
    },
    {
+    "code": "A08",
+    "name": "Chair daily 07:00 operations & safety alignment huddle with department heads",
+    "status": "baseline",
+    "prio": "routine",
+    "friction": "assembly",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Daily",
+    "time": "1.0 hrs",
+    "today": "Mine Manager manually scans overnight shift logs, safety alerts, and Dispatch KPIs before chairing the 07:00 operations huddle.",
+    "vuln": "Critical overnight equipment or safety deviations get buried under routine tonnage updates during morning alignment.",
+    "plug": "Pulls Dispatch tonnes, crusher feed, geotech TARP, SAP PM breakdowns, and safety logs into one exception-first 07:00 command brief.",
+    "agent": "24-Hour Mine Command & Shift-Handover Synthesizer",
+    "agentN": 1,
+    "because": "",
+    "source": "[ICMM-10 §5]"
+   },
+   {
+    "code": "A11",
+    "name": "Host DGMS / IBM / State Pollution Control Board statutory inspectors on site",
+    "status": "critical",
+    "prio": "first",
+    "friction": "traceability",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Event",
+    "time": "3.0 hrs",
+    "today": "Mine Manager and staff spend days manually compiling statutory registers, inspection closures, and permissions ahead of DGMS/IBM/SPCB visits.",
+    "vuln": "Missing or outdated statutory records expose the operation to regulatory notices or temporary mining suspension.",
+    "plug": "Audits statutory inspection books, blasting/deep-hole permissions, and DGMS notice closure deadlines.",
+    "agent": "DGMS Statutory Register & Permission Watchdog",
+    "agentN": 2,
+    "because": "",
+    "source": "[DGMS-MMR §41]"
+   },
+   {
+    "code": "A14",
+    "name": "Sign statutory monthly returns and DGMS exemption applications",
+    "status": "critical",
+    "prio": "first",
+    "friction": "traceability",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Monthly",
+    "time": "1.0 hrs",
+    "today": "Manager manually cross-checks production, dispatch, royalty, and safety figures across departments before signing statutory monthly returns.",
+    "vuln": "Discrepancies between mine, mill, and commercial registers trigger IBM/DGMS audit queries and compliance penalties.",
+    "plug": "Compiles monthly IBM Star Rating evidence, environmental returns, and board operations packs from live operational systems.",
+    "agent": "IBM Star Rating & Executive Operations Compiler",
+    "agentN": 6,
+    "because": "",
+    "source": "[DGMS-MMR §31]"
+   },
+   {
     "code": "A09",
     "name": "Approve financial purchase requisitions and budgets in SAP ERP",
     "status": "baseline",
@@ -21898,26 +21958,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[DGMS-MMR §41]"
    },
    {
-    "code": "A08",
-    "name": "Chair daily 07:00 operations & safety alignment huddle with department heads",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Daily",
-    "time": "1.0 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[ICMM-10 §5]"
-   },
-   {
     "code": "A10",
     "name": "Lead emergency crisis command during major slope, fire, flood, or medical incidents",
     "status": "critical",
@@ -21936,26 +21976,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "agentN": null,
     "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
     "source": "[DGMS-MMR §199]"
-   },
-   {
-    "code": "A11",
-    "name": "Host DGMS / IBM / State Pollution Control Board statutory inspectors on site",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Event",
-    "time": "3.0 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[DGMS-MMR §41]"
    },
    {
     "code": "A12",
@@ -21996,26 +22016,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "agentN": null,
     "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
     "source": "[DGMS-MMR §41]"
-   },
-   {
-    "code": "A14",
-    "name": "Sign statutory monthly returns and DGMS exemption applications",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Monthly",
-    "time": "1.0 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[DGMS-MMR §31]"
    },
    {
     "code": "A15",
@@ -22081,25 +22081,25 @@ window.ENTERPRISE_MATRIX_DATA = [
    "reduction": 86
   },
   "mix": {
-   "critical": 6,
-   "friction": 4,
+   "critical": 5,
+   "friction": 5,
    "baseline": 5
   },
   "cmix": {
-   "agent": 6,
-   "human": 9,
+   "agent": 9,
+   "human": 6,
    "open": 0
   },
   "pmix": {
-   "first": 1,
-   "next": 4,
+   "first": 3,
+   "next": 5,
    "routine": 1,
-   "": 9
+   "": 6
   },
   "omix": {
-   "agentic": 6,
+   "agentic": 9,
    "system": 2,
-   "human": 7
+   "human": 4
   },
   "actions": [
    {
@@ -22223,6 +22223,66 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[Time-Usage §6]"
    },
    {
+    "code": "A10",
+    "name": "Direct water-carts and motor graders to dusty or slippery haul-road segments",
+    "status": "friction",
+    "prio": "next",
+    "friction": "consistency",
+    "scope": "task",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Daily",
+    "time": "1.5 hrs",
+    "today": "Dispatch Controller relies on ad-hoc radio calls from haul-truck drivers to spot dusty, corrugated, or slippery haul-road segments.",
+    "vuln": "Delayed grader and water-cart dispatch accelerates tyre TKPH heat damage, slows haul cycles, and raises skid risk.",
+    "plug": "Maps proximity-detection alarms, harsh braking, speeding, and cab fatigue events onto pit GIS to pinpoint hazardous haul-road spots.",
+    "agent": "Haul-Road Safety, Fatigue & Intersection Hotspot Sieve",
+    "agentN": 5,
+    "because": "",
+    "source": "[DGMS-Haul §4]"
+   },
+   {
+    "code": "A14",
+    "name": "Escalate repeat operator fatigue events to Shift Supervisor for stand-down",
+    "status": "critical",
+    "prio": "first",
+    "friction": "judgment",
+    "scope": "task",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Event",
+    "time": "0.5 hrs",
+    "today": "Controller manually reviews fragmented fatigue-camera alerts and shift-hour logs before escalating repeat operator fatigue to the Shift Supervisor.",
+    "vuln": "Patterned microsleep risk goes un-escalated across consecutive night shifts, elevating collision exposure.",
+    "plug": "Maps proximity-detection alarms, harsh braking, speeding, and cab fatigue events onto pit GIS to pinpoint hazardous haul-road spots.",
+    "agent": "Haul-Road Safety, Fatigue & Intersection Hotspot Sieve",
+    "agentN": 5,
+    "because": "",
+    "source": "[DGMS-Haul §3]"
+   },
+   {
+    "code": "A15",
+    "name": "Verify blast-clearance truck park-up compliance across all pit benches",
+    "status": "critical",
+    "prio": "first",
+    "friction": "traceability",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Daily",
+    "time": "0.75 hrs",
+    "today": "Controller manually verifies truck park-up and light-vehicle clearance across pit benches via radio roll-call ahead of blast firing.",
+    "vuln": "Unverified equipment inside blast exclusion radii delays shot firing or creates severe flyrock exposure.",
+    "plug": "Compiles end-of-shift tonnes, crusher feed, parked breakdowns, road closures, and open safety alerts into a clean 2-minute handover.",
+    "agent": "Control-Room Shift Handover Synthesizer",
+    "agentN": 6,
+    "because": "",
+    "source": "[DGMS-Haul §2]"
+   },
+   {
     "code": "A03",
     "name": "Execute real-time truck-shovel assignment rules inside Modular DISPATCH / MineStar",
     "status": "baseline",
@@ -22303,26 +22363,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[DGMS-Haul §5]"
    },
    {
-    "code": "A10",
-    "name": "Direct water-carts and motor graders to dusty or slippery haul-road segments",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "task",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Daily",
-    "time": "1.5 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[DGMS-Haul §4]"
-   },
-   {
     "code": "A11",
     "name": "Monitor crusher hopper CCTV and radio-coordinate rock-breaker clearing of bridged boulders",
     "status": "baseline",
@@ -22361,46 +22401,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "agentN": null,
     "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
     "source": "[DGMS-Haul §4]"
-   },
-   {
-    "code": "A14",
-    "name": "Escalate repeat operator fatigue events to Shift Supervisor for stand-down",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "task",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Event",
-    "time": "0.5 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[DGMS-Haul §3]"
-   },
-   {
-    "code": "A15",
-    "name": "Verify blast-clearance truck park-up compliance across all pit benches",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Daily",
-    "time": "0.75 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[DGMS-Haul §2]"
    }
   ]
  },
@@ -22450,20 +22450,20 @@ window.ENTERPRISE_MATRIX_DATA = [
    "baseline": 8
   },
   "cmix": {
-   "agent": 6,
-   "human": 9,
+   "agent": 8,
+   "human": 7,
    "open": 0
   },
   "pmix": {
-   "first": 1,
+   "first": 3,
    "next": 3,
    "routine": 2,
-   "": 9
+   "": 7
   },
   "omix": {
-   "agentic": 6,
+   "agentic": 8,
    "system": 2,
-   "human": 7
+   "human": 5
   },
   "actions": [
    {
@@ -22580,6 +22580,46 @@ window.ENTERPRISE_MATRIX_DATA = [
     "time": "1.75 hrs",
     "today": "Practitioner manually assembles cross-system data and validates operational thresholds across spreadsheets, PDFs, and siloed logs.",
     "vuln": "Latent variance or drift goes undetected across shift handoffs, compounding into lost recovery, unplanned downtime, or statutory non-compliance.",
+    "plug": "Compiles monthly DGMS air-quantity books, DPM logs, and wet-bulb heat-stress advisories from field surveys and SCADA.",
+    "agent": "Statutory Ventilation & Heat-Stress Compliance Compiler",
+    "agentN": 6,
+    "because": "",
+    "source": "[DGMS-CMR §155]"
+   },
+   {
+    "code": "A13",
+    "name": "Approve Ventilation-on-Demand fan speed overrides and emergency fire-reversal protocols",
+    "status": "critical",
+    "prio": "first",
+    "friction": "judgment",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Event",
+    "time": "1.5 hrs",
+    "today": "Ventilation Engineer manually checks fan curves, heading gas trends, and diesel-fleet locations before approving VoD fan-speed overrides.",
+    "vuln": "Improper fan overrides either waste megawatts of auxiliary power or starve active underground headings of fresh air.",
+    "plug": "Cross-checks underground RFID/tag-board diesel fleet locations against auxiliary and main fan VFD speeds to eliminate over-ventilation of empty levels.",
+    "agent": "Ventilation-on-Demand (VoD) Energy Optimiser",
+    "agentN": 3,
+    "because": "",
+    "source": "[SME-Vent §19]"
+   },
+   {
+    "code": "A14",
+    "name": "Sign statutory Ventilation Plan and SCAMP quarterly updates",
+    "status": "critical",
+    "prio": "first",
+    "friction": "traceability",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Monthly",
+    "time": "1.0 hrs",
+    "today": "Engineer manually compiles airflow surveys, heat-stress readings, and strata-monitoring logs into quarterly Ventilation Plans and SCAMP updates.",
+    "vuln": "Late or incomplete statutory ventilation documentation risks DGMS non-compliance in deep underground workings.",
     "plug": "Compiles monthly DGMS air-quantity books, DPM logs, and wet-bulb heat-stress advisories from field surveys and SCADA.",
     "agent": "Statutory Ventilation & Heat-Stress Compliance Compiler",
     "agentN": 6,
@@ -22707,46 +22747,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[DGMS-CMR §166]"
    },
    {
-    "code": "A13",
-    "name": "Approve Ventilation-on-Demand fan speed overrides and emergency fire-reversal protocols",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Event",
-    "time": "1.5 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[SME-Vent §19]"
-   },
-   {
-    "code": "A14",
-    "name": "Sign statutory Ventilation Plan and SCAMP quarterly updates",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Monthly",
-    "time": "1.0 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[DGMS-CMR §155]"
-   },
-   {
     "code": "A15",
     "name": "Lead underground emergency escape-way drills and mine-rescue coordination",
     "status": "baseline",
@@ -22815,20 +22815,20 @@ window.ENTERPRISE_MATRIX_DATA = [
    "baseline": 7
   },
   "cmix": {
-   "agent": 7,
-   "human": 8,
+   "agent": 9,
+   "human": 6,
    "open": 0
   },
   "pmix": {
-   "first": 0,
+   "first": 2,
    "next": 6,
    "routine": 1,
-   "": 8
+   "": 6
   },
   "omix": {
-   "agentic": 7,
+   "agentic": 9,
    "system": 2,
-   "human": 6
+   "human": 4
   },
   "actions": [
    {
@@ -22972,6 +22972,46 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[AusIMM-Met §1]"
    },
    {
+    "code": "A13",
+    "name": "Approve plant reagent-suite changes or emergency bypass of damaged flotation banks",
+    "status": "critical",
+    "prio": "first",
+    "friction": "judgment",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Event",
+    "time": "1.0 hrs",
+    "today": "Metallurgist manually reviews froth trends, ore mineralogy, and historical reagent trials before approving reagent-suite changes or bank bypasses.",
+    "vuln": "Reactive reagent switches destabilise flotation recovery and inflate collector/frother cost per tonne.",
+    "plug": "Fuses online XRF (Courier), froth-vision stability, pH, and LIMS assays to recommend collector/frother/depressant trims.",
+    "agent": "Flotation Recovery & Reagent Optimisation Sieve",
+    "agentN": 2,
+    "because": "",
+    "source": "[AusIMM-Met §6]"
+   },
+   {
+    "code": "A14",
+    "name": "Sign off monthly official metal-in-concentrate production statement",
+    "status": "critical",
+    "prio": "first",
+    "friction": "traceability",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Monthly",
+    "time": "1.0 hrs",
+    "today": "Metallurgist manually reconciles daily weightometer, LIMS assay, and stockpile inventory sheets to prepare the monthly metal-in-concentrate statement.",
+    "vuln": "Unreconciled AMIRA P754 mass-balance gaps distort reported metal production and delay financial close.",
+    "plug": "Executes daily two-product/n-product mass-balance closure and flags belt-weightometer drift, sampler bias, or unaccounted metal-in-circuit.",
+    "agent": "AMIRA P754 Metal Accounting & Mass-Balance Sieve",
+    "agentN": 3,
+    "because": "",
+    "source": "[AMIRA-P754 §4]"
+   },
+   {
     "code": "A03",
     "name": "Execute continuous closed-loop PID/APC control on crushers, mills, and flotation banks inside DCS",
     "status": "baseline",
@@ -23072,46 +23112,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[AusIMM-Met §4]"
    },
    {
-    "code": "A13",
-    "name": "Approve plant reagent-suite changes or emergency bypass of damaged flotation banks",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Event",
-    "time": "1.0 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[AusIMM-Met §6]"
-   },
-   {
-    "code": "A14",
-    "name": "Sign off monthly official metal-in-concentrate production statement",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Monthly",
-    "time": "1.0 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[AMIRA-P754 §4]"
-   },
-   {
     "code": "A15",
     "name": "Lead plant chemical-safety drills (cyanide, xanthate, acid, lime handling)",
     "status": "baseline",
@@ -23175,25 +23175,25 @@ window.ENTERPRISE_MATRIX_DATA = [
    "reduction": 86
   },
   "mix": {
-   "critical": 5,
-   "friction": 4,
-   "baseline": 6
+   "critical": 3,
+   "friction": 5,
+   "baseline": 7
   },
   "cmix": {
-   "agent": 6,
-   "human": 9,
+   "agent": 9,
+   "human": 6,
    "open": 0
   },
   "pmix": {
-   "first": 1,
-   "next": 4,
-   "routine": 1,
-   "": 9
+   "first": 2,
+   "next": 5,
+   "routine": 2,
+   "": 6
   },
   "omix": {
-   "agentic": 6,
+   "agentic": 9,
    "system": 2,
-   "human": 7
+   "human": 4
   },
   "actions": [
    {
@@ -23317,6 +23317,66 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[TMS-Light §5]"
    },
    {
+    "code": "A12",
+    "name": "Sign off final LME-grade metal purity certificates and batch cast releases",
+    "status": "critical",
+    "prio": "first",
+    "friction": "traceability",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Daily",
+    "time": "0.75 hrs",
+    "today": "Smelter Engineer manually cross-checks spectrometer bath assays, cast-lot logs, and customer impurity limits before signing LME purity certificates.",
+    "vuln": "Out-of-spec trace impurities slip into cast lots, causing costly remelting or commercial quality claims.",
+    "plug": "Calculates furnace charge mix (Fe/SiO2 ratio, sulphur/heat balance, impurity caps) across incoming concentrate lots.",
+    "agent": "Concentrate Blend & Slag-Chemistry Balance Sieve",
+    "agentN": 5,
+    "because": "",
+    "source": "[TMS-Light §7]"
+   },
+   {
+    "code": "A14",
+    "name": "Coordinate planned furnace cold-repairs and pot-reline schedules with Maintenance",
+    "status": "friction",
+    "prio": "next",
+    "friction": "consistency",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Weekly",
+    "time": "1.5 hrs",
+    "today": "Engineer manually aligns refractory thermography trends, pot-age curves, and maintenance windows to schedule planned cold-repairs and pot relines.",
+    "vuln": "Misaligned reline timing forces emergency pot cut-outs or extends furnace campaign downtime.",
+    "plug": "Tracks pot age, cathode Fe pickup, baked anode density/reactivity, and refractory brick inventory for planned relines.",
+    "agent": "Campaign Life, Carbon Quality & Relining Planner",
+    "agentN": 6,
+    "because": "",
+    "source": "[TMS-Light §5]"
+   },
+   {
+    "code": "A15",
+    "name": "Mentor shift engineers on bath chemistry diagnostics and anode-effect quenching",
+    "status": "baseline",
+    "prio": "routine",
+    "friction": "assembly",
+    "scope": "task",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Weekly",
+    "time": "1.0 hrs",
+    "today": "Senior engineer manually pulls historical sick-pot voltage signatures and anode-effect logs to brief shift engineers.",
+    "vuln": "Hard-won bath-chemistry troubleshooting knowledge stays trapped with veteran engineers during crew turnover.",
+    "plug": "Scores every pot/cell daily using voltage instability, anode-effect frequency, bath superheat, and AlF3/ratio assays to catch thermal decline days before freeze.",
+    "agent": "Potline Thermal-Balance & Sick-Pot Early-Warning Sieve",
+    "agentN": 1,
+    "because": "",
+    "source": "[TMS-Light §3]"
+   },
+   {
     "code": "A03",
     "name": "Execute closed-loop pot-voltage, anode-beam, and furnace oxygen/lance control inside ABB/Siemens DCS",
     "status": "baseline",
@@ -23417,26 +23477,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[TMS-Light §6]"
    },
    {
-    "code": "A12",
-    "name": "Sign off final LME-grade metal purity certificates and batch cast releases",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Daily",
-    "time": "0.75 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[TMS-Light §7]"
-   },
-   {
     "code": "A13",
     "name": "Lead molten-metal spill or SO2 leak emergency containment drills",
     "status": "baseline",
@@ -23455,46 +23495,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "agentN": null,
     "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
     "source": "[NFPA-484 §8]"
-   },
-   {
-    "code": "A14",
-    "name": "Coordinate planned furnace cold-repairs and pot-reline schedules with Maintenance",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Weekly",
-    "time": "1.5 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[TMS-Light §5]"
-   },
-   {
-    "code": "A15",
-    "name": "Mentor shift engineers on bath chemistry diagnostics and anode-effect quenching",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "task",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Weekly",
-    "time": "1.0 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[TMS-Light §3]"
    }
   ]
  },
@@ -23540,25 +23540,25 @@ window.ENTERPRISE_MATRIX_DATA = [
    "reduction": 86
   },
   "mix": {
-   "critical": 4,
-   "friction": 4,
-   "baseline": 7
+   "critical": 2,
+   "friction": 5,
+   "baseline": 8
   },
   "cmix": {
-   "agent": 6,
-   "human": 9,
+   "agent": 10,
+   "human": 5,
    "open": 0
   },
   "pmix": {
-   "first": 0,
-   "next": 4,
-   "routine": 2,
-   "": 9
+   "first": 2,
+   "next": 5,
+   "routine": 3,
+   "": 5
   },
   "omix": {
-   "agentic": 6,
+   "agentic": 10,
    "system": 2,
-   "human": 7
+   "human": 3
   },
   "actions": [
    {
@@ -23682,6 +23682,86 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[NABL-India §4]"
    },
    {
+    "code": "A10",
+    "name": "Approve final Certificate of Analysis (CoA) release for commercial shipments",
+    "status": "critical",
+    "prio": "first",
+    "friction": "traceability",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Daily",
+    "time": "0.75 hrs",
+    "today": "Lab Quality Manager manually audits CRM control charts, duplicate RSDs, and blank runs across ICP/XRF batches before releasing commercial CoAs.",
+    "vuln": "Undetected analytical drift reaches commercial shipment certificates, triggering costly umpire-lab disputes.",
+    "plug": "Tracks CUSUM/Shewhart trends across every ICP/XRF/Fire Assay run to catch subtle calibration drift before bad assays reach the mine or mill.",
+    "agent": "Real-Time Instrument Drift & CRM Control Sieve",
+    "agentN": 1,
+    "because": "",
+    "source": "[ISO-17025 §7.8]"
+   },
+   {
+    "code": "A12",
+    "name": "Investigate failed proficiency-test Z-scores and approve root-cause corrective actions",
+    "status": "critical",
+    "prio": "first",
+    "friction": "judgment",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Event",
+    "time": "2.0 hrs",
+    "today": "Manager manually traces instrument calibration logs, reagent lot numbers, and analyst runs to investigate failed proficiency-test Z-scores.",
+    "vuln": "Slow root-cause isolation threatens NABL/ISO 17025 accreditation and undermines confidence in plant assays.",
+    "plug": "Tracks CUSUM/Shewhart trends across every ICP/XRF/Fire Assay run to catch subtle calibration drift before bad assays reach the mine or mill.",
+    "agent": "Real-Time Instrument Drift & CRM Control Sieve",
+    "agentN": 1,
+    "because": "",
+    "source": "[NABL-India §6]"
+   },
+   {
+    "code": "A13",
+    "name": "Host NABL / ISO 17025 external assessors and client technical auditors",
+    "status": "baseline",
+    "prio": "routine",
+    "friction": "assembly",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Event",
+    "time": "3.0 hrs",
+    "today": "Manager manually compiles method-validation files, calibration certificates, and CAPA logs ahead of NABL/ISO 17025 external assessments.",
+    "vuln": "Audit preparation pulls senior chemists off production assays for weeks and risks avoidable non-conformances.",
+    "plug": "Assembles measurement uncertainty budgets, calibration traceability chains, and proficiency Z-score histories for NABL/ISO audits.",
+    "agent": "ISO 17025 / NABL Accreditation Evidence Compiler",
+    "agentN": 6,
+    "because": "",
+    "source": "[NABL-India §3]"
+   },
+   {
+    "code": "A15",
+    "name": "Train and certify lab chemists on new analytical methods and SOPs",
+    "status": "friction",
+    "prio": "next",
+    "friction": "consistency",
+    "scope": "task",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Monthly",
+    "time": "1.5 hrs",
+    "today": "Manager manually tracks analyst SOP certifications, blind-sample pass rates, and method-training renewals in spreadsheets.",
+    "vuln": "Uncertified analysts running complex digestions introduce systematic bias into grade-control and smelter assays.",
+    "plug": "Assembles measurement uncertainty budgets, calibration traceability chains, and proficiency Z-score histories for NABL/ISO audits.",
+    "agent": "ISO 17025 / NABL Accreditation Evidence Compiler",
+    "agentN": 6,
+    "because": "",
+    "source": "[ISO-17025 §6.2]"
+   },
+   {
     "code": "A03",
     "name": "Execute sample barcode logging and raw instrument data ingestion inside LIMS",
     "status": "baseline",
@@ -23762,66 +23842,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[ISO-17025 §6.4]"
    },
    {
-    "code": "A10",
-    "name": "Approve final Certificate of Analysis (CoA) release for commercial shipments",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Daily",
-    "time": "0.75 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[ISO-17025 §7.8]"
-   },
-   {
-    "code": "A12",
-    "name": "Investigate failed proficiency-test Z-scores and approve root-cause corrective actions",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Event",
-    "time": "2.0 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[NABL-India §6]"
-   },
-   {
-    "code": "A13",
-    "name": "Host NABL / ISO 17025 external assessors and client technical auditors",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Event",
-    "time": "3.0 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[NABL-India §3]"
-   },
-   {
     "code": "A14",
     "name": "Lead chemical-spill and lead-exposure hygiene checks in fire-assay and wet-lab rooms",
     "status": "baseline",
@@ -23840,26 +23860,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "agentN": null,
     "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
     "source": "[ISO-17025 §6.3]"
-   },
-   {
-    "code": "A15",
-    "name": "Train and certify lab chemists on new analytical methods and SOPs",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "task",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Monthly",
-    "time": "1.5 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[ISO-17025 §6.2]"
    }
   ]
  },
@@ -23905,25 +23905,25 @@ window.ENTERPRISE_MATRIX_DATA = [
    "reduction": 87
   },
   "mix": {
-   "critical": 6,
-   "friction": 3,
-   "baseline": 6
+   "critical": 4,
+   "friction": 4,
+   "baseline": 7
   },
   "cmix": {
-   "agent": 6,
-   "human": 9,
+   "agent": 9,
+   "human": 6,
    "open": 0
   },
   "pmix": {
-   "first": 1,
-   "next": 3,
-   "routine": 2,
-   "": 9
+   "first": 2,
+   "next": 4,
+   "routine": 3,
+   "": 6
   },
   "omix": {
-   "agentic": 6,
+   "agentic": 9,
    "system": 1,
-   "human": 8
+   "human": 5
   },
   "actions": [
    {
@@ -24047,6 +24047,66 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[GISTM-2020 §13]"
    },
    {
+    "code": "A12",
+    "name": "Host Engineer of Record (EoR) and Independent Tailings Review Board (ITRB) site inspections",
+    "status": "baseline",
+    "prio": "routine",
+    "friction": "assembly",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Quarterly",
+    "time": "4.0 hrs",
+    "today": "TSF Engineer spends weeks manually assembling piezometer hydrographs, InSAR maps, and construction QC logs into EoR and ITRB inspection packs.",
+    "vuln": "Delayed or fragmented evidence packs limit independent review depth and trigger GISTM conformance observations.",
+    "plug": "Maps live inspection, monitoring, and governance records to all 77 GISTM requirements and tracks EoR/ITRB action closure.",
+    "agent": "GISTM 77-Clause Conformance & ITRB Pack Compiler",
+    "agentN": 5,
+    "because": "",
+    "source": "[GISTM-2020 §10]"
+   },
+   {
+    "code": "A13",
+    "name": "Coordinate decant return-water pumping with Concentrator Plant Manager",
+    "status": "friction",
+    "prio": "next",
+    "friction": "consistency",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Daily",
+    "time": "0.75 hrs",
+    "today": "Engineer manually coordinates decant pond levels and return-water reclaim targets with Concentrator Plant Management via daily calls.",
+    "vuln": "Uncoordinated pumping swings either reduce storm freeboard below safe limits or starve the mill of process water.",
+    "plug": "Simulates pond level, spillway capacity, and minimum freeboard against 7-day meteorological rainfall forecasts and mill water return.",
+    "agent": "TSF Water-Balance & Storm Freeboard Guardrail",
+    "agentN": 2,
+    "because": "",
+    "source": "[ANCOLD-2019 §4]"
+   },
+   {
+    "code": "A14",
+    "name": "Sign off annual Dam Safety Review (DSR) action-closure verification",
+    "status": "critical",
+    "prio": "first",
+    "friction": "traceability",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Event",
+    "time": "1.5 hrs",
+    "today": "Engineer manually tracks Dam Safety Review (DSR) recommendations, design memos, and field verification photos across folders before sign-off.",
+    "vuln": "Unverified closure of critical DSR actions leaves latent dam-integrity vulnerabilities unresolved.",
+    "plug": "Maps live inspection, monitoring, and governance records to all 77 GISTM requirements and tracks EoR/ITRB action closure.",
+    "agent": "GISTM 77-Clause Conformance & ITRB Pack Compiler",
+    "agentN": 5,
+    "because": "",
+    "source": "[GISTM-2020 §10]"
+   },
+   {
     "code": "A09",
     "name": "Maintain piezometer data-logger telemetry gateways and solar power units",
     "status": "baseline",
@@ -24147,66 +24207,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[GISTM-2020 §13]"
    },
    {
-    "code": "A12",
-    "name": "Host Engineer of Record (EoR) and Independent Tailings Review Board (ITRB) site inspections",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Quarterly",
-    "time": "4.0 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[GISTM-2020 §10]"
-   },
-   {
-    "code": "A13",
-    "name": "Coordinate decant return-water pumping with Concentrator Plant Manager",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Daily",
-    "time": "0.75 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[ANCOLD-2019 §4]"
-   },
-   {
-    "code": "A14",
-    "name": "Sign off annual Dam Safety Review (DSR) action-closure verification",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Event",
-    "time": "1.5 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[GISTM-2020 §10]"
-   },
-   {
     "code": "A15",
     "name": "Supervise piezometer installation and CPTu geotechnical drilling on embankment raises",
     "status": "baseline",
@@ -24270,25 +24270,25 @@ window.ENTERPRISE_MATRIX_DATA = [
    "reduction": 86
   },
   "mix": {
-   "critical": 5,
+   "critical": 4,
    "friction": 3,
-   "baseline": 7
+   "baseline": 8
   },
   "cmix": {
-   "agent": 6,
-   "human": 9,
+   "agent": 8,
+   "human": 7,
    "open": 0
   },
   "pmix": {
-   "first": 1,
+   "first": 2,
    "next": 3,
-   "routine": 2,
-   "": 9
+   "routine": 3,
+   "": 7
   },
   "omix": {
-   "agentic": 6,
+   "agentic": 8,
    "system": 2,
-   "human": 7
+   "human": 5
   },
   "actions": [
    {
@@ -24412,6 +24412,46 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[DGMS-Act §23]"
    },
    {
+    "code": "A11",
+    "name": "Facilitate monthly tripartite Pit Safety Committee meetings with union and management",
+    "status": "baseline",
+    "prio": "routine",
+    "friction": "assembly",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Monthly",
+    "time": "2.0 hrs",
+    "today": "Safety Officer manually compiles near-miss trends, LTIFR metrics, and overdue CAPA actions for monthly tripartite Pit Safety Committee meetings.",
+    "vuln": "Committee discussions focus on lagging incident counts instead of closing high-potential fatal-risk precursors.",
+    "plug": "Compiles DGMS Form IV-A/IV-B statutory returns, Pit Safety Committee agendas, and executive HSE packs.",
+    "agent": "Statutory Safety Return & Committee Pack Compiler",
+    "agentN": 6,
+    "because": "",
+    "source": "[DGMS-Act §29]"
+   },
+   {
+    "code": "A13",
+    "name": "Verify contractor safety pre-qualification and mobilisation readiness",
+    "status": "critical",
+    "prio": "first",
+    "friction": "traceability",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Weekly",
+    "time": "1.5 hrs",
+    "today": "Officer manually checks contractor statutory safety policies, DGMS medicals, and equipment fitness certificates before mobilisation.",
+    "vuln": "Unverified contractor crews or non-compliant HEMM enter active mining zones, elevating fatal-risk exposure.",
+    "plug": "Parses newly issued DGMS circulars and inspection letters, mapping each clause to affected site SOPs and owners.",
+    "agent": "DGMS Circular & Statutory Obligation Mapper",
+    "agentN": 3,
+    "because": "",
+    "source": "[ISO-45001 §8.1]"
+   },
+   {
     "code": "A03",
     "name": "Maintain incident records and workflow routing inside IsoMetrix / Intelex",
     "status": "baseline",
@@ -24512,26 +24552,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[DGMS-Act §121]"
    },
    {
-    "code": "A11",
-    "name": "Facilitate monthly tripartite Pit Safety Committee meetings with union and management",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Monthly",
-    "time": "2.0 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[DGMS-Act §29]"
-   },
-   {
     "code": "A12",
     "name": "Issue immediate stop-work intervention when observing an unmitigated life-threatening act",
     "status": "critical",
@@ -24550,26 +24570,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "agentN": null,
     "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
     "source": "[ICMM-CCM §5]"
-   },
-   {
-    "code": "A13",
-    "name": "Verify contractor safety pre-qualification and mobilisation readiness",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Weekly",
-    "time": "1.5 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[ISO-45001 §8.1]"
    },
    {
     "code": "A14",
@@ -24635,25 +24635,25 @@ window.ENTERPRISE_MATRIX_DATA = [
    "reduction": 87
   },
   "mix": {
-   "critical": 5,
-   "friction": 5,
-   "baseline": 5
+   "critical": 3,
+   "friction": 6,
+   "baseline": 6
   },
   "cmix": {
-   "agent": 6,
-   "human": 9,
+   "agent": 10,
+   "human": 5,
    "open": 0
   },
   "pmix": {
-   "first": 0,
-   "next": 5,
-   "routine": 1,
-   "": 9
+   "first": 2,
+   "next": 6,
+   "routine": 2,
+   "": 5
   },
   "omix": {
-   "agentic": 6,
+   "agentic": 10,
    "system": 2,
-   "human": 7
+   "human": 3
   },
   "actions": [
    {
@@ -24777,6 +24777,86 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[BIMCO-CP §3]"
    },
    {
+    "code": "A11",
+    "name": "Coordinate rake priority and siding maintenance windows with Indian Railways / port authorities",
+    "status": "friction",
+    "prio": "next",
+    "friction": "consistency",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Daily",
+    "time": "1.5 hrs",
+    "today": "Scheduler manually reconciles Indian Railways FOIS rake allotments, siding maintenance blocks, and stockpile readiness across phone calls and portals.",
+    "vuln": "Missed siding windows cause rake cancellation, demurrage penalties, and mine-head stockpile congestion.",
+    "plug": "Tracks live FOIS rake movement, siding turnaround, port stockpile build, and AIS vessel ETAs to pre-empt laycan misses.",
+    "agent": "Rail-Rake & Vessel Laycan Demurrage Shield",
+    "agentN": 2,
+    "because": "",
+    "source": "[IR-FOIS §2]"
+   },
+   {
+    "code": "A13",
+    "name": "Approve emergency spot-rail or road-bridging logistics during critical port stockouts",
+    "status": "critical",
+    "prio": "first",
+    "friction": "judgment",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Event",
+    "time": "1.0 hrs",
+    "today": "During rail disruptions, scheduler manually models spot-rail vs. road-bridging costs against vessel laycan demurrage penalties in spreadsheets.",
+    "vuln": "Slow disruption response locks in severe vessel demurrage or forces high-cost emergency road haulage.",
+    "plug": "Simulates alternate rail routes, stockpile draws, and vessel sequence swaps during monsoon washouts or berth outages.",
+    "agent": "Supply-Chain Disruption & Re-Allocation Synthesizer",
+    "agentN": 6,
+    "because": "",
+    "source": "[IR-FOIS §5]"
+   },
+   {
+    "code": "A14",
+    "name": "Sign off final commercial shipment specification and vessel release",
+    "status": "critical",
+    "prio": "first",
+    "friction": "traceability",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Event",
+    "time": "0.75 hrs",
+    "today": "Scheduler manually verifies CIMFR/third-party grade certificates, IMSBC TML moisture bounds, and blend ratios before vessel release sign-off.",
+    "vuln": "Incomplete shipment documentation delays vessel sailing or exposes the seller to moisture/grade rejection claims.",
+    "plug": "Audits stockpile moisture assays and monsoon rain exposure against IMSBC Transportable Moisture Limits prior to vessel loading.",
+    "agent": "IMSBC Moisture & TML Vessel-Safety Gatekeeper",
+    "agentN": 4,
+    "because": "",
+    "source": "[IMSBC-Code §4]"
+   },
+   {
+    "code": "A15",
+    "name": "Lead monthly S&OP (Sales & Operations Planning) alignment between Mines, Rail, Port, and Marketing",
+    "status": "baseline",
+    "prio": "routine",
+    "friction": "assembly",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Monthly",
+    "time": "2.0 hrs",
+    "today": "Scheduler manually consolidates mine production plans, rail-port inventories, and marketing commitments into the monthly S&OP balance deck.",
+    "vuln": "Siloed S&OP numbers create mismatch between mined ore grades and committed export or smelter blends.",
+    "plug": "Solves multi-element linear blending across mine and port stockpiles to maximise netback margin while honouring SiO2/Al2O3/P/S caps.",
+    "agent": "Multi-Mine Ore Blending & Penalty-Curve Optimiser",
+    "agentN": 1,
+    "because": "",
+    "source": "[BIMCO-CP §1]"
+   },
+   {
     "code": "A03",
     "name": "Process sales orders, railway freight invoices, and customer credit releases inside SAP TM/MM",
     "status": "baseline",
@@ -24875,86 +24955,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "agentN": null,
     "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
     "source": "[BIMCO-CP §4]"
-   },
-   {
-    "code": "A11",
-    "name": "Coordinate rake priority and siding maintenance windows with Indian Railways / port authorities",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Daily",
-    "time": "1.5 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[IR-FOIS §2]"
-   },
-   {
-    "code": "A13",
-    "name": "Approve emergency spot-rail or road-bridging logistics during critical port stockouts",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Event",
-    "time": "1.0 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[IR-FOIS §5]"
-   },
-   {
-    "code": "A14",
-    "name": "Sign off final commercial shipment specification and vessel release",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Event",
-    "time": "0.75 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[IMSBC-Code §4]"
-   },
-   {
-    "code": "A15",
-    "name": "Lead monthly S&OP (Sales & Operations Planning) alignment between Mines, Rail, Port, and Marketing",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Monthly",
-    "time": "2.0 hrs",
-    "today": "Performed directly in the field, control room, or incumbent monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or human-judgment responsibility.",
-    "source": "[BIMCO-CP §1]"
    }
   ]
  },
@@ -25000,25 +25000,25 @@ window.ENTERPRISE_MATRIX_DATA = [
    "reduction": 87
   },
   "mix": {
-   "critical": 7,
-   "friction": 3,
-   "baseline": 5
+   "critical": 5,
+   "friction": 4,
+   "baseline": 6
   },
   "cmix": {
-   "agent": 6,
-   "human": 9,
+   "agent": 10,
+   "human": 5,
    "open": 0
   },
   "pmix": {
-   "first": 1,
-   "next": 3,
-   "routine": 2,
-   "": 9
+   "first": 3,
+   "next": 4,
+   "routine": 3,
+   "": 5
   },
   "omix": {
-   "agentic": 6,
+   "agentic": 10,
    "system": 2,
-   "human": 7
+   "human": 3
   },
   "actions": [
    {
@@ -25142,6 +25142,86 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[CVC-Proc §6]"
    },
    {
+    "code": "A11",
+    "name": "Host CVC/CAG statutory procurement audits and respond to vigilance queries",
+    "status": "critical",
+    "prio": "first",
+    "friction": "traceability",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Event",
+    "time": "3.0 hrs",
+    "today": "Procurement Manager manually searches archived tender files, comparative statements, and GeM logs to answer CVC/CAG vigilance queries.",
+    "vuln": "Slow or incomplete audit responses stall active tenders and create avoidable vigilance observations.",
+    "plug": "Assembles the complete Tender Committee note — NIT, TBE matrix, BQ replies, LCC/L1 bridge, and deviation log — with immutable document provenance.",
+    "agent": "CVC Audit-Ready Tender Justification Compiler",
+    "agentN": 6,
+    "because": "",
+    "source": "[CVC-Proc §7]"
+   },
+   {
+    "code": "A13",
+    "name": "Resolve commercial force-majeure and liquidated-damages disputes with suppliers",
+    "status": "critical",
+    "prio": "first",
+    "friction": "judgment",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Event",
+    "time": "2.0 hrs",
+    "today": "Manager manually reconstructs delivery-delay timelines, force-majeure notices, and contract LD clauses across emails and SAP GRNs.",
+    "vuln": "Weak contractual evidence leads to waived liquidated damages or protracted supplier commercial disputes.",
+    "plug": "Re-computes monthly bulk explosives Price Variation Formula (PVF) invoices against official Ammonium Nitrate and HSD fuel indices.",
+    "agent": "Explosives PVF & Commodity-Index Escalation Auditor",
+    "agentN": 3,
+    "because": "",
+    "source": "[CIPS-Cat §6]"
+   },
+   {
+    "code": "A14",
+    "name": "Coordinate domestic vendor development trials with Plant Maintenance & Metallurgy",
+    "status": "friction",
+    "prio": "next",
+    "friction": "consistency",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Monthly",
+    "time": "1.5 hrs",
+    "today": "Manager manually collects wear-life hours and failure logs from Plant Maintenance to evaluate domestic vendor development trials.",
+    "vuln": "Promising lower-cost domestic spares stall in evaluation while OEM monopoly pricing persists.",
+    "plug": "Joins historical AVEVA PI / Dispatch operating hours on mill liners, OTR tires, and GET to vendor bid prices to compute true ₹/tonne or ₹/operating-hour TCO.",
+    "agent": "Wear-Life TCO & Lifecycle Costing (LCC) Evaluator",
+    "agentN": 2,
+    "because": "",
+    "source": "[PPP-MII §5]"
+   },
+   {
+    "code": "A15",
+    "name": "Present annual category spend, savings, and OEM dependency roadmap to CFO/Board",
+    "status": "baseline",
+    "prio": "routine",
+    "friction": "assembly",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Quarterly",
+    "time": "2.0 hrs",
+    "today": "Manager manually aggregates ERP spend cubes, PVF index savings, and single-source OEM exposure into annual CFO/Board category reviews.",
+    "vuln": "Strategic sourcing opportunities and cross-mine rate disparities remain invisible at executive budget cycles.",
+    "plug": "Benchmarks incoming L1 quotes against historical awards across sister mines and flags abnormally low (predatory) or identical-pattern bids.",
+    "agent": "L1 Predatory-Bid & Cross-Mine Rate-Parity Watchdog",
+    "agentN": 4,
+    "because": "",
+    "source": "[CIPS-Cat §1]"
+   },
+   {
     "code": "A03",
     "name": "Execute PR approval, PO creation, and vendor master updates inside SAP MM / GeM",
     "status": "baseline",
@@ -25240,86 +25320,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "agentN": null,
     "because": "Irreducibly physical, statutory, or commercial human-judgment responsibility.",
     "source": "[CVC-Proc §6]"
-   },
-   {
-    "code": "A11",
-    "name": "Host CVC/CAG statutory procurement audits and respond to vigilance queries",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Event",
-    "time": "3.0 hrs",
-    "today": "Executed directly in the warehouse, field, negotiation room, or ERP monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or commercial human-judgment responsibility.",
-    "source": "[CVC-Proc §7]"
-   },
-   {
-    "code": "A13",
-    "name": "Resolve commercial force-majeure and liquidated-damages disputes with suppliers",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Event",
-    "time": "2.0 hrs",
-    "today": "Executed directly in the warehouse, field, negotiation room, or ERP monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or commercial human-judgment responsibility.",
-    "source": "[CIPS-Cat §6]"
-   },
-   {
-    "code": "A14",
-    "name": "Coordinate domestic vendor development trials with Plant Maintenance & Metallurgy",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Monthly",
-    "time": "1.5 hrs",
-    "today": "Executed directly in the warehouse, field, negotiation room, or ERP monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or commercial human-judgment responsibility.",
-    "source": "[PPP-MII §5]"
-   },
-   {
-    "code": "A15",
-    "name": "Present annual category spend, savings, and OEM dependency roadmap to CFO/Board",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Quarterly",
-    "time": "2.0 hrs",
-    "today": "Executed directly in the warehouse, field, negotiation room, or ERP monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or commercial human-judgment responsibility.",
-    "source": "[CIPS-Cat §1]"
    }
   ]
  },
@@ -25365,25 +25365,25 @@ window.ENTERPRISE_MATRIX_DATA = [
    "reduction": 86
   },
   "mix": {
-   "critical": 6,
-   "friction": 4,
-   "baseline": 5
+   "critical": 4,
+   "friction": 5,
+   "baseline": 6
   },
   "cmix": {
-   "agent": 6,
-   "human": 9,
+   "agent": 10,
+   "human": 5,
    "open": 0
   },
   "pmix": {
-   "first": 1,
-   "next": 4,
-   "routine": 1,
-   "": 9
+   "first": 3,
+   "next": 5,
+   "routine": 2,
+   "": 5
   },
   "omix": {
-   "agentic": 6,
+   "agentic": 10,
    "system": 2,
-   "human": 7
+   "human": 3
   },
   "actions": [
    {
@@ -25507,6 +25507,86 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[CVC-Works §7]"
    },
    {
+    "code": "A10",
+    "name": "Approve final monthly RA bill certification and penalty deductions",
+    "status": "friction",
+    "prio": "next",
+    "friction": "calculation",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Monthly",
+    "time": "1.5 hrs",
+    "today": "Contracts Manager manually cross-checks drone BCM survey sheets, haul-lead slabs, and penalty clauses before certifying monthly MDO/OBR RA bills.",
+    "vuln": "Billing overclaims or unapplied shortfall penalties leak crores before monthly invoice certification.",
+    "plug": "Cross-checks contractor billed BCM against month-start/month-end LiDAR surface meshes and Dispatch dumper trip counts adjusted for swell factor.",
+    "agent": "BCM Drone-Survey vs. Contractor Invoice Reconciler",
+    "agentN": 1,
+    "because": "",
+    "source": "[CVC-Works §5]"
+   },
+   {
+    "code": "A11",
+    "name": "Represent the operator in commercial arbitration and conciliation proceedings",
+    "status": "critical",
+    "prio": "first",
+    "friction": "traceability",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Event",
+    "time": "4.0 hrs",
+    "today": "Manager manually compiles signed Measurement Books, hindrances registers, and survey chronologies for commercial arbitration proceedings.",
+    "vuln": "Fragmented historical records weaken the operator's position in high-value MDO/OBR arbitration claims.",
+    "plug": "Builds a timestamped, CVC-compliant Measurement Book and hindrance register linking weather/land delays to contract clauses.",
+    "agent": "Measurement Book & Arbitration Evidence Compiler",
+    "agentN": 6,
+    "because": "",
+    "source": "[CIL-MDO §14]"
+   },
+   {
+    "code": "A14",
+    "name": "Chair monthly MDO/OBR contractor performance review meetings with Mine Manager",
+    "status": "baseline",
+    "prio": "routine",
+    "friction": "assembly",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Monthly",
+    "time": "1.5 hrs",
+    "today": "Manager manually pulls monthly contractor stripping progress, fleet availability, and safety KPIs into performance review packs.",
+    "vuln": "Chronic contractor underperformance compounds over quarters before structured recovery plans are enforced.",
+    "plug": "Tracks cumulative excavated OB/ore against contractual quarterly milestones, computes applicable LD penalties, and monitors PBG expiry dates.",
+    "agent": "MDO Milestone, Liquidated-Damages & PBG Watchdog",
+    "agentN": 4,
+    "because": "",
+    "source": "[CIL-MDO §5]"
+   },
+   {
+    "code": "A15",
+    "name": "Issue formal cure notices or contract termination warnings for chronic shortfall",
+    "status": "critical",
+    "prio": "first",
+    "friction": "judgment",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Event",
+    "time": "1.5 hrs",
+    "today": "Manager manually verifies cumulative milestone shortfalls, contractual grace periods, and PBG terms before issuing formal cure notices.",
+    "vuln": "Procedurally flawed cure notices get challenged in arbitration and delay contractor replacement.",
+    "plug": "Tracks cumulative excavated OB/ore against contractual quarterly milestones, computes applicable LD penalties, and monitors PBG expiry dates.",
+    "agent": "MDO Milestone, Liquidated-Damages & PBG Watchdog",
+    "agentN": 4,
+    "because": "",
+    "source": "[CIL-MDO §12]"
+   },
+   {
     "code": "A03",
     "name": "Process verified Running Account (RA) bills, GST, and retention accounting inside SAP ERP",
     "status": "baseline",
@@ -25587,46 +25667,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[CIL-MDO §11]"
    },
    {
-    "code": "A10",
-    "name": "Approve final monthly RA bill certification and penalty deductions",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Monthly",
-    "time": "1.5 hrs",
-    "today": "Executed directly in the warehouse, field, negotiation room, or ERP monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or commercial human-judgment responsibility.",
-    "source": "[CVC-Works §5]"
-   },
-   {
-    "code": "A11",
-    "name": "Represent the operator in commercial arbitration and conciliation proceedings",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Event",
-    "time": "4.0 hrs",
-    "today": "Executed directly in the warehouse, field, negotiation room, or ERP monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or commercial human-judgment responsibility.",
-    "source": "[CIL-MDO §14]"
-   },
-   {
     "code": "A13",
     "name": "Inspect contractor dump-yard slope discipline and haul-road maintenance compliance in the pit",
     "status": "baseline",
@@ -25645,46 +25685,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "agentN": null,
     "because": "Irreducibly physical, statutory, or commercial human-judgment responsibility.",
     "source": "[DGMS-Contr §4]"
-   },
-   {
-    "code": "A14",
-    "name": "Chair monthly MDO/OBR contractor performance review meetings with Mine Manager",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Monthly",
-    "time": "1.5 hrs",
-    "today": "Executed directly in the warehouse, field, negotiation room, or ERP monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or commercial human-judgment responsibility.",
-    "source": "[CIL-MDO §5]"
-   },
-   {
-    "code": "A15",
-    "name": "Issue formal cure notices or contract termination warnings for chronic shortfall",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Event",
-    "time": "1.5 hrs",
-    "today": "Executed directly in the warehouse, field, negotiation room, or ERP monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or commercial human-judgment responsibility.",
-    "source": "[CIL-MDO §12]"
    }
   ]
  },
@@ -25730,25 +25730,25 @@ window.ENTERPRISE_MATRIX_DATA = [
    "reduction": 87
   },
   "mix": {
-   "critical": 6,
-   "friction": 3,
-   "baseline": 6
+   "critical": 3,
+   "friction": 5,
+   "baseline": 7
   },
   "cmix": {
-   "agent": 6,
-   "human": 9,
+   "agent": 10,
+   "human": 5,
    "open": 0
   },
   "pmix": {
-   "first": 2,
-   "next": 3,
-   "routine": 1,
-   "": 9
+   "first": 3,
+   "next": 5,
+   "routine": 2,
+   "": 5
   },
   "omix": {
-   "agentic": 6,
+   "agentic": 10,
    "system": 2,
-   "human": 7
+   "human": 3
   },
   "actions": [
    {
@@ -25872,6 +25872,86 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[CVC-Store §6]"
    },
    {
+    "code": "A10",
+    "name": "Approve emergency air-freight expediting for zero-stock critical breakdown spares",
+    "status": "critical",
+    "prio": "first",
+    "friction": "judgment",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Event",
+    "time": "0.75 hrs",
+    "today": "MRO Planner manually checks sister-mine stock, OEM lead times, and downtime cost before approving emergency air-freight expediting.",
+    "vuln": "Unnecessary air-freight spend inflates MRO opex when identical spares sit idle at a sister mine.",
+    "plug": "Searches across all sister-mine warehouses and central stores before a new PR is raised, surfacing transferable surplus spares.",
+    "agent": "Cross-Mine Inventory Pooling & Transfer Optimizer",
+    "agentN": 2,
+    "because": "",
+    "source": "[SMRP-MRO §4]"
+   },
+   {
+    "code": "A11",
+    "name": "Coordinate rotable rebuild priorities with Workshop Superintendent and OEM dealer",
+    "status": "friction",
+    "prio": "next",
+    "friction": "consistency",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Weekly",
+    "time": "1.5 hrs",
+    "today": "Planner manually reconciles workshop rebuild queues, core-return status, and OEM dealer turnaround SLAs across spreadsheets.",
+    "vuln": "Delayed rotable engine or hydraulic rebuilds force premature new-part purchases or extended HEMM downtime.",
+    "plug": "Tracks serialised engines, transmissions, wheel motors, and slurry pumps through removal, workshop rebuild, test-bench, and ready-for-issue.",
+    "agent": "Rotable Component Pool & Rebuild Turnaround Tracker",
+    "agentN": 4,
+    "because": "",
+    "source": "[OEM-RCM §5]"
+   },
+   {
+    "code": "A13",
+    "name": "Chair monthly Reliability-Stores alignment meeting to revise VED criticality and safety stock",
+    "status": "friction",
+    "prio": "next",
+    "friction": "calculation",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Monthly",
+    "time": "1.5 hrs",
+    "today": "Planner manually joins failure-rate history, lead-time drift, and asset criticality ahead of monthly Reliability-Stores VED reviews.",
+    "vuln": "Outdated min/max reorder points leave vital spares under-stocked while non-critical items tie up working capital.",
+    "plug": "Correlates live VHMS/PI vibration & SOS oil-wear warnings with SAP stock and OEM lead times to catch looming stockouts before breakdown.",
+    "agent": "Condition-Linked Critical-Spare Stockout Shield",
+    "agentN": 1,
+    "because": "",
+    "source": "[ISO-55000 §9]"
+   },
+   {
+    "code": "A14",
+    "name": "Sign off annual statutory physical stock verification and obsolete write-off committee notes",
+    "status": "baseline",
+    "prio": "routine",
+    "friction": "assembly",
+    "scope": "estate",
+    "own": "agentic",
+    "coverage": "agent",
+    "bucket": "B1",
+    "freq": "Quarterly",
+    "time": "2.0 hrs",
+    "today": "Planner manually reconciles physical stock-count variances, non-moving ageing buckets, and write-off justifications for the annual committee.",
+    "vuln": "Obsolete spares accumulate silently on the balance sheet while statutory audit sign-off drags.",
+    "plug": "Identifies non-moving spares (>36 months) linked to retired equipment models and drafts CVC-compliant disposal or vendor buyback packs.",
+    "agent": "Slow/Obsolete Inventory & Working-Capital Release Sieve",
+    "agentN": 6,
+    "because": "",
+    "source": "[CVC-Store §6]"
+   },
+   {
     "code": "A03",
     "name": "Execute goods receipts (GRN), bin transfers, and work-order reservations inside SAP MM/PM",
     "status": "baseline",
@@ -25952,86 +26032,6 @@ window.ENTERPRISE_MATRIX_DATA = [
     "source": "[ISO-55000 §8]"
    },
    {
-    "code": "A10",
-    "name": "Approve emergency air-freight expediting for zero-stock critical breakdown spares",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Event",
-    "time": "0.75 hrs",
-    "today": "Executed directly in the warehouse, field, negotiation room, or ERP monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or commercial human-judgment responsibility.",
-    "source": "[SMRP-MRO §4]"
-   },
-   {
-    "code": "A11",
-    "name": "Coordinate rotable rebuild priorities with Workshop Superintendent and OEM dealer",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Weekly",
-    "time": "1.5 hrs",
-    "today": "Executed directly in the warehouse, field, negotiation room, or ERP monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or commercial human-judgment responsibility.",
-    "source": "[OEM-RCM §5]"
-   },
-   {
-    "code": "A13",
-    "name": "Chair monthly Reliability-Stores alignment meeting to revise VED criticality and safety stock",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Monthly",
-    "time": "1.5 hrs",
-    "today": "Executed directly in the warehouse, field, negotiation room, or ERP monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or commercial human-judgment responsibility.",
-    "source": "[ISO-55000 §9]"
-   },
-   {
-    "code": "A14",
-    "name": "Sign off annual statutory physical stock verification and obsolete write-off committee notes",
-    "status": "critical",
-    "prio": "",
-    "friction": "judgment",
-    "scope": "estate",
-    "own": "human",
-    "coverage": "human",
-    "bucket": "B3",
-    "freq": "Quarterly",
-    "time": "2.0 hrs",
-    "today": "Executed directly in the warehouse, field, negotiation room, or ERP monolith.",
-    "vuln": "",
-    "plug": "",
-    "agent": "",
-    "agentN": null,
-    "because": "Irreducibly physical, statutory, or commercial human-judgment responsibility.",
-    "source": "[CVC-Store §6]"
-   },
-   {
     "code": "A15",
     "name": "Enforce hazardous-material warehouse safety (reagents, oils, pressurized cylinders, lifting gear)",
     "status": "baseline",
@@ -26056,19 +26056,19 @@ window.ENTERPRISE_MATRIX_DATA = [
 ];
 
 window.ENTERPRISE_MATRIX_META = {
- "built": "2026-12-12T05:28:34.507Z",
+ "built": "2026-12-12T08:04:52.709Z",
  "personas": 71,
  "cells": 1068,
  "status": {
-  "critical": 293,
-  "friction": 300,
-  "baseline": 475
+  "critical": 266,
+  "friction": 315,
+  "baseline": 487
  },
  "prios": {
-  "first": 85,
-  "next": 288,
-  "routine": 241,
-  "": 454
+  "first": 113,
+  "next": 303,
+  "routine": 255,
+  "": 397
  },
  "prioLabel": {
   "first": "Build first",
@@ -26077,9 +26077,9 @@ window.ENTERPRISE_MATRIX_META = {
   "": "Not a build target"
  },
  "owners": {
-  "agentic": 614,
+  "agentic": 671,
   "system": 177,
-  "human": 277
+  "human": 220
  },
  "ownerLabel": {
   "agentic": "Agent prepares, human decides",
@@ -26087,8 +26087,8 @@ window.ENTERPRISE_MATRIX_META = {
   "human": "Human, end to end"
  },
  "coverage": {
-  "agent": 607,
-  "human": 425,
+  "agent": 664,
+  "human": 368,
   "open": 36
  },
  "estateCr": 4785,

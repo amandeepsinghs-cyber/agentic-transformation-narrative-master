@@ -79,10 +79,10 @@
 | **A08** | Physically inspect active pit faces, mark ore-waste contacts with spray paint/ribbons, and check wall geology | `[DGMS-MMR §106]` | task | B3 | Daily | 2.5 hrs | physical | `❌` (Live Operations / Human) |
 | **A09** | Audit blast-hole sampling crews on cone-splitting discipline and sample contamination in the pit | `[Gy-TOS §3]` | task | B3 | Daily | 1.5 hrs | physical | `❌` (Live Operations / Human) |
 | **A10** | Update LIMS sample registration and barcoding workflows | `[Gy-TOS §2]` | task | B2 | Daily | 0.5 hrs | execution | `❌` (Monolith) |
-| **A11** | Coordinate bench access and clearance with pit supervisors and blasting crews | `[DGMS-MMR §164]` | task | B3 | Daily | 1.0 hrs | physical | `❌` (Live Operations / Human) |
+| **A11** | Coordinate bench access and clearance with pit supervisors and blasting crews | `[DGMS-MMR §164]` | task | B1 | Daily | 1.0 hrs | consistency | Covered in Agent 3 |
 | **A12** | Walk ROM pad with loader operators to verify physical stockpile signage and segregation | `[AusIMM-GC §6]` | task | B3 | Daily | 1.0 hrs | physical | `❌` (Live Operations / Human) |
-| **A13** | Approve emergency dig-block release when lab delays threaten crusher starvation | `[AusIMM-GC §4]` | well | B3 | Event | 0.75 hrs | judgment | `❌` (Live Operations / Human) |
-| **A14** | Present weekly grade-reconciliation variance to Mine Manager and Mill Superintendent | `[AusIMM-GC §7]` | estate | B3 | Weekly | 1.0 hrs | judgment | `❌` (Live Operations / Human) |
+| **A13** | Approve emergency dig-block release when lab delays threaten crusher starvation | `[AusIMM-GC §4]` | well | B1 | Event | 0.75 hrs | judgment | Covered in Agent 2 |
+| **A14** | Present weekly grade-reconciliation variance to Mine Manager and Mill Superintendent | `[AusIMM-GC §7]` | estate | B1 | Weekly | 1.0 hrs | assembly | Covered in Agent 4 |
 | **A15** | Enforce pit-floor safe working zones around loading shovels and haul trucks | `[DGMS-MMR §106]` | task | B3 | Daily | 0.75 hrs | physical | `❌` (Live Operations / Human) |
 
 ### Action Analysis (Two-Liners)
@@ -123,18 +123,21 @@
 * **A10 · Update LIMS sample registration and barcoding workflows (B2, `[Gy-TOS §2]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Solved by incumbent monolith system of record.
-* **A11 · Coordinate bench access and clearance with pit supervisors and blasting crews (B3, `[DGMS-MMR §164]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
+* **A11 · Coordinate bench access and clearance with pit supervisors and blasting crews (B1, `[DGMS-MMR §164]`)**:
+  * *Today*: Grade Control Geologist manually reconciles bench drill-completion, assay readiness, and blast schedules with pit supervisors by radio and spreadsheet.
+  * *Failure Mode*: Shovels advance into un-cleared benches without released dig polygons, causing ore dilution or idle loading equipment.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 3: Live Shovel-to-Crusher Mis-Routing & Dilution Watchdog)**.
 * **A12 · Walk ROM pad with loader operators to verify physical stockpile signage and segregation (B3, `[AusIMM-GC §6]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A13 · Approve emergency dig-block release when lab delays threaten crusher starvation (B3, `[AusIMM-GC §4]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A14 · Present weekly grade-reconciliation variance to Mine Manager and Mill Superintendent (B3, `[AusIMM-GC §7]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
+* **A13 · Approve emergency dig-block release when lab delays threaten crusher starvation (B1, `[AusIMM-GC §4]`)**:
+  * *Today*: When lab assays lag, geologist manually compiles provisional kriging estimates, pXRF readings, and historical bench variance to decide emergency dig-block release.
+  * *Failure Mode*: Releasing unverified blocks risks feeding waste to the crusher or starving the concentrator during assay backlogs.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 2: Grade-Control Assay Turnaround & QA/QC Sieve)**.
+* **A14 · Present weekly grade-reconciliation variance to Mine Manager and Mill Superintendent (B1, `[AusIMM-GC §7]`)**:
+  * *Today*: Geologist manually builds weekly F1/F2/F3 grade-reconciliation waterfall charts from Dispatch, weightometer, and mill-feed spreadsheets.
+  * *Failure Mode*: Recurring dilution or ore-loss drivers stay hidden in manual roll-ups instead of triggering immediate pit corrective action.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 4: Daily Mine-to-Crusher Grade Reconciliation Sieve)**.
 * **A15 · Enforce pit-floor safe working zones around loading shovels and haul trucks (B3, `[DGMS-MMR §106]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.

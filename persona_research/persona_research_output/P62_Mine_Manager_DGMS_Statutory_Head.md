@@ -76,13 +76,13 @@
 | **A05** | Audit critical-control verification closure rates across highwall, haulage, explosives, and dewatering hazards | `[ICMM-10 §5]` | estate | B1 | Weekly | 1.5 hrs | consistency | **Agent 5: Critical-Control & Corrective-Action Closure Sieve** |
 | **A06** | Compile IBM Star Rating, EC/FC environmental returns, and monthly board operations packs | `[IBM-Star §1]` | estate | B1 | Monthly | 2.0 hrs | assembly | **Agent 6: IBM Star Rating & Executive Operations Compiler** |
 | **A07** | Conduct mandatory physical underground/open-pit statutory safety inspections across active headings | `[DGMS-MMR §41]` | task | B3 | Daily | 2.5 hrs | physical | `❌` (Live Operations / Human) |
-| **A08** | Chair daily 07:00 operations & safety alignment huddle with department heads | `[ICMM-10 §5]` | estate | B3 | Daily | 1.0 hrs | judgment | `❌` (Live Operations / Human) |
+| **A08** | Chair daily 07:00 operations & safety alignment huddle with department heads | `[ICMM-10 §5]` | estate | B1 | Daily | 1.0 hrs | assembly | Covered in Agent 1 |
 | **A09** | Approve financial purchase requisitions and budgets in SAP ERP | `[IBM-Star §2]` | estate | B2 | Daily | 0.75 hrs | execution | `❌` (Monolith) |
 | **A10** | Lead emergency crisis command during major slope, fire, flood, or medical incidents | `[DGMS-MMR §199]` | estate | B3 | Event | 4.0 hrs | judgment | `❌` (Live Operations / Human) |
-| **A11** | Host DGMS / IBM / State Pollution Control Board statutory inspectors on site | `[DGMS-MMR §41]` | estate | B3 | Event | 3.0 hrs | judgment | `❌` (Live Operations / Human) |
+| **A11** | Host DGMS / IBM / State Pollution Control Board statutory inspectors on site | `[DGMS-MMR §41]` | estate | B1 | Event | 3.0 hrs | traceability | Covered in Agent 2 |
 | **A12** | Resolve industrial relations, union negotiations, and local community grievances | `[ICMM-10 §9]` | estate | B3 | Weekly | 2.0 hrs | judgment | `❌` (Live Operations / Human) |
 | **A13** | Issue stop-work orders when critical controls fail on any active bench or plant | `[DGMS-MMR §41]` | well | B3 | Event | 1.0 hrs | judgment | `❌` (Live Operations / Human) |
-| **A14** | Sign statutory monthly returns and DGMS exemption applications | `[DGMS-MMR §31]` | estate | B3 | Monthly | 1.0 hrs | judgment | `❌` (Live Operations / Human) |
+| **A14** | Sign statutory monthly returns and DGMS exemption applications | `[DGMS-MMR §31]` | estate | B1 | Monthly | 1.0 hrs | traceability | Covered in Agent 6 |
 | **A15** | Walk shift changeovers to engage operators and verify safety culture | `[ISO-45001 §5]` | task | B3 | Daily | 1.5 hrs | physical | `❌` (Live Operations / Human) |
 
 ### Action Analysis (Two-Liners)
@@ -114,27 +114,30 @@
 * **A07 · Conduct mandatory physical underground/open-pit statutory safety inspections across active headings (B3, `[DGMS-MMR §41]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A08 · Chair daily 07:00 operations & safety alignment huddle with department heads (B3, `[ICMM-10 §5]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
+* **A08 · Chair daily 07:00 operations & safety alignment huddle with department heads (B1, `[ICMM-10 §5]`)**:
+  * *Today*: Mine Manager manually scans overnight shift logs, safety alerts, and Dispatch KPIs before chairing the 07:00 operations huddle.
+  * *Failure Mode*: Critical overnight equipment or safety deviations get buried under routine tonnage updates during morning alignment.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 1: 24-Hour Mine Command & Shift-Handover Synthesizer)**.
 * **A09 · Approve financial purchase requisitions and budgets in SAP ERP (B2, `[IBM-Star §2]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Solved by incumbent monolith system of record.
 * **A10 · Lead emergency crisis command during major slope, fire, flood, or medical incidents (B3, `[DGMS-MMR §199]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A11 · Host DGMS / IBM / State Pollution Control Board statutory inspectors on site (B3, `[DGMS-MMR §41]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
+* **A11 · Host DGMS / IBM / State Pollution Control Board statutory inspectors on site (B1, `[DGMS-MMR §41]`)**:
+  * *Today*: Mine Manager and staff spend days manually compiling statutory registers, inspection closures, and permissions ahead of DGMS/IBM/SPCB visits.
+  * *Failure Mode*: Missing or outdated statutory records expose the operation to regulatory notices or temporary mining suspension.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 2: DGMS Statutory Register & Permission Watchdog)**.
 * **A12 · Resolve industrial relations, union negotiations, and local community grievances (B3, `[ICMM-10 §9]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
 * **A13 · Issue stop-work orders when critical controls fail on any active bench or plant (B3, `[DGMS-MMR §41]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A14 · Sign statutory monthly returns and DGMS exemption applications (B3, `[DGMS-MMR §31]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
+* **A14 · Sign statutory monthly returns and DGMS exemption applications (B1, `[DGMS-MMR §31]`)**:
+  * *Today*: Manager manually cross-checks production, dispatch, royalty, and safety figures across departments before signing statutory monthly returns.
+  * *Failure Mode*: Discrepancies between mine, mill, and commercial registers trigger IBM/DGMS audit queries and compliance penalties.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 6: IBM Star Rating & Executive Operations Compiler)**.
 * **A15 · Walk shift changeovers to engage operators and verify safety culture (B3, `[ISO-45001 §5]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.

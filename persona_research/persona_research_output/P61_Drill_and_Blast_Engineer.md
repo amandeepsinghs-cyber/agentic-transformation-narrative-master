@@ -80,10 +80,10 @@
 | **A09** | Supervise explosives charging trucks, primer placement, and tie-in verification on the bench | `[DGMS-Expl §164]` | task | B3 | Daily | 2.0 hrs | physical | `❌` (Live Operations / Human) |
 | **A10** | Execute statutory blast firing command and post-blast misfire inspection | `[DGMS-Expl §167]` | task | B3 | Daily | 1.5 hrs | physical | `❌` (Live Operations / Human) |
 | **A11** | Maintain electronic detonator logger hardware and firing boxes | `[PESO-Expl §6]` | task | B2 | Weekly | 0.5 hrs | execution | `❌` (Monolith) |
-| **A12** | Investigate misfires, flyrock, or NOx fume events and file statutory DGMS reports | `[DGMS-Expl §167]` | well | B3 | Event | 2.5 hrs | judgment | `❌` (Live Operations / Human) |
-| **A13** | Coordinate blast schedules with Pit Dispatch, Grade Control, and Community Relations | `[DGMS-Expl §164]` | estate | B3 | Daily | 1.0 hrs | judgment | `❌` (Live Operations / Human) |
+| **A12** | Investigate misfires, flyrock, or NOx fume events and file statutory DGMS reports | `[DGMS-Expl §167]` | well | B1 | Event | 2.5 hrs | traceability | Covered in Agent 4 |
+| **A13** | Coordinate blast schedules with Pit Dispatch, Grade Control, and Community Relations | `[DGMS-Expl §164]` | estate | B1 | Daily | 1.0 hrs | consistency | Covered in Agent 5 |
 | **A14** | Sign statutory Blast Design and Firing Permit | `[DGMS-Expl §160]` | well | B3 | Daily | 0.5 hrs | judgment | `❌` (Live Operations / Human) |
-| **A15** | Train shotfirers and bench crews on misfire protocols and stemming discipline | `[DGMS-Expl §160]` | task | B3 | Monthly | 1.5 hrs | judgment | `❌` (Live Operations / Human) |
+| **A15** | Train shotfirers and bench crews on misfire protocols and stemming discipline | `[DGMS-Expl §160]` | task | B1 | Monthly | 1.5 hrs | assembly | Covered in Agent 1 |
 
 ### Action Analysis (Two-Liners)
 
@@ -126,18 +126,21 @@
 * **A11 · Maintain electronic detonator logger hardware and firing boxes (B2, `[PESO-Expl §6]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Solved by incumbent monolith system of record.
-* **A12 · Investigate misfires, flyrock, or NOx fume events and file statutory DGMS reports (B3, `[DGMS-Expl §167]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A13 · Coordinate blast schedules with Pit Dispatch, Grade Control, and Community Relations (B3, `[DGMS-Expl §164]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
+* **A12 · Investigate misfires, flyrock, or NOx fume events and file statutory DGMS reports (B1, `[DGMS-Expl §167]`)**:
+  * *Today*: Drill & Blast Engineer manually assembles shot timing logs, explosive-batch records, and weather/wind data to investigate misfires or NOx fume events for DGMS.
+  * *Failure Mode*: Fragmented post-blast records delay statutory DGMS reporting and leave root causes of flyrock or misfires unresolved.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 4: Pre-Blast Clearance, Flyrock & Fume Safety Sieve)**.
+* **A13 · Coordinate blast schedules with Pit Dispatch, Grade Control, and Community Relations (B1, `[DGMS-Expl §164]`)**:
+  * *Today*: Engineer manually coordinates blast-window timing across Pit Dispatch, Grade Control, and Community Relations via calls and emails.
+  * *Failure Mode*: Unaligned blast windows cause unnecessary equipment park-up delays or community vibration complaints.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 5: Community PPV & Airblast Compliance Sieve)**.
 * **A14 · Sign statutory Blast Design and Firing Permit (B3, `[DGMS-Expl §160]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A15 · Train shotfirers and bench crews on misfire protocols and stemming discipline (B3, `[DGMS-Expl §160]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
+* **A15 · Train shotfirers and bench crews on misfire protocols and stemming discipline (B1, `[DGMS-Expl §160]`)**:
+  * *Today*: Engineer manually extracts stemming-length audit exceptions and misfire lessons from past blast logs for shotfirer toolbox talks.
+  * *Failure Mode*: Repeat bench-charging deviations persist across shifts without structured feedback to drilling and charging crews.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 1: Pre-Charge Hole Depth & MWD Hardness Auditor)**.
 
 ---
 

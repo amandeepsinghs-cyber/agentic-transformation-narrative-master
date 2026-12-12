@@ -81,9 +81,9 @@
 | **A10** | Calibrate and reposition slope-radar trailers and survey prisms on pit crests | `[LOP-2009 §12]` | task | B2 | Weekly | 1.5 hrs | execution | `❌` (Monolith) |
 | **A11** | Issue immediate pit-sector evacuation or exclusion-zone orders during Red TARP events | `[ICMM-CCM §5]` | well | B3 | Event | 1.0 hrs | judgment | `❌` (Live Operations / Human) |
 | **A12** | Sign off underground stope stability and pillar recovery approvals | `[DGMS-Tech §4]` | well | B3 | Event | 1.5 hrs | judgment | `❌` (Live Operations / Human) |
-| **A13** | Coordinate horizontal drain-hole and dewatering bore programmes with Hydrogeologist | `[LOP-2009 §6]` | estate | B3 | Weekly | 1.0 hrs | judgment | `❌` (Live Operations / Human) |
-| **A14** | Investigate rockfall or bench-slump incidents and define remedial buttressing | `[ICMM-CCM §6]` | well | B3 | Event | 3.0 hrs | judgment | `❌` (Live Operations / Human) |
-| **A15** | Deliver geotechnical hazard briefings to shift bosses and shovel operators | `[DGMS-Tech §1]` | task | B3 | Weekly | 1.0 hrs | judgment | `❌` (Live Operations / Human) |
+| **A13** | Coordinate horizontal drain-hole and dewatering bore programmes with Hydrogeologist | `[LOP-2009 §6]` | estate | B1 | Weekly | 1.0 hrs | calculation | Covered in Agent 1 |
+| **A14** | Investigate rockfall or bench-slump incidents and define remedial buttressing | `[ICMM-CCM §6]` | well | B1 | Event | 3.0 hrs | judgment | Covered in Agent 5 |
+| **A15** | Deliver geotechnical hazard briefings to shift bosses and shovel operators | `[DGMS-Tech §1]` | task | B1 | Weekly | 1.0 hrs | assembly | Covered in Agent 2 |
 
 ### Action Analysis (Two-Liners)
 
@@ -129,15 +129,18 @@
 * **A12 · Sign off underground stope stability and pillar recovery approvals (B3, `[DGMS-Tech §4]`)**:
   * *Today*: Performed directly in the field, control room, or incumbent monolith.
   * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A13 · Coordinate horizontal drain-hole and dewatering bore programmes with Hydrogeologist (B3, `[LOP-2009 §6]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A14 · Investigate rockfall or bench-slump incidents and define remedial buttressing (B3, `[ICMM-CCM §6]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
-* **A15 · Deliver geotechnical hazard briefings to shift bosses and shovel operators (B3, `[DGMS-Tech §1]`)**:
-  * *Today*: Performed directly in the field, control room, or incumbent monolith.
-  * *Agent Candidate*: `❌ No`. Irreducibly physical, statutory, or human-judgment responsibility.
+* **A13 · Coordinate horizontal drain-hole and dewatering bore programmes with Hydrogeologist (B1, `[LOP-2009 §6]`)**:
+  * *Today*: Geotechnical Engineer manually correlates piezometer head-drop trends against horizontal drain-hole and dewatering bore logs.
+  * *Failure Mode*: Unnoticed pore-pressure buildup behind highwalls elevates slope-instability risk during monsoon onset.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 1: Multi-Sensor Slope Deformation & Pore-Pressure Fusion Sieve)**.
+* **A14 · Investigate rockfall or bench-slump incidents and define remedial buttressing (B1, `[ICMM-CCM §6]`)**:
+  * *Today*: Following a bench slump or rockfall, engineer manually reconstructs radar deformation, blast PPV, and rainfall timelines across siloed files.
+  * *Failure Mode*: Incomplete back-analysis delays safe remedial buttressing and repeats failure mechanisms on adjacent benches.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 5: As-Built Highwall & Dump Geometry Deviation Sieve)**.
+* **A15 · Deliver geotechnical hazard briefings to shift bosses and shovel operators (B1, `[DGMS-Tech §1]`)**:
+  * *Today*: Engineer manually compiles daily radar hotspot maps, exclusion zones, and TARP status summaries for shift-boss hazard briefings.
+  * *Failure Mode*: Frontline shovel operators miss subtle wall-movement alerts when briefings rely on stale static printouts.
+  * *Agent Candidate*: **→ See §4 (Covered in Agent 2: TARP Escalation & Critical-Control Verifier)**.
 
 ---
 
