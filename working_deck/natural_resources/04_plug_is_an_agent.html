@@ -3,61 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Plug Is an Agent | Natural Resources Agentic Transformation</title>
+  <title>The Plug Is an Agent — 8 Mining Workflows &amp; Edge OT/IT | Natural Resources</title>
   <link rel="stylesheet" href="../../assets/styles.css">
   <link rel="stylesheet" href="../../assets/aurora.css">
   <style>
-    .criteria-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 20px 18px 22px;
-      box-shadow: var(--shadow-sm);
-      display: flex;
-      flex-direction: column;
-      min-height: 172px;
-      transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
-    }
-    .criteria-card:hover {
-      border-color: var(--text-dim);
-      transform: translateY(-2px);
-      box-shadow: 0 8px 24px rgba(18,19,23,.14);
-    }
-    .coexist-box {
-      background: var(--surface-sunk);
-      border: 1px solid var(--border-strong);
-      border-radius: 12px;
-      padding: 20px 18px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      transition: all .3s ease;
-      min-height: 112px;
-    }
-    .coexist-box:hover {
-      border-color: var(--border-strong);
-      transform: translateY(-2px);
-      box-shadow: var(--shadow-md);
-    }
-    .hero-agent-box {
-      background: rgba(0, 175, 87, 0.05);
-      border: 2px solid var(--g-green);
-      box-shadow: var(--shadow-md);
-    }
-    .payoff {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 22px 26px 24px;
-      box-shadow: var(--shadow-sm);
-    }
+    .wf-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 22px; }
+    .wf-card { background: var(--surface); border: 1px solid var(--border-subtle); border-top: 3px solid var(--wc, var(--g-blue)); border-radius: 10px; padding: 14px 16px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 5px; transition: transform .2s, box-shadow .2s; }
+    .wf-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+    .wf-card small { font: 800 10px var(--font-mono); letter-spacing: 1px; text-transform: uppercase; color: var(--wi, var(--blue-ink)); }
+    .wf-card strong { font: 700 14.5px/1.25 var(--font-display); color: var(--text); }
+    .wf-card span { font-size: 12.2px; line-height: 1.45; color: var(--text-muted); }
+    .wf-card .sys { margin-top: auto; padding-top: 7px; border-top: 1px solid var(--border-subtle); font: 600 10.5px var(--font-mono); color: var(--text-dim); }
+    .coexist-box { background: var(--surface-sunk); border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px 16px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; min-height: 100px; }
+    .hero-agent-box { background: rgba(0, 175, 87, 0.05); border: 2px solid var(--g-green); box-shadow: var(--shadow-md); }
+    .payoff { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px 22px 20px; box-shadow: var(--shadow-sm); }
+    @media (max-width: 1024px) { .wf-grid { grid-template-columns: repeat(2, 1fr); } }
   </style>
   <script>
     (function () {
-      var saved = localStorage.getItem('deck-theme') || 'light';
-      if (saved === 'dark') document.documentElement.classList.add('theme-dark');
+      if ((localStorage.getItem('deck-theme') || 'light') === 'dark') document.documentElement.classList.add('theme-dark');
       try { localStorage.setItem('deck-domain', 'natural_resources'); } catch (e) {}
     })();
     function toggleTheme() {
@@ -68,15 +32,10 @@
     }
     function updateThemeButtons(isLight) {
       document.querySelectorAll('.theme-toggle-btn').forEach(function (btn) {
-        btn.innerHTML = isLight
-          ? '<span style="font-size:13px;line-height:1;">🌙</span><span>Dark Mode</span>'
-          : '<span style="font-size:13px;line-height:1;">☀️</span><span>Light Mode</span>';
-        btn.setAttribute('title', isLight ? 'Switch to Dark Mode' : 'Switch to Light Mode');
+        btn.innerHTML = isLight ? '<span style="font-size:13px;line-height:1;">🌙</span><span>Dark Mode</span>' : '<span style="font-size:13px;line-height:1;">☀️</span><span>Light Mode</span>';
       });
     }
-    document.addEventListener('DOMContentLoaded', function () {
-      updateThemeButtons(!document.documentElement.classList.contains('theme-dark'));
-    });
+    document.addEventListener('DOMContentLoaded', function () { updateThemeButtons(!document.documentElement.classList.contains('theme-dark')); });
     document.addEventListener('keydown', function (e) {
       if (e.key === 'ArrowRight' || e.key === 'PageDown') location.href = '05_mine_to_mill_demo.html';
       if (e.key === 'ArrowLeft' || e.key === 'PageUp') location.href = '03_great_crew_change.html';
@@ -89,132 +48,109 @@
     <a href="../../index.html" style="display:flex; align-items:center; gap:14px; text-decoration:none;">
       <img src="../../assets/media/wip/image25.png" alt="Google Cloud" style="height:32px; width:auto;">
       <div style="width:1px; height:20px; background: var(--border-strong);"></div>
-      <span style="font-family: var(--font-mono); font-size:11.5px; font-weight:700; color: var(--text); letter-spacing:1.5px; text-transform:uppercase;">STAGE 05 // THE PLUG IS AN AGENT</span>
+      <span style="font-family: var(--font-mono); font-size:11.5px; font-weight:700; color: var(--text); letter-spacing:1.5px; text-transform:uppercase;">STAGE 05 // THE PLUG IS AN AGENT · 8 MINING WORKFLOWS</span>
     </a>
     <nav style="display:flex; align-items:center; gap:16px;">
-      <button class="theme-toggle-btn" onclick="toggleTheme()" title="Switch to Dark Mode">
-        <span style="font-size:13px; line-height:1;">🌙</span><span>Dark Mode</span>
-      </button>
-      <a href="03_great_crew_change.html" style="font-family: var(--font-display); font-size:13.5px; font-weight:700; color: var(--text-dim); text-decoration:none; padding:4px 10px; border-radius:6px; background: var(--surface-sunk); transition: color 0.2s;">← Prev Page</a>
-      <span style="font-family: var(--font-mono); font-size:13px; color: var(--g-blue); font-weight:700;">05 / 16</span>
-      <a href="05_mine_to_mill_demo.html" style="font-family: var(--font-display); font-size:13.5px; font-weight:700; color: var(--blue-ink); text-decoration:none; padding:4px 10px; border-radius:6px; background: rgba(49,134,255,0.10); transition: color 0.2s;">Next Page →</a>
-      <a href="../../index.html" style="font-family: var(--font-display); font-size:12.5px; font-weight:700; color:#000; background:#FFF; padding:6px 14px; border-radius:20px; text-decoration:none; margin-left:8px;">All Slides ↗</a>
+      <button class="theme-toggle-btn" onclick="toggleTheme()"></button>
+      <a href="03_great_crew_change.html" style="font:700 13.5px var(--font-display); color:var(--text-dim); text-decoration:none; padding:4px 10px; border-radius:6px; background:var(--surface-sunk);">← Prev Page</a>
+      <span style="font:700 13px var(--font-mono); color:var(--g-blue);">05 / 16</span>
+      <a href="05_mine_to_mill_demo.html" style="font:700 13.5px var(--font-display); color:var(--blue-ink); text-decoration:none; padding:4px 10px; border-radius:6px; background:rgba(49,134,255,0.10);">Next Page →</a>
+      <a href="../../index.html" style="font:700 12.5px var(--font-display); color:#000; background:#FFF; padding:6px 14px; border-radius:20px; text-decoration:none; margin-left:8px;">All Slides ↗</a>
     </nav>
   </header>
 
   <main id="viewport-scaler" style="padding-top:60px;">
-    <section class="slide narrative-stage theme-blue" id="stage-03" style="min-height:100vh; display:flex; flex-direction:column; justify-content:center; padding:64px max(24px,4vw); position:relative; background: var(--canvas); box-sizing:border-box;">
+    <section class="slide narrative-stage theme-blue" id="stage-03" style="min-height:100vh; display:flex; flex-direction:column; justify-content:center; padding:64px max(24px,4vw) 92px; position:relative; background: var(--canvas); box-sizing:border-box;">
       <div class="editorial-container" style="max-width:1440px; margin:0 auto; width:100%; position:relative; z-index:2;">
 
-        <!-- Kicker -->
-        <div style="display:flex; align-items:center; gap:10px; margin-bottom:14px; flex-wrap:wrap;">
+        <div style="display:flex; align-items:center; gap:10px; margin-bottom:12px; flex-wrap:wrap;">
           <span class="kicker-bar" style="width:24px; height:3px; background: var(--gemini-spark); border-radius:2px;"></span>
-          <span style="color: var(--g-purple); font-family: var(--font-display); font-size:13.5px; font-weight:800; letter-spacing:2px; text-transform:uppercase;">THE NEED // ARCHITECTURAL REQUISITES</span>
+          <span style="color: var(--g-purple); font-family: var(--font-display); font-size:13px; font-weight:800; letter-spacing:2px; text-transform:uppercase;">8 CROSS-SYSTEM MINING WORKFLOWS</span>
           <span style="color: var(--border-strong);">//</span>
-          <span style="color: var(--text-muted); font-family: var(--font-mono); font-size:13.5px; font-weight:700; letter-spacing:.5px;">THE DEFENSIVE PLUG</span>
+          <span style="color: var(--text-muted); font-family: var(--font-mono); font-size:12.5px; font-weight:700;">OFFLINE EDGE AI · PRIVATE 5G · PURDUE LEVEL 3.5 DMZ</span>
         </div>
 
-        <!-- Headline -->
-        <h1 style="font-family: var(--font-display); font-size: clamp(32px,3.4vw,46px); font-weight:800; line-height:1.12; letter-spacing:-1.2px; color: var(--text); max-width:1440px; margin:0 0 22px 0;">
-          <span class="au-display-grad">AI Agents</span> provide targeted solutions to seal <span style="white-space:nowrap;">micro-vulnerabilities</span>.
+        <h1 style="font-family: var(--font-display); font-size: clamp(28px,3.2vw,44px); font-weight:800; line-height:1.12; letter-spacing:-1.1px; color: var(--text); margin:0 0 18px 0;">
+          <span class="au-display-grad">AI Agents</span> seal the 8 broken handoffs across mining, procurement &amp; port logistics.
         </h1>
 
-        <div style="display:flex; align-items:center; gap:8px; margin-bottom:14px;">
-          <span style="display:inline-block; width:7px; height:7px; border-radius:50%; background: var(--gemini-spark);"></span>
-          <span style="font-family: var(--font-mono); font-size:11.5px; font-weight:800; color: var(--text-muted); letter-spacing:1.5px; text-transform:uppercase;">
-            THE FIVE DEFINING ATTRIBUTES // NON-NEGOTIABLE FOR MISSION-CRITICAL MINING &amp; METALS
-          </span>
+        <!-- All 8 Deep-Researched Mining Workflows (W1-W8) -->
+        <div class="wf-grid">
+          <div class="wf-card" style="--wc:var(--cat-1); --wi:var(--cat-1-ink);">
+            <small>W1 · EXPLORATION → RESERVE</small>
+            <strong>F1 / F2 / F3 Reconciliation</strong>
+            <span>Legacy PDF drill logs, CRM assay bias, collar drift &amp; JORC/UNFC Table 1 evidence.</span>
+            <div class="sys">acQuire · LIMS · Leapfrog · Datamine</div>
+          </div>
+          <div class="wf-card" style="--wc:var(--cat-2); --wi:var(--cat-2-ink);">
+            <small>W2 · MINE-TO-MILL &amp; SIC</small>
+            <strong>2–4 Hr Short-Interval Control</strong>
+            <span>BMM post-blast polygon shifts, live shovel routing &amp; 4-hr forward SAG/flotation tuning.</span>
+            <div class="sys">Deswik · SHOTPlus · DISPATCH · PI</div>
+          </div>
+          <div class="wf-card" style="--wc:var(--g-red); --wi:var(--red-ink);">
+            <small>W3 · TAILINGS &amp; GEOTECH</small>
+            <strong>GISTM &amp; Slope TARP Fusion</strong>
+            <span>Piezometers + InSAR + slope radar + storm freeboard unified for EoR &amp; GTMI audits.</span>
+            <div class="sys">GroundProbe · InSAR · Piezos · OMS</div>
+          </div>
+          <div class="wf-card" style="--wc:var(--cat-5); --wi:var(--cat-5-ink);">
+            <small>W4 · SMELTER &amp; REFINERY</small>
+            <strong>Potline Thermal &amp; CEMS Shield</strong>
+            <span>Daily sick-pot ranking, shell IR hot-spots, grid-curtailment inertia &amp; SO2 compliance.</span>
+            <div class="sys">ABB/Siemens DCS · AVEVA PI · CEMS</div>
+          </div>
+          <div class="wf-card" style="--wc:var(--g-yellow); --wi:var(--amber-ink);">
+            <small>W5 · PROCUREMENT &amp; MRO</small>
+            <strong>TBE, Wear-Life TCO &amp; Spares</strong>
+            <span>300-page TBE matrices, LCC vs L1 on liners/240T tires, CVC files &amp; sister-mine spare pooling.</span>
+            <div class="sys">SAP MM/PM · GeM · e-Proc · PI</div>
+          </div>
+          <div class="wf-card" style="--wc:var(--g-yellow); --wi:var(--amber-ink);">
+            <small>W6 · MDO &amp; OBR CONTRACTS</small>
+            <strong>BCM Survey &amp; PVF Billing Audit</strong>
+            <span>Drone LiDAR BCM vs trip counts, GPS haul-lead slabs, diesel/AN PVF &amp; PBG tracking.</span>
+            <div class="sys">LiDAR Survey · DISPATCH · SAP ERP</div>
+          </div>
+          <div class="wf-card" style="--wc:var(--cat-3); --wi:var(--cat-3-ink);">
+            <small>W7 · PIT-TO-PORT &amp; CBAM</small>
+            <strong>FOIS Rakes, Blend &amp; Demurrage</strong>
+            <span>Stockyard blending (GCV/Al2O3), 3–6 hr FOIS free-time, CIMFR sampling, IMSBC &amp; EU CBAM.</span>
+            <div class="sys">FMC/RLS · FOIS · CIMFR · Port SCADA</div>
+          </div>
+          <div class="wf-card" style="--wc:var(--cat-1); --wi:var(--cat-1-ink);">
+            <small>W8 · SHIFT &amp; STATUTORY</small>
+            <strong>07:00 Command &amp; DGMS Audit</strong>
+            <span>Biometric VTC licences, shutdown SIMOPS clashes, near-miss clusters &amp; IBM Star Rating.</span>
+            <div class="sys">IsoMetrix · PTW · DGMS · SAP HR</div>
+          </div>
         </div>
 
-        <!-- Exact 5-Column Aurora Criteria Grid -->
-        <div style="display:grid; grid-template-columns:repeat(5,1fr); gap:16px; margin-bottom:26px;">
-
-          <div class="criteria-card" style="border-top:3px solid var(--g-blue); background: linear-gradient(rgba(49,134,255,.10), rgba(49,134,255,.10)), var(--surface);">
-            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
-              <span style="font-family: var(--font-mono); font-size:10.5px; font-weight:800; color: var(--blue-ink); letter-spacing:1.2px;">01 // FOCUS</span>
-              <span style="font-family: var(--font-mono); font-size:14px; font-weight:900; color: var(--blue-ink); opacity:.92;">01</span>
-            </div>
-            <div style="font-family: var(--font-display); font-size:21px; font-weight:800; color: var(--text); line-height:1.2; margin-bottom:10px;">Surgical</div>
-            <p style="font-size:13.5px; color: var(--text-muted); line-height:1.55; margin:0;">Targets the exact pit-to-mill, TSF, MDO billing, or FOIS seam where value leaks.</p>
-          </div>
-
-          <div class="criteria-card" style="border-top:3px solid var(--g-cyan); background: linear-gradient(rgba(18,181,203,.10), rgba(18,181,203,.10)), var(--surface);">
-            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
-              <span style="font-family: var(--font-mono); font-size:10.5px; font-weight:800; color: var(--cyan-ink); letter-spacing:1.2px;">02 // TRIGGER</span>
-              <span style="font-family: var(--font-mono); font-size:14px; font-weight:900; color: var(--cyan-ink); opacity:.92;">02</span>
-            </div>
-            <div style="font-family: var(--font-display); font-size:21px; font-weight:800; color: var(--text); line-height:1.2; margin-bottom:10px;">Autonomous</div>
-            <p style="font-size:13.5px; color: var(--text-muted); line-height:1.55; margin:0;">Runs 24/7 on live telemetry and 2&ndash;4 hr short-interval control loops — even offline at the mine edge.</p>
-          </div>
-
-          <div class="criteria-card" style="border-top:3px solid var(--g-green); background: linear-gradient(rgba(0,175,87,.09), rgba(0,175,87,.09)), var(--surface);">
-            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
-              <span style="font-family: var(--font-mono); font-size:10.5px; font-weight:800; color: var(--green-ink); letter-spacing:1.2px;">03 // CONTEXT</span>
-              <span style="font-family: var(--font-mono); font-size:14px; font-weight:900; color: var(--green-ink); opacity:.92;">03</span>
-            </div>
-            <div style="font-family: var(--font-display); font-size:21px; font-weight:800; color: var(--text); line-height:1.2; margin-bottom:10px;">Intelligent</div>
-            <p style="font-size:13.5px; color: var(--text-muted); line-height:1.55; margin:0;">Bridges geology, mine planning, metallurgy, procurement, and rail/port logistics.</p>
-          </div>
-
-          <div class="criteria-card" style="border-top:3px solid var(--g-yellow); background: linear-gradient(rgba(254,199,0,.06), rgba(254,199,0,.06)), var(--surface);">
-            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
-              <span style="font-family: var(--font-mono); font-size:10.5px; font-weight:800; color: var(--amber-ink); letter-spacing:1.2px;">04 // CONTROL</span>
-              <span style="font-family: var(--font-mono); font-size:14px; font-weight:900; color: var(--amber-ink); opacity:.92;">04</span>
-            </div>
-            <div style="font-family: var(--font-display); font-size:21px; font-weight:800; color: var(--text); line-height:1.2; margin-bottom:10px;">Governed</div>
-            <p style="font-size:13.5px; color: var(--text-muted); line-height:1.55; margin:0;">Purdue Level 3.5 DMZ, immutable DGMS/GISTM/CVC audit trails, and Competent Person sign-off.</p>
-          </div>
-
-          <div class="criteria-card" style="border-top:3px solid var(--g-purple); background: linear-gradient(rgba(75,49,227,.09), rgba(75,49,227,.09)), var(--surface);">
-            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
-              <span style="font-family: var(--font-mono); font-size:10.5px; font-weight:800; color: var(--purple-ink); letter-spacing:1.2px;">05 // PHYSICS</span>
-              <span style="font-family: var(--font-mono); font-size:14px; font-weight:900; color: var(--purple-ink); opacity:.92;">05</span>
-            </div>
-            <div style="font-family: var(--font-display); font-size:21px; font-weight:800; color: var(--text); line-height:1.2; margin-bottom:10px;">Deterministic</div>
-            <p style="font-size:13.5px; color: var(--text-muted); line-height:1.55; margin:0;">Grounded in AMIRA P754 mass balances, comminution solvers, and geotech stability math.</p>
-          </div>
-
-        </div>
-
-        <!-- Exact Coexistence Paradigm Payoff Band -->
+        <!-- Coexistence Paradigm + Remote Edge OT/IT Architecture -->
         <div class="payoff">
-          <div style="display:flex; align-items:center; gap:8px; margin-bottom:10px;">
-            <span style="display:inline-block; width:7px; height:7px; border-radius:50%; background: var(--g-purple);"></span>
-            <span style="font-family: var(--font-mono); font-size:11.5px; font-weight:800; color: var(--g-purple); letter-spacing:1.5px; text-transform:uppercase;">WHERE IT LIVES // THE COEXISTENCE PARADIGM</span>
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; flex-wrap:wrap; gap:8px;">
+            <span style="font:800 11px var(--font-mono); color:var(--g-purple); letter-spacing:1.4px; text-transform:uppercase;">THE COEXISTENCE PARADIGM // RUNS AT THE REMOTE MINE EDGE EVEN DURING WAN DROPS</span>
+            <span style="font:700 11px var(--font-mono); color:var(--green-ink);">Private 5G/LTE · Purdue L3.5 DMZ · Local Immutable Backups · Zero Trust JIT</span>
           </div>
 
-          <div style="font-family: var(--font-display); font-size: clamp(19px,1.85vw,27px); font-weight:800; color: var(--text); line-height:1.32; margin-bottom:18px; max-width:1240px;">
-            The future of natural resources will be in the coexistence of domain monoliths and AI Agents.
-          </div>
-
-          <div style="display:grid; grid-template-columns:1fr 46px 1.3fr 46px 1fr; align-items:center; gap:10px;">
-
+          <div style="display:grid; grid-template-columns:1fr 40px 1.25fr 40px 1fr; align-items:center; gap:10px;">
             <div class="coexist-box">
-              <span style="font-family: var(--font-mono); font-size:10.5px; font-weight:800; color: var(--text-dim); letter-spacing:1.2px; text-transform:uppercase; margin-bottom:7px;">PROVEN MINING &amp; ERP ENGINES</span>
-              <div style="font-family: var(--font-display); font-size:21px; font-weight:800; color: var(--text); margin-bottom:5px;">Domain Monoliths</div>
-              <div style="font-family: var(--font-mono); font-size:11.5px; color: var(--text-dim);">Leapfrog · Deswik · DISPATCH · PI · SAP · FOIS</div>
+              <span style="font:800 10px var(--font-mono); color:var(--text-dim); letter-spacing:1.2px; text-transform:uppercase; margin-bottom:5px;">SYSTEMS OF RECORD (B2)</span>
+              <div style="font:800 19px var(--font-display); color:var(--text); margin-bottom:4px;">Mining Monoliths</div>
+              <div style="font:500 11px var(--font-mono); color:var(--text-dim);">Leapfrog · Deswik · DISPATCH · PI · SAP · FOIS</div>
             </div>
-
-            <div style="text-align:center;">
-              <span style="font-family: var(--font-display); font-size:30px; font-weight:900; color: var(--text-dim); opacity:.85;">+</span>
-            </div>
-
+            <div style="text-align:center; font:900 28px var(--font-display); color:var(--text-dim);">+</div>
             <div class="coexist-box hero-agent-box">
-              <span style="font-family: var(--font-mono); font-size:10.5px; font-weight:800; color: var(--green-ink); letter-spacing:1.2px; text-transform:uppercase; margin-bottom:7px;">TARGETED WORKFLOW INTELLIGENCE</span>
-              <div style="font-family: var(--font-display); font-size:21px; font-weight:800; color: var(--text); margin-bottom:5px;">AI Agents</div>
-              <div style="font-family: var(--font-mono); font-size:12px; color: var(--green-ink); font-weight:600;">Sealing All 8 Cross-Silo Workflows (W1&ndash;W8)</div>
+              <span style="font:800 10px var(--font-mono); color:var(--green-ink); letter-spacing:1.2px; text-transform:uppercase; margin-bottom:5px;">EDGE &amp; CLOUD AGENTS (B1)</span>
+              <div style="font:800 19px var(--font-display); color:var(--text); margin-bottom:4px;">Deterministic AI Agents</div>
+              <div style="font:600 11.5px var(--font-mono); color:var(--green-ink);">Sealing W1&ndash;W8 Without Rip-and-Replace</div>
             </div>
-
-            <div style="text-align:center;">
-              <span style="font-family: var(--font-display); font-size:30px; font-weight:900; color: var(--text-dim); opacity:.85;">=</span>
-            </div>
-
+            <div style="text-align:center; font:900 28px var(--font-display); color:var(--text-dim);">=</div>
             <div class="coexist-box" style="border-color: rgba(75,49,227,.30); background: rgba(75,49,227,.04);">
-              <span style="font-family: var(--font-mono); font-size:10.5px; font-weight:800; color: var(--g-purple); letter-spacing:1.2px; text-transform:uppercase; margin-bottom:7px;">THE UNIFIED OPERATING MODEL</span>
-              <div style="font-family: var(--font-display); font-size:21px; font-weight:800; color: var(--text); margin-bottom:5px;">Agentic Organization</div>
-              <div style="font-family: var(--font-mono); font-size:11.5px; color: var(--g-purple);">Governed Fleet of Specialized Agents</div>
+              <span style="font:800 10px var(--font-mono); color:var(--g-purple); letter-spacing:1.2px; text-transform:uppercase; margin-bottom:5px;">HUMAN COMMAND (B3)</span>
+              <div style="font:800 19px var(--font-display); color:var(--text); margin-bottom:4px;">Agentic Mining Enterprise</div>
+              <div style="font:500 11px var(--font-mono); color:var(--g-purple);">JORC · DGMS · GISTM · CVC Governed</div>
             </div>
-
           </div>
         </div>
 
@@ -222,18 +158,10 @@
     </section>
   </main>
 
-  <!-- Floating Page Dock -->
   <aside class="floating-dock" style="display: flex; align-items: center; gap: 12px; padding: 10px 18px; background: var(--surface); border: 1px solid var(--border); border-radius: 30px; backdrop-filter: blur(12px); box-shadow: 0 10px 30px rgba(18,19,23,.14); position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); z-index: 1000;">
-    <a href="03_great_crew_change.html" style="background: var(--surface-sunk); border: 1px solid var(--border); color: var(--text-muted); width: 34px; height: 34px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 14px; text-decoration: none;">
-      ◀
-    </a>
-    <div style="font-family: var(--font-mono); font-size: 13.5px; font-weight: 700; color: var(--text-muted); white-space: nowrap;">
-      STAGE 05 // THE PLUG IS AN AGENT
-    </div>
-    <a href="05_mine_to_mill_demo.html" style="background: var(--g-blue); border: none; color: #FFF; padding: 7px 16px; border-radius: 20px; font-family: var(--font-display); font-size: 14px; font-weight: 700; text-decoration: none; display: flex; align-items: center; gap: 6px;">
-      <span>Next Page</span>
-      <span>▶</span>
-    </a>
+    <a href="03_great_crew_change.html" style="background: var(--surface-sunk); border: 1px solid var(--border); color: var(--text-muted); width: 34px; height: 34px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 14px; text-decoration: none;">◀</a>
+    <div style="font-family: var(--font-mono); font-size: 13.5px; font-weight: 700; color: var(--text-muted); white-space: nowrap;">STAGE 05 // THE PLUG IS AN AGENT</div>
+    <a href="05_mine_to_mill_demo.html" style="background: var(--g-blue); border: none; color: #FFF; padding: 7px 16px; border-radius: 20px; font-family: var(--font-display); font-size: 14px; font-weight: 700; text-decoration: none; display: flex; align-items: center; gap: 6px;"><span>Next Page</span><span>▶</span></a>
   </aside>
 
 </body>
