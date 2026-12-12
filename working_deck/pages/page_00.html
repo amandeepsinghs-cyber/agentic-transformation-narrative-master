@@ -215,7 +215,7 @@
             
             <h1 class="title-display" style="font-family: var(--font-display); font-size: 64px; font-weight: 800; line-height: 1.12; letter-spacing: -1.5px; margin-bottom: 14px;">
               <span class="title-gradient-span" style="font-size: 64px; font-weight: 800; background: linear-gradient(90deg, #217BFE 0%, #078EFB 33%, #AC87EB 67%, #EE4D5D 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; display: inline;">Agentic Transformation</span><br>
-              <span style="font-size: 64px; font-weight: 800; color: #FFFFFF; display: inline;">for India’s Energy Security</span>
+              <span id="hero-title-sub" style="font-size: 64px; font-weight: 800; color: #FFFFFF; display: inline;">for India’s Energy Security</span>
             </h1>
             
             <p class="title-tagline" style="font-size: clamp(18px, 1.6vw, 22px); line-height: 1.6; color: #E2E8F0; font-style: italic; max-width: 960px; margin-bottom: 32px;">
@@ -291,6 +291,12 @@
     };
 
     function selectDomain(key) {
+      const titleSub = document.getElementById('hero-title-sub');
+      if (titleSub) {
+        titleSub.innerText = key === 'natural_resources'
+          ? 'for Natural Resources & Mining'
+          : 'for India’s Energy Security';
+      }
       const promptEl = document.getElementById('hero-prompt-text');
       if (promptEl && DOMAIN_DATA[key]) {
         promptEl.style.opacity = '0';

@@ -83,22 +83,22 @@
           <div class="p c1">
             <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div>
             <div class="nm">Productivity</div>
-            <div class="ds">Expert hours back on expert work. Moves opex and cost per barrel.</div>
+            <div class="ds" id="p1-ds">Expert hours back on expert work. Moves opex and cost per barrel.</div>
           </div>
           <div class="p c2">
             <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></div>
             <div class="nm">Uptime</div>
-            <div class="ds">Production and throughput not lost. Moves NPT % and on-stream factor.</div>
+            <div class="ds" id="p2-ds">Production and throughput not lost. Moves NPT % and on-stream factor.</div>
           </div>
           <div class="p c3">
             <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div>
             <div class="nm">Integrity</div>
-            <div class="ds">Losses avoided before they happen. Moves process-safety events and loss of containment.</div>
+            <div class="ds" id="p3-ds">Losses avoided before they happen. Moves process-safety events and loss of containment.</div>
           </div>
           <div class="p c4">
             <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4M5 11l7-7 7 7"/></svg></div>
             <div class="nm">Recovery</div>
-            <div class="ds">Resource discovery and recovery; yield enhancement. Moves reserves, recovery factor and refinery yield.</div>
+            <div class="ds" id="p4-ds">Resource discovery and recovery; yield enhancement. Moves reserves, recovery factor and refinery yield.</div>
           </div>
         </div>
       </div>
@@ -115,6 +115,12 @@
   (function () {
     var d = ""; try { d = (localStorage.getItem("deck-domain") || "").toLowerCase(); } catch (e) {}
     if (["upstream", "midstream", "downstream", "natural_resources"].indexOf(d) === -1) d = "upstream";
+    if (d === "natural_resources") {
+      document.getElementById("p1-ds").textContent = "Expert hours back on expert work. Moves opex, MRO working capital, and cost per tonne.";
+      document.getElementById("p2-ds").textContent = "Throughput not lost. Moves SAG mill, smelter, and haul-fleet availability.";
+      document.getElementById("p3-ds").textContent = "Catastrophes avoided before they align. Moves TSF/GISTM, slope stability, and DGMS safety.";
+      document.getElementById("p4-ds").textContent = "More metal recovered from every bench. Moves dilution, coal/ore grade compliance, and metallurgical recovery.";
+    }
     document.querySelectorAll("[data-track-next]").forEach(function (a) { a.href = "../" + d + "/01_capital_reality.html"; });
     document.addEventListener("keydown", function (e) {
       if (e.key === "ArrowRight" || e.key === " " || e.key === "PageDown") { e.preventDefault(); location.href = "../" + d + "/01_capital_reality.html"; }

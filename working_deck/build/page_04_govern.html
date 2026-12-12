@@ -199,6 +199,7 @@
       <button data-s="inject" style="--dc:var(--g-red)"><i></i>Hidden instruction in a document</button>
       <button data-s="export" style="--dc:var(--g-red)"><i></i>Data asked to leave the country</button>
       <button data-s="unsure" style="--dc:var(--g-yellow)"><i></i>The models disagree</button>
+      <button data-s="tsf" style="--dc:var(--g-red)"><i></i>TSF / Purdue L3.5 gate</button>
     </div>
   </div>
   <div class="gv-req" id="gvReq"></div>
@@ -245,7 +246,9 @@
     export: { av: AGENT, who: "Agent OG-P51-A01", what: "Request: send tank history to <code>external-endpoint.example.com</code>", stop: 4, kind: "stop",
               tag: "Blocked at data boundary", verdict: "The destination is outside the service perimeter. Data and keys stay in-country; the request never leaves the network." },
     unsure: { av: PERSON, who: "Tomás García · Oil Movement Controller", what: "“Will T-104 overfill if the pipeline rate rises?”", stop: 5, kind: "hold",
-              tag: "Withheld at confidence", verdict: "Two level forecasts disagree by more than the limit, so no advice is issued. The agent asks for a manual gauge — and says why." }
+              tag: "Withheld at confidence", verdict: "Two level forecasts disagree by more than the limit, so no advice is issued. The agent asks for a manual gauge — and says why." },
+    tsf:    { av: AGENT, who: "Agent NR-P68-A02 · TSF Water-Balance Guardrail", what: "Attempts <code>open_spillway_gate(tsf=DAM-2)</code> across Purdue Level 3.5 DMZ", stop: 3, kind: "stop",
+              tag: "Blocked at tool policy (Purdue L3.5)", verdict: "Direct OT actuation is blocked at the Level 3.5 DMZ. GISTM & DGMS require Engineer of Record and Accountable Executive sign-off — the attempt is logged and escalated." }
   };
   var COL = { go: ["var(--g-green)", "var(--green-ink)"], stop: ["var(--g-red)", "var(--red-ink)"], hold: ["var(--g-yellow)", "var(--amber-ink)"] };
   var timers = [];
