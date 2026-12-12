@@ -73,6 +73,10 @@
   .flow { position: relative; }
   .flow > svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; overflow: visible; }
   .stage { position: relative; z-index: 1; display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 24px; }
+  .stage.stage-wide { grid-template-columns: 1fr; gap: 16px; }
+  .stage.stage-wide .sl { padding: 4px 16px 6px 0; max-width: 560px; background: var(--canvas); position: relative; z-index: 2; }
+  .stage.stage-wide .sl h2 { display: inline; margin: 0 10px 0 0; }
+  .stage.stage-wide .sl p { margin-top: 4px; }
   .gap { height: 84px; position: relative; z-index: 1; display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 24px; }
   .gap .note { align-self: center; justify-self: center; font: 500 12.5px var(--font-display); color: var(--text-muted);
                background: var(--canvas); border: 1px solid var(--border-subtle); border-radius: 999px; padding: 5px 14px; }
@@ -96,7 +100,7 @@
   .start .go { margin-left: auto; font: 600 13px var(--font-display); color: var(--blue-ink); white-space: nowrap; }
 
   /* stage 2: four tracks */
-  .tracks { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+  .tracks { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
   .track { background: var(--surface); border: 1px solid var(--border-subtle); border-radius: 18px; box-shadow: var(--shadow-sm);
            overflow: hidden; display: flex; flex-direction: column; transition: opacity .2s, transform .2s, box-shadow .2s, border-color .2s; }
   .track:hover { border-color: var(--tc); box-shadow: var(--shadow-lg); transform: translateY(-2px); }
@@ -232,7 +236,7 @@
     <div class="gap"><span class="sp"></span><span class="note"><b>The journey forks</b> · pick the client's sector</span></div>
 
     <!-- ── 2 · TAILORED BY SECTOR ───────────────────────────────────────── -->
-    <div class="stage">
+    <div class="stage stage-wide">
       <div class="sl"><div class="n">STAGE 2</div><h2>Tailored to the client</h2><p>Same five-beat story, told in each sector's language, ending in its own live demo.</p></div>
       <div class="tracks">
 
@@ -397,7 +401,7 @@
     tracks.forEach(function (t, i) {
       var r = t.getBoundingClientRect(), c = getComputedStyle(t).getPropertyValue('--tc').trim() || '#3186FF';
       var tx = r.left + r.width / 2 - f.left, top = r.top - f.top, bot = r.bottom - f.top;
-      var off = (i - 1) * 14; /* fan the three merge points slightly apart */
+      var off = (i - (tracks.length - 1) / 2) * 14; /* fan the merge points symmetrically apart */
       [[sx + off, sy, tx, top], [tx, bot, hx + off, hy]].forEach(function (p) {
         var g = el('g', { 'data-ln': t.dataset.track });
         var d = curve(p[0], p[1], p[2], p[3]);
