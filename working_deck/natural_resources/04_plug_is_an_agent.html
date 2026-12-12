@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Plug Is an Agent | Natural Resources Agentic Transformation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&family=Google+Sans+Text:wght@400;500;700&family=Roboto+Mono:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="../../assets/styles.css">
+  <link rel="stylesheet" href="../../assets/aurora.css">
+  <link rel="stylesheet" href="../../assets/build.css">
+  <script>
+    (function(){
+      if ((localStorage.getItem('deck-theme') || 'light') === 'dark') document.documentElement.classList.add('theme-dark');
+      try { localStorage.setItem('deck-domain', 'natural_resources'); } catch(e) {}
+    })();
+    function toggleTheme(){
+      const d = document.documentElement.classList.toggle('theme-dark');
+      localStorage.setItem('deck-theme', d ? 'dark' : 'light');
+      updateThemeButtons(!d);
+    }
+    function updateThemeButtons(isLight){
+      document.querySelectorAll('.theme-toggle-btn').forEach(b => {
+        b.innerHTML = isLight ? '<span style="font-size:13px;">🌙</span><span>Dark Mode</span>' : '<span style="font-size:13px;">☀️</span><span>Light Mode</span>';
+      });
+    }
+    document.addEventListener('DOMContentLoaded', () => updateThemeButtons(!document.documentElement.classList.contains('theme-dark')));
+    document.addEventListener('keydown', e => {
+      if (e.key === 'ArrowRight' || e.key === 'PageDown') location.href = '05_mine_to_mill_demo.html';
+      if (e.key === 'ArrowLeft' || e.key === 'PageUp') location.href = '03_great_crew_change.html';
+    });
+  </script>
+  <style>
+    .nr-wrap { max-width: 1400px; margin: 0 auto; padding: 92px max(24px, 4vw) 100px; }
+    .nr-kick { display:flex; align-items:center; gap:10px; font:600 11.5px var(--font-mono); letter-spacing:1.4px; text-transform:uppercase; color:var(--yellow-ink); margin-bottom:14px; }
+    .nr-kick i { width:26px; height:3px; border-radius:2px; background:var(--g-yellow); }
+    .nr-h1 { font:600 clamp(32px, 3.4vw, 48px)/1.12 var(--font-display); letter-spacing:-1px; color:var(--text); margin:0 0 12px; }
+    .nr-sub { font-size:17.5px; line-height:1.55; color:var(--text-muted); max-width:960px; margin:0 0 28px; }
+    .stack { display:grid; grid-template-columns:1fr 1.35fr 1fr; gap:20px; align-items:stretch; }
+    .col { background:var(--surface); border:1px solid var(--border-subtle); border-radius:16px; padding:22px; display:flex; flex-direction:column; gap:12px; box-shadow:var(--shadow-sm); }
+    .col.mid { border-top:4px solid var(--g-green); }
+    .col.left { border-top:4px solid var(--border-strong); }
+    .col.right { border-top:4px solid var(--g-blue); }
+    .col h3 { margin:0; font:600 17px var(--font-display); color:var(--text); }
+    .col small { font:600 11px var(--font-mono); text-transform:uppercase; letter-spacing:1px; color:var(--text-muted); }
+    .item { background:var(--surface-sunk); border:1px solid var(--border-subtle); border-radius:10px; padding:11px 13px; font-size:13.5px; line-height:1.45; color:var(--text-muted); }
+    .item b { display:block; color:var(--text); font-weight:600; margin-bottom:2px; }
+    @media (max-width: 960px) { .stack { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body style="background:var(--canvas); color:var(--text); margin:0;">
+  <header class="executive-top-nav" style="backdrop-filter:blur(20px); background:color-mix(in srgb, var(--surface) 88%, transparent); border-bottom:1px solid var(--border-subtle); padding:14px max(24px,4vw); position:fixed; top:0; left:0; right:0; z-index:1000; display:flex; justify-content:space-between; align-items:center;">
+    <a href="../../index.html" style="display:flex; align-items:center; gap:14px; text-decoration:none;">
+      <img src="../../assets/media/wip/image25.png" alt="Google Cloud" style="height:30px;">
+      <div style="width:1px; height:20px; background:var(--border-subtle);"></div>
+      <span style="font-family:var(--font-mono); font-size:11.5px; font-weight:700; color:var(--text); letter-spacing:1.5px; text-transform:uppercase;">STAGE 05 // THE PLUG IS AN AGENT</span>
+    </a>
+    <nav style="display:flex; align-items:center; gap:14px;">
+      <button class="theme-toggle-btn" onclick="toggleTheme()"></button>
+      <a href="03_great_crew_change.html" style="font:700 13px var(--font-display); color:var(--text-muted); text-decoration:none; padding:5px 10px; border-radius:6px; background:var(--surface-sunk);">← Prev Page</a>
+      <span style="font:700 13px var(--font-mono); color:var(--blue-ink);">05 / 16</span>
+      <a href="05_mine_to_mill_demo.html" style="font:700 13px var(--font-display); color:var(--blue-ink); text-decoration:none; padding:5px 12px; border-radius:6px; background:rgba(49,134,255,0.12);">Next Page →</a>
+      <a href="../../index.html" style="font:700 12.5px var(--font-display); color:#000; background:#FFF; border:1px solid var(--border-subtle); padding:6px 14px; border-radius:20px; text-decoration:none;">All Slides ↗</a>
+    </nav>
+  </header>
+
+  <main class="nr-wrap">
+    <div class="nr-kick"><i></i>Monoliths + Agents · Never Rip and Replace</div>
+    <h1 class="nr-h1">Agents sit between your mining monoliths — plugging the handoff holes in real time</h1>
+    <p class="nr-sub">We do not rebuild Leapfrog, Deswik, Modular DISPATCH, AVEVA PI, or SAP. Agents read across them, run deterministic checks, and hand the practitioner a verified decision with explicit human-in-the-loop authority.</p>
+
+    <div class="stack">
+      <div class="col left">
+        <small>Existing Systems of Record (B2)</small>
+        <h3>Incumbent Monoliths Stay Untouched</h3>
+        <div class="item"><b>Geology &amp; Resource</b>Leapfrog Geo, Datamine Studio RM, Vulcan, acQuire GIM</div>
+        <div class="item"><b>Mine Planning &amp; Geotech</b>Deswik.CAD/Sched, Whittle, GroundProbe SSR, Slide3</div>
+        <div class="item"><b>Fleet &amp; Plant Control</b>Modular DISPATCH, Cat MineStar, AVEVA PI, Honeywell/ABB DCS</div>
+        <div class="item"><b>Lab, HSE &amp; ERP</b>LIMS, IsoMetrix, SAP PM/MM/TM, FOIS Rail</div>
+      </div>
+
+      <div class="col mid">
+        <small style="color:var(--green-ink);">The Agentic Barrier Layer (B1)</small>
+        <h3>Autonomous Reconciliation &amp; Early Warning</h3>
+        <div class="item"><b>Blast-to-Mill Grade &amp; Hardness Coupling</b>Reconciles BMM heave, live Dispatch routing, and Bond Work Index 4 hours before crusher arrival.</div>
+        <div class="item"><b>TSF &amp; Highwall Multi-Sensor Fusion</b>Correlates piezometers, InSAR, slope radar, and rainfall against OMS/GISTM TARP limits.</div>
+        <div class="item"><b>Smelter Sick-Pot &amp; Refractory Shield</b>Ranks thermal-balance drift and shell hot-spots days before potline freeze or run-out.</div>
+        <div class="item"><b>AMIRA P754 &amp; DGMS Statutory Compilers</b>Continuous mass-balance closure and clause-level JORC/UNFC/DGMS/GISTM audit packs.</div>
+      </div>
+
+      <div class="col right">
+        <small style="color:var(--blue-ink);">Irreducibly Human Authority (B3)</small>
+        <h3>People Stay in Command</h3>
+        <div class="item"><b>Statutory &amp; Life-Safety Sign-Off</b>JORC Competent Person, DGMS Mine Manager, and TSF Engineer of Record retain sole sign-off.</div>
+        <div class="item"><b>Control-Room Approval Gates</b>Every DCS, Dispatch, or blast-pattern recommendation pauses for explicit operator approval.</div>
+        <div class="item"><b>Immutable Audit Ledger</b>Every input tag, solver calculation, and human decision is logged for ITRB &amp; DGMS inspection.</div>
+      </div>
+    </div>
+  </main>
+
+  <aside class="floating-dock" style="display:flex; align-items:center; gap:12px; padding:10px 18px; background:var(--surface); border:1px solid var(--border-subtle); border-radius:30px; box-shadow:var(--shadow-md); position:fixed; bottom:20px; left:50%; transform:translateX(-50%); z-index:1000;">
+    <a href="03_great_crew_change.html" style="background:var(--surface-sunk); color:var(--text-muted); width:32px; height:32px; border-radius:50%; display:flex; align-items:center; justify-content:center; text-decoration:none;">◀</a>
+    <div style="font:700 12.5px var(--font-mono); color:var(--text-muted);">STAGE 05 // THE PLUG IS AN AGENT</div>
+    <a href="05_mine_to_mill_demo.html" style="background:var(--g-blue); color:#FFF; padding:7px 16px; border-radius:20px; font:700 13.5px var(--font-display); text-decoration:none;">Live Demo ▶</a>
+  </aside>
+</body>
+</html>
